@@ -1,0 +1,173 @@
+{
+  "note": "Words to practise. German lexical facts (genus, accusative, example) are fetched from de.wiktionary.org. zh is the Chinese UI gloss and is kept in this seed because the dictionary translation is often traditional, missing, or names a different sense.",
+  "words": [
+    {
+      "noun": "Kaffee",
+      "sense": "Getränk",
+      "zh": "咖啡",
+      "example": "trinken|Tasse|Kanne"
+    },
+    {
+      "noun": "Suppe",
+      "sense": "Gericht|Speise",
+      "zh": "汤",
+      "example": "essen|Teller|kochen|Löffel|Morgens|bekam"
+    },
+    {
+      "noun": "Brot",
+      "sense": "Lebensmittel|Nahrung|Gebäck",
+      "zh": "面包",
+      "example": "backen|essen|Scheibe|Butter"
+    },
+    {
+      "noun": "Saft",
+      "sense": "Fruchtflüssigkeit|Obst|trinkbar",
+      "zh": "果汁",
+      "example": "trinken|Glas|Obst|Frucht"
+    },
+    {
+      "noun": "Pizza",
+      "sense": "Gericht|Speise",
+      "zh": "披萨",
+      "example": "essen|Ofen|Salami|bestell"
+    },
+    {
+      "noun": "Wasser",
+      "sense": "Getränk|Flüssigkeit",
+      "zh": "水",
+      "example": "trinken|Glas|Flasche|Durst|Mineral"
+    },
+    {
+      "noun": "Apfel",
+      "sense": "Frucht|Obst",
+      "zh": "苹果",
+      "example": "essen|schmecken|Obst|Baum|Kuchen"
+    },
+    {
+      "noun": "Milch",
+      "sense": "Getränk|Nahrungsmittel",
+      "zh": "牛奶",
+      "example": "trinken|Kaffee|Kuh|Glas|Kakao"
+    },
+    {
+      "noun": "Bier",
+      "sense": "Getränk",
+      "zh": "啤酒",
+      "example": "trinken|Glas|Flasche|Brauerei"
+    },
+    {
+      "noun": "Tee",
+      "sense": "Getränk",
+      "zh": "茶",
+      "example": "trinken|Tasse|Kanne|kochen"
+    },
+    {
+      "noun": "Cola",
+      "sense": "Getränk",
+      "zh": "可乐",
+      "example": "trinken|Glas|Flasche|Dose"
+    },
+    {
+      "noun": "Eis",
+      "sense": "Speise|Nahrung|Gefrorenes",
+      "zh": "冰淇淋",
+      "example": "essen|Kugel|Vanille|Schokolade|Speise"
+    },
+    {
+      "noun": "Salat",
+      "sense": "Gericht|Speise|Lebensmittel",
+      "zh": "沙拉",
+      "example": "essen|frisch|Gemüse|Zitrone"
+    },
+    {
+      "noun": "Wurst",
+      "sense": "Nahrungsmittel|Speise",
+      "zh": "香肠",
+      "example": "essen|Brot|Scheibe|Grill|Pfanne"
+    },
+    {
+      "noun": "Käse",
+      "sense": "Lebensmittel|Nahrungsmittel",
+      "zh": "奶酪",
+      "example": "essen|Brot|Scheibe|Milch|Reibe"
+    },
+    {
+      "noun": "Gabel",
+      "sense": "Küche|Essbesteck|Nahrungsmittel",
+      "zh": "叉子",
+      "example": "Fleisch|essen|Tisch|Besteck"
+    },
+    {
+      "noun": "Glas",
+      "sense": "Gefäß für Flüssigkeiten|Trinkgefäß|Getränk",
+      "zh": "玻璃杯",
+      "example": "trinken|Wasser|Wein|Saft"
+    },
+    {
+      "noun": "Kuchen",
+      "sense": "Gebäck|Speise",
+      "zh": "蛋糕",
+      "example": "backen|essen|Stück|Torte"
+    },
+    {
+      "noun": "Butter",
+      "sense": "Nahrungsmittel|Fett",
+      "zh": "黄油",
+      "example": "Brot|streichen|Nahrungsmittel"
+    },
+    {
+      "noun": "Messer",
+      "sense": "Besteck|Schneiden",
+      "zh": "刀",
+      "example": "schneiden|Brot|Klinge"
+    },
+    {
+      "noun": "Reis",
+      "sense": "Lebensmittel|Getreide|Grundnahrungsmittel",
+      "zh": "米饭",
+      "example": "essen|Beilage|kochen|Produzent"
+    },
+    {
+      "noun": "Tasse",
+      "sense": "Trinkgefäß",
+      "zh": "杯子",
+      "example": "Kaffee|Tee|trinken"
+    },
+    {
+      "noun": "Ei",
+      "sense": "Gastronomie|Nahrungsmittel",
+      "zh": "鸡蛋",
+      "example": "essen|Suppe|kochen|Frühstück"
+    },
+    {
+      "noun": "Fisch",
+      "sense": "Lebensmittel|Speise|Tier",
+      "zh": "鱼",
+      "example": "essen|Teller|kochen|Fang"
+    },
+    {
+      "noun": "Kartoffel",
+      "sense": "Lebensmittel|Speisezubereitung|Knolle",
+      "zh": "土豆",
+      "example": "essen|kochen|Salat|Pommes|Gericht"
+    },
+    {
+      "noun": "Frühstück",
+      "sense": "Mahlzeit",
+      "zh": "早餐",
+      "example": "essen|Morgens|Brot|Müsli"
+    },
+    {
+      "noun": "Teller",
+      "sense": "Essen|Speise|Geschirr",
+      "zh": "盘子",
+      "example": "essen|Suppe|füll|abwasch"
+    },
+    {
+      "noun": "Hähnchen",
+      "sense": "Nahrung|Huhn|Speise",
+      "zh": "鸡肉",
+      "example": "essen|gebraten|Ofen|Suppe|Pfanne|grill"
+    }
+  ]
+}

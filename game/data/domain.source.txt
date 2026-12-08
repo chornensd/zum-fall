@@ -1,0 +1,48 @@
+# Domain source: German accusative definite article, A1 food and table nouns
+
+## Rule (K1)
+Akkusativ Singular, bestimmter Artikel: Maskulinum der -> den; Femininum die -> die;
+Neutrum das -> das. Beispiel: Ich nehme den Kaffee / die Suppe / das Brot.
+
+## Word list, fetched from de.wiktionary.org (Genus + Akkusativ Singular + example)
+
+<!-- BEGIN LEXICON -->
+- den Kaffee: genus m; Akkusativ Singular Kaffee; DWDS A1 den (match); example: Ich trinke eine Tasse Kaffee. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Kaffee (revid 10823573)
+- die Suppe: genus f; Akkusativ Singular Suppe; DWDS A2 die (match); example: Morgens bekam die Patientin eine klare Suppe. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Suppe (revid 10680015)
+- das Brot: genus n; Akkusativ Singular Brot; DWDS A1 das (match); example: Heute habe ich ein ungesäuertes Brot gebacken. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Brot (revid 10846310)
+- den Saft: genus m; Akkusativ Singular Saft; DWDS A1 den (match); example: Ich trinke ein Glas frisch gepressten Saftes. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Saft (revid 10655428)
+- die Pizza: genus f; Akkusativ Singular Pizza; DWDS A2 die (match); example: Am liebsten esse ich mit Salami belegte Pizza. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Pizza (revid 10629498)
+- das Wasser: genus n; Akkusativ Singular Wasser; DWDS A1 das (match); example: Trink Wasser. [Tatoeba] — https://de.wiktionary.org/wiki/Wasser (revid 10846364)
+- den Apfel: genus m; Akkusativ Singular Apfel; DWDS A1 den (match); example: Der Apfel ist eine Obstart. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Apfel (revid 10693133)
+- die Milch: genus f; Akkusativ Singular Milch; DWDS A1 die (match); example: Trink Milch! [Tatoeba] — https://de.wiktionary.org/wiki/Milch (revid 10824673)
+- das Bier: genus n; Akkusativ Singular Bier; DWDS A1 das (match); example: Wollen wir ein Glas, eine Flasche, einen Humpen, eine Maß, einen Krug oder eine Dose Bier trinken? [de.wiktionary.org] — https://de.wiktionary.org/wiki/Bier (revid 10844388)
+- den Tee: genus m; Akkusativ Singular Tee; DWDS A1 den (match); example: Trink Tee. [Tatoeba] — https://de.wiktionary.org/wiki/Tee (revid 10846460)
+- die Cola: genus f, n; Akkusativ Singular Cola; DWDS not listed; example: Zwei Hamburger und eine Cola, bitte! [Tatoeba] — https://de.wiktionary.org/wiki/Cola (revid 10640546)
+- das Eis: genus n; Akkusativ Singular Eis; DWDS A2 das (match); example: Wir haben kein Eis. [Tatoeba] — https://de.wiktionary.org/wiki/Eis (revid 10740915)
+- den Salat: genus m; Akkusativ Singular Salat; DWDS A1 den (match); example: Ich mache den Salat mit Zitrone an. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Salat (revid 10716111)
+- die Wurst: genus f; Akkusativ Singular Wurst; DWDS A2 die (match); example: Wollen Sie Speck oder Wurst? [Tatoeba] — https://de.wiktionary.org/wiki/Wurst (revid 10719860)
+- den Käse: genus m; Akkusativ Singular Käse; DWDS A2 den (match); example: Ich esse Käse. [Tatoeba] — https://de.wiktionary.org/wiki/K%C3%A4se (revid 10791146)
+- die Gabel: genus f; Akkusativ Singular Gabel; DWDS A2 die (match); example: Mit der Gabel spieße ich das Fleisch auf. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Gabel (revid 10686913)
+- das Glas: genus n; Akkusativ Singular Glas; DWDS A1 das (match); example: Ein Glas Wein, bitte. [Tatoeba] — https://de.wiktionary.org/wiki/Glas (revid 10775169)
+- den Kuchen: genus m; Akkusativ Singular Kuchen; DWDS A1 den (match); example: „Wir gingen dann in die Konditorei, und es gab dort sehr viele Kuchen und Torten in einer langen Vitrine.“ [de.wiktionary.org] — https://de.wiktionary.org/wiki/Kuchen (revid 10805936)
+- die Butter: genus f, m, n; Akkusativ Singular Butter; DWDS A1 die (match); example: Butter ist ein wertvolles Nahrungsmittel. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Butter (revid 10847362)
+- das Messer: genus n; Akkusativ Singular Messer; DWDS A2 das (match); example: Das Messer der Brotmaschine kann auch entnommen und geschliffen werden. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Messer (revid 10687405)
+- den Reis: genus m; Akkusativ Singular Reis; DWDS A1 den (match); example: Die größten Produzenten von Reis sind asiatische Länder. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Reis (revid 10656571)
+- die Tasse: genus f; Akkusativ Singular Tasse; DWDS A2 die (match); example: Eine Tasse Tee bitte! [Tatoeba] — https://de.wiktionary.org/wiki/Tasse (revid 10629827)
+- das Ei: genus n; Akkusativ Singular Ei; DWDS A1 das (match); example: Die Suppe wird mit geschlagenem Ei gebunden. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Ei (revid 10716697)
+- den Fisch: genus m; Akkusativ Singular Fisch; DWDS A1 den (match); example: Ich hasse Fisch. [Tatoeba] — https://de.wiktionary.org/wiki/Fisch (revid 10772805)
+- die Kartoffel: genus f; Akkusativ Singular Kartoffel; DWDS A1 die (match); example: Ich mag Kartoffeln. [Tatoeba] — https://de.wiktionary.org/wiki/Kartoffel (revid 10787200)
+- das Frühstück: genus n; Akkusativ Singular Frühstück; DWDS A1 das (match); example: Zum Frühstück isst Jutta täglich eine Schüssel Müsli. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck (revid 10700344)
+- den Teller: genus m, n; Akkusativ Singular Teller; DWDS A2 den (match); example: Er füllte sich einen riesigen Berg auf den Teller. [de.wiktionary.org] — https://de.wiktionary.org/wiki/Teller (revid 10689479)
+- das Hähnchen: genus n; Akkusativ Singular Hähnchen; DWDS A1 das (match); example: Während der BSE-Krise haben die Leute mehr Hähnchen gegessen. [de.wiktionary.org] — https://de.wiktionary.org/wiki/H%C3%A4hnchen (revid 10223202)
+<!-- END LEXICON -->
+
+## Boundary
+Dual-gender nouns in this list: Cola, Butter, Teller. For those the game uses the first listed standard article and the other variant is not asked, so a correct answer never depends on a regional reading.
+
+## Provenance
+Paradigm as taught at CEFR A1 and as described in Duden's guidance on article declension.
+Genus and Akkusativ form: de.wiktionary.org, fetched 2026-12-08; raw evidence in qa/lexicon.json.
+Cross-check: DWDS Goethe A1/A2/B1 word lists (https://www.dwds.de/api), fetched in the same run; mismatches are reported in qa/lexicon.json.
+Chinese UI glosses are seed overrides in scripts/lexicon.seeds.json (the dictionary translation is recorded as zhDictionary).
+Examples: de.wiktionary.org where a suitable sense was found, otherwise Tatoeba (CC BY 2.0 FR); each row records its source.

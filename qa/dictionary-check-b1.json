@@ -1,0 +1,576 @@
+{
+  "source": "de.wiktionary.org MediaWiki API + DWDS Goethe lists",
+  "checked": 28,
+  "fetched": "2026-12-08",
+  "mismatches": [],
+  "dwds": {
+    "source": "DWDS Goethe A1/A2/B1 word lists (https://www.dwds.de/api)",
+    "checked": 28,
+    "matched": 28,
+    "missing": [],
+    "mismatches": []
+  },
+  "rows": [
+    {
+      "noun": "Pfeffer",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Pfeffer",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Pfeffer",
+      "revid": 10662003,
+      "zh": "胡椒",
+      "zhSource": "seed-override",
+      "example": "Die starke Prise Pfeffer im Eintopf ließ ihm die Tränen in die Augen steigen.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Vorspeise",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Vorspeise",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Vorspeise",
+      "revid": 10393985,
+      "zh": "前菜",
+      "zhSource": "seed-override",
+      "example": "Als Vorspeise gibt es heute Tomatensuppe.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Zutat",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Zutat",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Zutat",
+      "revid": 10440502,
+      "zh": "食材",
+      "zhSource": "seed-override",
+      "example": "Ich muss noch die Zutaten für die Suppe heute Abend einkaufen.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Gewürz",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Gewürz",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Gew%C3%BCrz",
+      "revid": 10636416,
+      "zh": "香料",
+      "zhSource": "seed-override",
+      "example": "Mit den passenden Gewürzen wird dieser Auflauf sehr gut schmecken.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Mahlzeit",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Mahlzeit",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Mahlzeit",
+      "revid": 10817679,
+      "zh": "一餐",
+      "zhSource": "seed-override",
+      "example": "„Die Mahlzeit wurde mit einem Pudding beschlossen; in beträchtlichen Mengen.“",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Pfanne",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Pfanne",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Pfanne",
+      "revid": 10689371,
+      "zh": "平底锅",
+      "zhSource": "seed-override",
+      "example": "Man kann Eier in der Pfanne braten.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Imbiss",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Imbiss",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Imbiss",
+      "revid": 10823547,
+      "zh": "小吃",
+      "zhSource": "seed-override",
+      "example": "Lass uns mal eben zum Imbiss gehen!",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Nachspeise",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Nachspeise",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Nachspeise",
+      "revid": 9666506,
+      "zh": "甜点",
+      "zhSource": "seed-override",
+      "example": "Was nimmst du als Nachspeise?",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Essig",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Essig",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Essig",
+      "revid": 10819890,
+      "zh": "醋",
+      "zhSource": "seed-override",
+      "example": "In unserem Kaufhaus kann man verschiedene Essige erwerben.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Mehl",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Mehl",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Mehl",
+      "revid": 10685288,
+      "zh": "面粉",
+      "zhSource": "seed-override",
+      "example": "Zum Brotbacken benötigt man Mehl.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Dose",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Dose",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Dose",
+      "revid": 10826220,
+      "zh": "罐",
+      "zhSource": "seed-override",
+      "example": "Die Nahrungsmittel sind in der Dose konserviert.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Kanne",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Kanne",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Kanne",
+      "revid": 10605946,
+      "zh": "壶",
+      "zhSource": "seed-override",
+      "example": "In diese Kanne passen 1,8 Liter.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Schüssel",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Schüssel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Sch%C3%BCssel",
+      "revid": 10646740,
+      "zh": "碗",
+      "zhSource": "seed-override",
+      "example": "Hol doch mal die Schüssel aus dem Schrank.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Menü",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Menü",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Men%C3%BC",
+      "revid": 10534486,
+      "zh": "套餐",
+      "zhSource": "seed-override",
+      "example": "Das Menü in diesem Restaurant ist sehr abwechslungsreich.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Buffet",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Buffet",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Buffet",
+      "revid": 10719517,
+      "zh": "自助餐",
+      "zhSource": "seed-override",
+      "example": "„Drei große Tische waren in Hufeisenform zu einem Buffet aufgebaut.“",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Dessert",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Dessert",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Dessert",
+      "revid": 10562320,
+      "zh": "甜点",
+      "zhSource": "seed-override",
+      "example": "Und zum Dessert gibt es frische Erdbeeren mit Schlagsahne.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Zwiebel",
+      "game_article": "die",
+      "accepted_genera": [
+        "f",
+        "m"
+      ],
+      "akkusativ_singular": "Zwiebel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Zwiebel",
+      "revid": 10660233,
+      "zh": "洋葱",
+      "zhSource": "seed-override",
+      "example": "Ich mag Zwiebeln nicht.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/8701083",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Pilz",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Pilz",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Pilz",
+      "revid": 10827299,
+      "zh": "蘑菇",
+      "zhSource": "seed-override",
+      "example": "Wir sammeln Pilze.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "B1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Gericht",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Gericht",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Gericht",
+      "revid": 10655367,
+      "zh": "菜肴",
+      "zhSource": "seed-override",
+      "example": "Was ist bei euch das besonderste Gericht?",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/9608133",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Portion",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Portion",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Portion",
+      "revid": 10538943,
+      "zh": "一份",
+      "zhSource": "seed-override",
+      "example": "Wir geben ihnen große Portionen mit.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Topf",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Topf",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Topf",
+      "revid": 10681522,
+      "zh": "锅",
+      "zhSource": "seed-override",
+      "example": "Die Spaghetti kochen im Topf.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Löffel",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Löffel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/L%C3%B6ffel",
+      "revid": 10833246,
+      "zh": "勺子",
+      "zhSource": "seed-override",
+      "example": "Er hat die Suppe mit dem Löffel gegessen.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Rezept",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Rezept",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Rezept",
+      "revid": 10532260,
+      "zh": "食谱",
+      "zhSource": "seed-override",
+      "example": "Ich werde diesmal nicht nach Rezept kochen.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Zucker",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Zucker",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Zucker",
+      "revid": 10690194,
+      "zh": "糖",
+      "zhSource": "seed-override",
+      "example": "Ich trinke meinen Kaffee immer mit Zucker.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Salz",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Salz",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Salz",
+      "revid": 10808481,
+      "zh": "盐",
+      "zhSource": "seed-override",
+      "example": "Eine Prise Salz in die Suppe kann nicht schaden.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Öl",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Öl",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/%C3%96l",
+      "revid": 10730206,
+      "zh": "油",
+      "zhSource": "seed-override",
+      "example": "Öl schwimmt auf Wasser.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/3794364",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Flasche",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Flasche",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Flasche",
+      "revid": 10823005,
+      "zh": "瓶子",
+      "zhSource": "seed-override",
+      "example": "„Eine halbgeleerte Flasche Wein stand noch auf dem Tisch.“",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Tisch",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Tisch",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Tisch",
+      "revid": 10765537,
+      "zh": "桌子",
+      "zhSource": "seed-override",
+      "example": "Der Tisch ist für die vielen Personen heute zu klein.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    }
+  ]
+}

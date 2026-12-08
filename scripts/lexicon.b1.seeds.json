@@ -1,0 +1,173 @@
+{
+  "note": "B1 restaurant and kitchen objects that fit the accusative frame \"Ich nehme ___ X\". German facts come from de.wiktionary.org and are cross-checked against DWDS Goethe A1/A2/B1 lists; zh is the UI gloss.",
+  "words": [
+    {
+      "noun": "Pfeffer",
+      "zh": "胡椒",
+      "sense": "Gewürz|Pfefferkorn|streuen",
+      "example": "Salz|Gewürz|streuen|Pfeffer"
+    },
+    {
+      "noun": "Vorspeise",
+      "zh": "前菜",
+      "sense": "Vorspeise|essen|Gericht|Restaurant",
+      "example": "Vorspeise|essen|Gericht|Restaurant"
+    },
+    {
+      "noun": "Zutat",
+      "zh": "食材",
+      "sense": "Zutat|kochen|Gericht|Rezept",
+      "example": "Zutat|kochen|Gericht|Rezept"
+    },
+    {
+      "noun": "Gewürz",
+      "zh": "香料",
+      "sense": "Gewürz|kochen|Salz|Pfeffer",
+      "example": "Gewürz|kochen|Salz|Pfeffer"
+    },
+    {
+      "noun": "Mahlzeit",
+      "zh": "一餐",
+      "sense": "Mahlzeit|essen|Mittag|Abend",
+      "example": "Mahlzeit|essen|Mittag|Abend"
+    },
+    {
+      "noun": "Pfanne",
+      "zh": "平底锅",
+      "sense": "Kochgeschirr|braten|Herd|Pfanne",
+      "example": "braten|kochen|Herd|Pfanne"
+    },
+    {
+      "noun": "Imbiss",
+      "zh": "小吃",
+      "sense": "Imbiss|essen|klein|Restaurant",
+      "example": "Imbiss|essen|klein|Restaurant"
+    },
+    {
+      "noun": "Nachspeise",
+      "zh": "甜点",
+      "sense": "Nachspeise|Dessert|süß|essen",
+      "example": "Nachspeise|Dessert|süß|essen"
+    },
+    {
+      "noun": "Essig",
+      "zh": "醋",
+      "sense": "Essig|Salat|Öl|sauer",
+      "example": "Essig|Salat|Öl|sauer"
+    },
+    {
+      "noun": "Mehl",
+      "zh": "面粉",
+      "sense": "Mahlen|Getreide|Backen|Nahrungsmittel",
+      "example": "backen|Brot|Kuchen|Getreide"
+    },
+    {
+      "noun": "Dose",
+      "zh": "罐",
+      "sense": "Dose|öffnen|Fisch|Getränk",
+      "example": "Dose|öffnen|Fisch|Getränk"
+    },
+    {
+      "noun": "Kanne",
+      "zh": "壶",
+      "sense": "Kanne|Kaffee|Tee|gießen",
+      "example": "Kanne|Kaffee|Tee|gießen"
+    },
+    {
+      "noun": "Schüssel",
+      "zh": "碗",
+      "sense": "Gefäß|Schale|Salat|Suppe",
+      "example": "Salat|Suppe|Gefäß|Schüssel"
+    },
+    {
+      "noun": "Menü",
+      "zh": "套餐",
+      "sense": "Menü|bestellen|Restaurant|Gericht",
+      "example": "Menü|bestellen|Restaurant|Gericht"
+    },
+    {
+      "noun": "Buffet",
+      "zh": "自助餐",
+      "sense": "Buffet|Restaurant|essen|nehmen",
+      "example": "Buffet|Restaurant|essen|nehmen"
+    },
+    {
+      "noun": "Dessert",
+      "zh": "甜点",
+      "sense": "Dessert|süß|essen|Nachspeise",
+      "example": "Dessert|süß|essen|Nachspeise"
+    },
+    {
+      "noun": "Zwiebel",
+      "zh": "洋葱",
+      "sense": "Gemüse|Speise|Küche|Pflanze",
+      "example": "schneiden|kochen|Salat|Zwiebel"
+    },
+    {
+      "noun": "Pilz",
+      "zh": "蘑菇",
+      "sense": "Pilz|essen|Sauce|sammeln",
+      "example": "Pilz|essen|Sauce|sammeln"
+    },
+    {
+      "noun": "Gericht",
+      "zh": "菜肴",
+      "sense": "Speise|Essen|Restaurant|kochen",
+      "example": "essen|Restaurant|Speise|kochen"
+    },
+    {
+      "noun": "Portion",
+      "zh": "一份",
+      "sense": "Teil|Menge|Essen|Speise",
+      "example": "essen|Restaurant|Portion|bestellen"
+    },
+    {
+      "noun": "Topf",
+      "zh": "锅",
+      "sense": "Topf|kochen|Herd|Deckel",
+      "example": "Topf|kochen|Herd|Deckel"
+    },
+    {
+      "noun": "Löffel",
+      "zh": "勺子",
+      "sense": "Löffel|essen|Suppe|Tisch",
+      "example": "Löffel|essen|Suppe|Tisch"
+    },
+    {
+      "noun": "Rezept",
+      "zh": "食谱",
+      "sense": "Kochrezept|Zubereitung|Speise|Backen",
+      "example": "kochen|backen|Zutaten|Gericht"
+    },
+    {
+      "noun": "Zucker",
+      "zh": "糖",
+      "sense": "Zucker|Kaffee|süß|Teelöffel",
+      "example": "Zucker|Kaffee|süß|Teelöffel"
+    },
+    {
+      "noun": "Salz",
+      "zh": "盐",
+      "sense": "Salz|Pfeffer|streuen|würzen",
+      "example": "Salz|Pfeffer|streuen|würzen"
+    },
+    {
+      "noun": "Öl",
+      "zh": "油",
+      "sense": "Speiseöl|Pflanzenöl|Olivenöl|Fett",
+      "example": "Salat|braten|Oliven|Flasche"
+    },
+    {
+      "noun": "Flasche",
+      "zh": "瓶子",
+      "sense": "Behälter|Glasflasche|Getränk",
+      "example": "Wein|Wasser|trinken|Glas"
+    },
+    {
+      "noun": "Tisch",
+      "zh": "桌子",
+      "sense": "Möbel|Tischplatte|Essen",
+      "example": "Restaurant|essen|Tisch|Stuhl"
+    }
+  ]
+}

@@ -1,0 +1,1000 @@
+{
+  "source": "de.wiktionary.org MediaWiki API + DWDS Goethe A1/A2/B1 word lists",
+  "fetched": "2026-12-08",
+  "pack": "b1",
+  "articles": [
+    "den",
+    "die",
+    "das"
+  ],
+  "dwds": {
+    "source": "DWDS Goethe A1/A2/B1 word lists (https://www.dwds.de/api)",
+    "checked": 28,
+    "matched": 28,
+    "missing": [],
+    "mismatches": []
+  },
+  "words": [
+    {
+      "noun": "Pfeffer",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Pfeffer",
+      "zh": "胡椒",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Gewürz|Pfefferkorn|streuen",
+      "senseText": "die getrockneten, meist auch gemahlenen Früchte der Pfefferpflanze; ein sehr beliebtes scharfes Gewürz",
+      "example": "Die starke Prise Pfeffer im Eintopf ließ ihm die Tränen in die Augen steigen.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Pfeffer",
+      "revid": 10662003,
+      "timestamp": "2026-05-13T12:56:58Z",
+      "dwds": {
+        "level": "B1",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Pfeffer",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Vorspeise",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Vorspeise",
+      "zh": "前菜",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Vorspeise|essen|Gericht|Restaurant",
+      "senseText": "",
+      "example": "Als Vorspeise gibt es heute Tomatensuppe.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Vorspeise",
+      "revid": 10393985,
+      "timestamp": "2025-09-13T10:48:23Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Vorspeise",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Zutat",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Zutat",
+      "zh": "食材",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Zutat|kochen|Gericht|Rezept",
+      "senseText": "",
+      "example": "Ich muss noch die Zutaten für die Suppe heute Abend einkaufen.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Zutat",
+      "revid": 10440502,
+      "timestamp": "2025-10-31T12:11:19Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Zutat",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Gewürz",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Gewürz",
+      "zh": "香料",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Gewürz|kochen|Salz|Pfeffer",
+      "senseText": "",
+      "example": "Mit den passenden Gewürzen wird dieser Auflauf sehr gut schmecken.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Gew%C3%BCrz",
+      "revid": 10636416,
+      "timestamp": "2026-04-14T16:54:49Z",
+      "dwds": {
+        "level": "B1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Gew%C3%BCrz",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Mahlzeit",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Mahlzeit",
+      "zh": "一餐",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Mahlzeit|essen|Mittag|Abend",
+      "senseText": "Einnahme des (gemeinschaftlichen) Essens, des Mahls",
+      "example": "„Die Mahlzeit wurde mit einem Pudding beschlossen; in beträchtlichen Mengen.“",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Mahlzeit",
+      "revid": 10817679,
+      "timestamp": "2026-11-03T08:56:29Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Mahlzeit",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Pfanne",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Pfanne",
+      "zh": "平底锅",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Kochgeschirr|braten|Herd|Pfanne",
+      "senseText": "flaches Gefäß zum Braten auf dem Herd.",
+      "example": "Man kann Eier in der Pfanne braten.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Pfanne",
+      "revid": 10689371,
+      "timestamp": "2026-06-06T18:54:46Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Pfanne",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Imbiss",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Imbiss",
+      "zh": "小吃",
+      "zhDictionary": "小吃",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Imbiss|essen|klein|Restaurant",
+      "senseText": "Stand, Kantine, Kiosk oder Stube, wo man eine kleine Zwischenmahlzeit kaufen und einnehmen kann",
+      "example": "Lass uns mal eben zum Imbiss gehen!",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Imbiss",
+      "revid": 10823547,
+      "timestamp": "2026-11-11T11:44:18Z",
+      "dwds": {
+        "level": "B1",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Imbiss",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Nachspeise",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Nachspeise",
+      "zh": "甜点",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Nachspeise|Dessert|süß|essen",
+      "senseText": "abschließender Gang eines mehrgängigen Essens",
+      "example": "Was nimmst du als Nachspeise?",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Nachspeise",
+      "revid": 9666506,
+      "timestamp": "2023-01-15T11:13:04Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Nachspeise",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Essig",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Essig",
+      "zh": "醋",
+      "zhDictionary": "醋",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Essig|Salat|Öl|sauer",
+      "senseText": "sauer schmeckendes Würz- und Konservierungsmittel, das aus alkoholhaltigen Getränken gewonnen wird",
+      "example": "In unserem Kaufhaus kann man verschiedene Essige erwerben.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Essig",
+      "revid": 10819890,
+      "timestamp": "2026-11-05T09:56:20Z",
+      "dwds": {
+        "level": "B1",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Essig",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Mehl",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Mehl",
+      "zh": "面粉",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Mahlen|Getreide|Backen|Nahrungsmittel",
+      "senseText": "meist aus gemahlenen Getreidekörnern gewonnenes pulverförmiges Produkt",
+      "example": "Zum Brotbacken benötigt man Mehl.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Mehl",
+      "revid": 10685288,
+      "timestamp": "2026-06-02T18:19:43Z",
+      "dwds": {
+        "level": "B1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Mehl",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Dose",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Dose",
+      "zh": "罐",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Dose|öffnen|Fisch|Getränk",
+      "senseText": "",
+      "example": "Die Nahrungsmittel sind in der Dose konserviert.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Dose",
+      "revid": 10826220,
+      "timestamp": "2026-11-15T23:59:57Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Dose",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Kanne",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Kanne",
+      "zh": "壶",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Kanne|Kaffee|Tee|gießen",
+      "senseText": "",
+      "example": "In diese Kanne passen 1,8 Liter.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Kanne",
+      "revid": 10605946,
+      "timestamp": "2026-03-12T19:27:06Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Kanne",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Schüssel",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Schüssel",
+      "zh": "碗",
+      "zhDictionary": "碗",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Gefäß|Schale|Salat|Suppe",
+      "senseText": "Schale für Lebensmittel",
+      "example": "Hol doch mal die Schüssel aus dem Schrank.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Sch%C3%BCssel",
+      "revid": 10646740,
+      "timestamp": "2026-04-26T20:04:37Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Sch%C3%BCssel",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Menü",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Menü",
+      "zh": "套餐",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Menü|bestellen|Restaurant|Gericht",
+      "senseText": "",
+      "example": "Das Menü in diesem Restaurant ist sehr abwechslungsreich.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Men%C3%BC",
+      "revid": 10534486,
+      "timestamp": "2026-01-24T09:55:55Z",
+      "dwds": {
+        "level": "B1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Men%C3%BC",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Buffet",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Buffet",
+      "zh": "自助餐",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Buffet|Restaurant|essen|nehmen",
+      "senseText": "",
+      "example": "„Drei große Tische waren in Hufeisenform zu einem Buffet aufgebaut.“",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Buffet",
+      "revid": 10719517,
+      "timestamp": "2026-07-24T16:32:17Z",
+      "dwds": {
+        "level": "B1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Buffet",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Dessert",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Dessert",
+      "zh": "甜点",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Dessert|süß|essen|Nachspeise",
+      "senseText": "letzter, oft süßer Gang einer Mahlzeit",
+      "example": "Und zum Dessert gibt es frische Erdbeeren mit Schlagsahne.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Dessert",
+      "revid": 10562320,
+      "timestamp": "2026-02-19T18:11:07Z",
+      "dwds": {
+        "level": "B1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Dessert",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Zwiebel",
+      "genus": "f",
+      "genera": [
+        "f",
+        "m"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Zwiebel",
+      "zh": "洋葱",
+      "zhDictionary": "洋蔥",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Gemüse|Speise|Küche|Pflanze",
+      "senseText": "ausdauernde krautige Pflanze mit röhrigen Laubblättern und kugelförmigen Scheindolden",
+      "example": "Ich mag Zwiebeln nicht.",
+      "exampleTranslation": "我不喜欢葱。",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/8701083",
+      "exampleLicense": "CC BY 2.0 FR",
+      "url": "https://de.wiktionary.org/wiki/Zwiebel",
+      "revid": 10660233,
+      "timestamp": "2026-05-11T03:08:21Z",
+      "dwds": {
+        "level": "B1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Zwiebel",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Pilz",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Pilz",
+      "zh": "蘑菇",
+      "zhDictionary": "菌",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Pilz|essen|Sauce|sammeln",
+      "senseText": "meist Fruchtkörper von Speisepilzen, auch bei nicht essbaren Pilzen",
+      "example": "Wir sammeln Pilze.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Pilz",
+      "revid": 10827299,
+      "timestamp": "2026-11-18T11:41:09Z",
+      "dwds": {
+        "level": "B1",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Pilz",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Gericht",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Gericht",
+      "zh": "菜肴",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Speise|Essen|Restaurant|kochen",
+      "senseText": "(staatliches) Organ, dessen Aufgabe es ist, vorgetragene Fälle anzuhören und über sie unter Beachtung der Rechtslage zu entscheiden",
+      "example": "Was ist bei euch das besonderste Gericht?",
+      "exampleTranslation": "你们那儿什么菜最有特色。",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/9608133",
+      "exampleLicense": "CC BY 2.0 FR",
+      "url": "https://de.wiktionary.org/wiki/Gericht",
+      "revid": 10655367,
+      "timestamp": "2026-05-04T10:17:07Z",
+      "dwds": {
+        "level": "A2",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Gericht#1",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Portion",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Portion",
+      "zh": "一份",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Teil|Menge|Essen|Speise",
+      "senseText": "bestimmte Menge",
+      "example": "Wir geben ihnen große Portionen mit.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Portion",
+      "revid": 10538943,
+      "timestamp": "2026-01-26T04:53:54Z",
+      "dwds": {
+        "level": "A2",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Portion",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Topf",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Topf",
+      "zh": "锅",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Topf|kochen|Herd|Deckel",
+      "senseText": "Kochtopf",
+      "example": "Die Spaghetti kochen im Topf.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Topf",
+      "revid": 10681522,
+      "timestamp": "2026-05-30T10:02:40Z",
+      "dwds": {
+        "level": "A2",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Topf",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Löffel",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Löffel",
+      "zh": "勺子",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Löffel|essen|Suppe|Tisch",
+      "senseText": "Teil des Bestecks zum Schöpfen, Rühren, Aufnehmen von Flüssigkeiten, insbesondere von Breien, Getränken, Mus, Suppen und Soßen; kurz für Esslöffel, Kaffeelöffel oder Teelöffel",
+      "example": "Er hat die Suppe mit dem Löffel gegessen.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/L%C3%B6ffel",
+      "revid": 10833246,
+      "timestamp": "2026-11-25T19:52:55Z",
+      "dwds": {
+        "level": "A2",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/L%C3%B6ffel",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Rezept",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Rezept",
+      "zh": "食谱",
+      "zhDictionary": "菜谱",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Kochrezept|Zubereitung|Speise|Backen",
+      "senseText": "Anleitung zur Mischung, Mischreihenfolge und Verarbeitung von Substanzen, um eine Speise oder Anderes zuzubereiten",
+      "example": "Ich werde diesmal nicht nach Rezept kochen.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Rezept",
+      "revid": 10532260,
+      "timestamp": "2026-01-21T22:28:22Z",
+      "dwds": {
+        "level": "A2",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Rezept",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Zucker",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Zucker",
+      "zh": "糖",
+      "zhDictionary": "糖",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Zucker|Kaffee|süß|Teelöffel",
+      "senseText": "ein aus Pflanzen gewonnenes, süß schmeckendes Nahrungsmittel",
+      "example": "Ich trinke meinen Kaffee immer mit Zucker.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Zucker",
+      "revid": 10690194,
+      "timestamp": "2026-06-07T18:29:59Z",
+      "dwds": {
+        "level": "A2",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Zucker",
+        "accusative": "den",
+        "match": true
+      }
+    },
+    {
+      "noun": "Salz",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Salz",
+      "zh": "盐",
+      "zhDictionary": "鹽",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Salz|Pfeffer|streuen|würzen",
+      "senseText": "Natriumchlorid, Kochsalz",
+      "example": "Eine Prise Salz in die Suppe kann nicht schaden.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Salz",
+      "revid": 10808481,
+      "timestamp": "2026-10-26T16:18:09Z",
+      "dwds": {
+        "level": "A1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/Salz",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Öl",
+      "genus": "n",
+      "genera": [
+        "n"
+      ],
+      "article": "das",
+      "art": 2,
+      "accusative": "Öl",
+      "zh": "油",
+      "zhDictionary": "油",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Speiseöl|Pflanzenöl|Olivenöl|Fett",
+      "senseText": "nur Sortenplural: fettige, schmierige Flüssigkeit",
+      "example": "Öl schwimmt auf Wasser.",
+      "exampleTranslation": "油漂浮在水上。",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/3794364",
+      "exampleLicense": "CC BY 2.0 FR",
+      "url": "https://de.wiktionary.org/wiki/%C3%96l",
+      "revid": 10730206,
+      "timestamp": "2026-08-03T14:49:30Z",
+      "dwds": {
+        "level": "A1",
+        "article": "das",
+        "genus": "n",
+        "genera": [
+          "neutr."
+        ],
+        "url": "https://www.dwds.de/wb/%C3%96l",
+        "accusative": "das",
+        "match": true
+      }
+    },
+    {
+      "noun": "Flasche",
+      "genus": "f",
+      "genera": [
+        "f"
+      ],
+      "article": "die",
+      "art": 1,
+      "accusative": "Flasche",
+      "zh": "瓶子",
+      "zhDictionary": "瓶子",
+      "zhSource": "seed-override",
+      "zhCode": "zh",
+      "sense": "Behälter|Glasflasche|Getränk",
+      "senseText": "",
+      "example": "„Eine halbgeleerte Flasche Wein stand noch auf dem Tisch.“",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Flasche",
+      "revid": 10823005,
+      "timestamp": "2026-11-10T18:24:05Z",
+      "dwds": {
+        "level": "A1",
+        "article": "die",
+        "genus": "f",
+        "genera": [
+          "fem."
+        ],
+        "url": "https://www.dwds.de/wb/Flasche",
+        "accusative": "die",
+        "match": true
+      }
+    },
+    {
+      "noun": "Tisch",
+      "genus": "m",
+      "genera": [
+        "m"
+      ],
+      "article": "den",
+      "art": 0,
+      "accusative": "Tisch",
+      "zh": "桌子",
+      "zhDictionary": "",
+      "zhSource": "seed-override",
+      "zhCode": "",
+      "sense": "Möbel|Tischplatte|Essen",
+      "senseText": "Möbelstück, das aus einer Platte mit vier oder drei Beinen oder mittigen Standfuß besteht",
+      "example": "Der Tisch ist für die vielen Personen heute zu klein.",
+      "exampleTranslation": "",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "url": "https://de.wiktionary.org/wiki/Tisch",
+      "revid": 10765537,
+      "timestamp": "2026-09-09T15:13:03Z",
+      "dwds": {
+        "level": "A1",
+        "article": "der",
+        "genus": "m",
+        "genera": [
+          "mask."
+        ],
+        "url": "https://www.dwds.de/wb/Tisch",
+        "accusative": "den",
+        "match": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "goal": "Get every accusative article right. A wrong card costs one of ten mistakes and sends that word back into the pile, where it returns until it is answered right; answering it then pays the lost point back.",
+  "player": "Adult learners from A1 to B1 who want the accusative article to become automatic. The default pack is everyday A1 food vocabulary; the optional B1 pack adds restaurant and kitchen nouns. The grammar target is A1, while dictionary examples may be longer or more advanced.",
+  "rules": [
+    {
+      "id": "K1",
+      "kind": "skill",
+      "statement": "In the accusative singular the definite article changes only for masculine nouns: der Kaffee becomes den Kaffee, while die Suppe keeps die and das Brot keeps das.",
+      "boundary": "exact",
+      "boundaryNote": "Holds for the definite article, singular, in the verb frames the game uses (ich nehme, ich möchte). Plural, dative, genitive, indefinite and possessive articles and adjective endings are outside this game and are not asked. Gender is lexical and is learned with the noun: the ending -e is a hint (die Suppe, die Tasse), not a rule (der Käse, der Apfel). Every noun used here is listed with its gender in game/data/domain.source.txt. A wrong card or a pass costs one of ten chances; a missed word returns until it is answered right, and answering it then pays two points instead of one.",
+      "misconception": "An article is a fixed label of the noun, so the learned form stays the same in a sentence: ich nehme der Kaffee. Learners who default to die treat the ending as decoration instead of case marking.",
+      "misconceptionSource": "Hypothesised from the A1 error this game measures: picking the nominative article, or one fixed article, for every noun. No published error corpus is cited, so treat the misconception as a working hypothesis.",
+      "source": "German accusative paradigm of the definite article (den, die, das) as described in Duden's grammar guidance on article declension and taught in every A1 course book. The 28 nouns and their genders were fetched from de.wiktionary.org by scripts/sync_lexicon.py and stored with revision ids in qa/lexicon.json; the Chinese UI glosses are seed overrides in scripts/lexicon.seeds.json. Examples are de.wiktionary.org where a suitable sense exists, otherwise Tatoeba (CC BY 2.0 FR). A teacher's review of the word list is still pending. The DWDS Goethe A1/A2/B1 word lists are used as a second source for level, genus and article; qa/lexicon.json records every match and mismatch.",
+      "dependsOn": [],
+      "mechanic": "Every customer orders one or two nouns. The three stations are the article cards den, die and das, and only the noun's accusative article finishes it. A wrong card costs one mistake, spends that ticket and puts the word back into the pile at a pseudo-random place, so it is dealt again later; answering it then pays two points instead of one. Ten mistakes end the shift, so covering the 28 words is the win.",
+      "verification": "Authoring check 'K1 masculine noun takes den': the first order accepts station-0 and rejects station-1 and station-2 with the tag K1:violate; verify --only groundTruth replays it on fixed seeds, and verify --only coverage checks both tags are offered.",
+      "transfer": [
+        "Say the right article for an unseen masculine noun in the same frame, for example den Teller or den Fisch.",
+        "Explain why die Suppe does not change in ich nehme die Suppe while der Kaffee does."
+      ]
+    }
+  ]
+}

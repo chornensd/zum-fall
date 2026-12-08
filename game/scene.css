@@ -1,0 +1,27 @@
+.annotation.order-ticket {
+  padding: var(--ga-space-sm); border: var(--ga-border) solid var(--ga-ink);
+  box-shadow: var(--ga-shadow); rotate: -2deg; font-weight: var(--ga-weight);
+}
+.annotation.name { border: var(--ga-border) solid var(--ga-ink); border-radius: var(--ga-radius-edge); }
+.annotation.current { background: var(--ga-ink); color: var(--ga-surface); }
+.station { min-height: 50px; }
+.measure.clock { border-radius: var(--ga-radius-edge); }
+#mast h1, #mast .goal { color: var(--ga-ink); background: var(--ga-surface); }
+
+/* Choice preview: what the card would make of the sentence, and what it costs. */
+.action-preview { display: block; margin-top: 2px; font-size: var(--ga-type-readable); line-height: 1.15; }
+.action-delta { display: block; opacity: .7; }
+/* Keep painted panels tight around their copy so the art checks see them as text, not empty boxes. */
+.annotation.order-ticket { padding: 3px 5px; }
+.annotation.speech { width: min(150px, 42vw); padding: 4px 6px; }
+
+.annotation.order-ticket, .annotation.speech { inline-size: max-content; }
+.annotation.order-ticket { max-inline-size: min(300px, 58vw); }
+
+.annotation.order-ticket { white-space: pre-line; }
+
+.action-sub { font-size: var(--ga-type-readable); }
+
+.station.reveal { outline: 3px solid var(--ga-success); outline-offset: 2px; }
+.annotation.breakdown { padding: 6px 9px; font-size: var(--ga-type-readable); line-height: 1.35;
+  white-space: pre-line; border: var(--ga-border) solid var(--ga-ink); box-shadow: var(--ga-shadow); }

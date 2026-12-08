@@ -1,0 +1,318 @@
+{
+  "id": "zum-fall",
+  "title": "Zum Fall",
+  "version": "0.1.0",
+  "engine": "plain",
+  "genre": "Room Management",
+  "workflow": "management-sim",
+  "entry": "game/index.html",
+  "domain": "German accusative definite articles (den, die, das); default A1 food pack plus a B1 restaurant pack, with dictionary examples at A2/B1 where available.",
+  "knowledgeGoal": "Choose the accusative definite article for a noun: masculine der becomes den, feminine die and neuter das keep their nominative form. Missed words come back until they are answered right.",
+  "minutes": 8,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "look": {
+    "style": "paper-cut",
+    "dimension": "2.5d",
+    "stylisation": "Room Management",
+    "camera": "Three-quarter cutaway with three live stations along the front",
+    "palette": [
+      "#f1ce9b",
+      "#fff3d1",
+      "#322c33",
+      "#983f34",
+      "#ffffff",
+      "#852c34",
+      "#3f705e",
+      "#c48e72",
+      "#564053",
+      "#b88356"
+    ],
+    "conceit": "bakery"
+  },
+  "art": {
+    "line": "code",
+    "staging": {
+      "grounding": "not-applicable",
+      "reason": "2.5d paper-cut canvas: figures stand on a painted counter, so there is no ground contact or rig root to sample"
+    }
+  },
+  "onboarding": {
+    "firstAction": "station-0"
+  },
+  "runCard": {
+    "copy": {
+      "zh-CN": {
+        "title": "Zum Fall 小馆",
+        "description": "按客人说的句子补出第四格冠词：阳性用 den，阴性 die 和中性 das 不变。",
+        "success": "打烊前完成的订单",
+        "policies": {
+          "random": "随机点一个冠词，也可能等待。",
+          "informed": "读当前句子的名词，选出正确冠词。"
+        }
+      },
+      "en": {
+        "title": "Zum Fall",
+        "description": "Fill in the accusative article the sentence needs: den for masculine, while die and das stay the same.",
+        "success": "Orders served before closing",
+        "policies": {
+          "random": "Picks a legal article at random, including waiting.",
+          "informed": "Reads the noun in the order and picks its accusative article."
+        }
+      },
+      "de": {
+        "title": "Zum Fall",
+        "description": "Setz den Akkusativartikel ein: den für Maskulinum, die und das bleiben gleich.",
+        "success": "Bestellungen vor Feierabend",
+        "policies": {
+          "random": "Wählt zufällig einen Artikel, auch Warten.",
+          "informed": "Liest das Nomen in der Bestellung und wählt den Akkusativartikel."
+        }
+      }
+    }
+  },
+  "firstlook": {
+    "zh-CN": {
+      "about": [
+        "Zum Fall 小馆",
+        "德语第四格冠词"
+      ],
+      "goal": [
+        "关门前端出 40 份订单。"
+      ],
+      "firstAction": [
+        "den",
+        "阳性冠词"
+      ],
+      "confirmed": [
+        "den Kaffee，对了。"
+      ],
+      "nextAction": [
+        "die",
+        "阴性冠词"
+      ]
+    },
+    "en": {
+      "about": [
+        "Zum Fall",
+        "The German accusative article"
+      ],
+      "goal": [
+        "Serve 40 orders before closing."
+      ],
+      "firstAction": [
+        "den",
+        "the masculine article"
+      ],
+      "confirmed": [
+        "Den Kaffee, right."
+      ],
+      "nextAction": [
+        "die",
+        "the feminine article"
+      ]
+    },
+    "de": {
+      "about": [
+        "Zum Fall",
+        "Der Akkusativ im Deutschen"
+      ],
+      "goal": [
+        "Serviere 40 Bestellungen vor Feierabend."
+      ],
+      "firstAction": [
+        "den",
+        "der maskuline Artikel"
+      ],
+      "confirmed": [
+        "Den Kaffee, richtig."
+      ],
+      "nextAction": [
+        "die",
+        "der feminine Artikel"
+      ]
+    }
+  },
+  "anim": {
+    "cases": [
+      {
+        "id": "opening-station-0",
+        "seed": 1,
+        "prefix": [],
+        "action": "station-0"
+      },
+      {
+        "id": "opening-station-1",
+        "seed": 1,
+        "prefix": [],
+        "action": "station-1"
+      },
+      {
+        "id": "opening-station-2",
+        "seed": 1,
+        "prefix": [],
+        "action": "station-2"
+      },
+      {
+        "id": "closing-station-0",
+        "seed": 1,
+        "prefix": [
+          "station-0"
+        ],
+        "action": "station-0"
+      },
+      {
+        "id": "closing-station-1",
+        "seed": 1,
+        "prefix": [
+          "station-0"
+        ],
+        "action": "station-1"
+      },
+      {
+        "id": "closing-station-2",
+        "seed": 1,
+        "prefix": [
+          "station-0"
+        ],
+        "action": "station-2"
+      }
+    ]
+  },
+  "i18n": {
+    "default": "zh-CN",
+    "locales": [
+      "zh-CN",
+      "de",
+      "en"
+    ],
+    "dir": "game/i18n",
+    "viewports": {
+      "phone": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3
+      }
+    }
+  },
+  "baselines": {
+    "informed": "agents/informed.mjs"
+  },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "properties": {
+        "round": {
+          "type": "integer"
+        },
+        "cleared": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "score": {
+          "type": "integer"
+        },
+        "penalties": {
+          "type": "integer"
+        },
+        "chances": {
+          "type": "integer"
+        },
+        "pressure": {
+          "type": "number"
+        },
+        "guest": {
+          "type": "integer"
+        },
+        "part": {
+          "type": "integer"
+        },
+        "queue": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          }
+        },
+        "slots": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "kind": {
+          "type": "string"
+        },
+        "chunks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "actionSpace": {
+      "station-0": {},
+      "station-1": {},
+      "station-2": {},
+      "wait": {}
+    },
+    "seats": {
+      "mode": "turn",
+      "ids": [
+        "player"
+      ]
+    },
+    "tasks": {
+      "difficulties": [
+        0,
+        1,
+        2
+      ],
+      "defaultDifficulty": 2,
+      "scenarios": [
+        "solo"
+      ],
+      "splits": {
+        "train": {
+          "from": 100000,
+          "to": 199999
+        },
+        "heldout": {
+          "from": 400000,
+          "to": 499999
+        },
+        "showcase": {
+          "from": 700000,
+          "to": 709999
+        }
+      }
+    },
+    "capabilities": [
+      {
+        "id": "deadline-service",
+        "description": "Pick the accusative article the sentence needs; a wrong card or a pass burns one of ten chances and sends that word back into the pile until it is answered right.",
+        "eval": {
+          "split": "heldout",
+          "scenario": "solo",
+          "metrics": [
+            "verified success",
+            "successful rounds"
+          ]
+        },
+        "leakCheck": "Change unrevealed future rounds and RNG while keeping the current round visible."
+      }
+    ]
+  },
+  "ux": {
+    "numericMeters": false,
+    "turnLimits": false
+  }
+}

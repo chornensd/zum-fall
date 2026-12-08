@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "并不需要评审，借用德语在线词典进行对照评审就行，你把东西搞复杂了，另外，looks这个，中德要分离，对于游戏，要求，前面做错，扣分，扣除一定分数停止，而且错误项目要求会在之后随机再次出现直到作对。作对再次出现在错题可以回复得分。说起来，你在openbot里的回复我其实是无法自己点开网站连接的，你直接跳转便是\n可以再加一个连词成句子，以及结构拆解模块。犯错方面，采取你的错误时高亮正确答案。HUD这个的话，我只能说，或许这个只能你自己想办法了",
+  "requirements": [
+    {
+      "id": "R1",
+      "source": "template",
+      "text": "The named first action advances the live rules and succeeds.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["station-0"],
+        "expect": "st === \"playing\" && s.turn === 1 && s.ok"
+      }
+    },
+    {
+      "id": "R2",
+      "source": "user",
+      "quote": "前面做错，扣分，扣除一定分数停止，而且错误项目要求会在之后随机再次出现直到作对。",
+      "text": "A wrong article costs one point and one of the ten chances, does not clear the word, and puts that word back into the pile so it is dealt again.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["station-1"],
+        "expect": "st === \"playing\" && s.penalties === 1 && s.score === 0 && s.cleared === 0 && s.missed.includes(0) && s.pending.includes(0) && s.reveal && s.reveal.art === 0"
+      }
+    },
+    {
+      "id": "R3",
+      "source": "user",
+      "quote": "扣除一定分数停止",
+      "text": "The shift stops when the mistake budget is spent: ten passes end the run without clearing a word.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait", "wait"],
+        "expect": "st === \"lost\" && s.penalties === 10 && s.chances === 0 && s.cleared === 0"
+      }
+    },
+    {
+      "id": "R4",
+      "source": "user",
+      "quote": "作对再次出现在错题可以回复得分。",
+      "text": "A missed word that returns and is then answered right pays the lost point back (+2 instead of +1) and leaves the missed list.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["station-1", "station-2", "station-1", "station-0", "station-1", "station-1", "station-0", "station-2", "station-0", "station-1", "station-0", "station-2", "station-0", "station-2", "station-0", "station-1"],
+        "expect": "st === \"playing\" && s.penalties === 1 && s.points === 8 && s.cleared === 7 && !s.missed.includes(0) && s.lastDone && s.lastDone.word === 0 && s.notice === \"ticketRepaid\""
+      }
+    },
+    {
+      "id": "R5",
+      "source": "user",
+      "quote": "犯错方面，采取你的错误时高亮正确答案。",
+      "text": "A wrong answer exposes the correct form (article, noun and gender) in the rules state, so the view can reveal it instead of leaving the learner guessing.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["station-1"],
+        "expect": "s.reveal && s.reveal.kind === \"article\" && s.reveal.noun === \"Kaffee\" && s.reveal.art === 0 && s.reveal.station === 0"
+      }
+    },
+    {
+      "id": "R6",
+      "source": "user",
+      "quote": "可以再加一个连词成句子，以及结构拆解模块。",
+      "text": "The counter deals sentence-building tickets: three chunks are placed subject-verb-object, and the finished sentence feeds the structure breakdown through lastDone.",
+      "check": {
+        "kind": "state",
+        "seed": 1,
+        "script": ["station-0", "station-2", "station-1", "station-0"],
+        "expect": "st === \"playing\" && s.cleared === 2 && s.lastDone && s.lastDone.kind === \"assemble\" && s.lastDone.chunks.length === 3 && s.part === 0"
+      }
+    }
+  ]
+}

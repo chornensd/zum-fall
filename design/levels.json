@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "beats": [
+    {
+      "id": "opening",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "newConcepts": [
+        "Masculine nouns take den in the accusative; feminine and neuter keep die and das."
+      ],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Read the order and pick the accusative article the noun needs."
+    },
+    {
+      "id": "closing",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "newConcepts": [],
+      "rules": [
+        "K1"
+      ],
+      "goal": "Keep the article right while whole sentences have to be built as well."
+    }
+  ],
+  "sessionMinutes": 8,
+  "turnPressure": {
+    "turnPath": [
+      "turn"
+    ],
+    "pressurePath": [
+      "pressure"
+    ],
+    "checkpoints": [
+      {
+        "turn": 0,
+        "intendedDifficulty": 1
+      },
+      {
+        "turn": 12,
+        "intendedDifficulty": 3
+      },
+      {
+        "turn": 24,
+        "intendedDifficulty": 5
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "browserTier": 2,
+  "family": "room-management",
+  "words": [
+    {
+      "noun": "Kaffee",
+      "art": 0,
+      "zh": "咖啡",
+      "example": "Ich trinke eine Tasse Kaffee.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Suppe",
+      "art": 1,
+      "zh": "汤",
+      "example": "Morgens bekam die Patientin eine klare Suppe.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Brot",
+      "art": 2,
+      "zh": "面包",
+      "example": "Heute habe ich ein ungesäuertes Brot gebacken.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Saft",
+      "art": 0,
+      "zh": "果汁",
+      "example": "Ich trinke ein Glas frisch gepressten Saftes.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Pizza",
+      "art": 1,
+      "zh": "披萨",
+      "example": "Am liebsten esse ich mit Salami belegte Pizza.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Wasser",
+      "art": 2,
+      "zh": "水",
+      "example": "Trink Wasser.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Apfel",
+      "art": 0,
+      "zh": "苹果",
+      "example": "Der Apfel ist eine Obstart.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Milch",
+      "art": 1,
+      "zh": "牛奶",
+      "example": "Trink Milch!",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Bier",
+      "art": 2,
+      "zh": "啤酒",
+      "example": "Wollen wir ein Glas, eine Flasche, einen Humpen, eine Maß, einen Krug oder eine Dose Bier trinken?",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Tee",
+      "art": 0,
+      "zh": "茶",
+      "example": "Trink Tee.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Cola",
+      "art": 1,
+      "zh": "可乐",
+      "example": "Zwei Hamburger und eine Cola, bitte!",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Eis",
+      "art": 2,
+      "zh": "冰淇淋",
+      "example": "Wir haben kein Eis.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Salat",
+      "art": 0,
+      "zh": "沙拉",
+      "example": "Ich mache den Salat mit Zitrone an.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Wurst",
+      "art": 1,
+      "zh": "香肠",
+      "example": "Wollen Sie Speck oder Wurst?",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Käse",
+      "art": 0,
+      "zh": "奶酪",
+      "example": "Ich esse Käse.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Gabel",
+      "art": 1,
+      "zh": "叉子",
+      "example": "Mit der Gabel spieße ich das Fleisch auf.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Glas",
+      "art": 2,
+      "zh": "玻璃杯",
+      "example": "Ein Glas Wein, bitte.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Kuchen",
+      "art": 0,
+      "zh": "蛋糕",
+      "example": "„Wir gingen dann in die Konditorei, und es gab dort sehr viele Kuchen und Torten in einer langen Vitrine.“",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Butter",
+      "art": 1,
+      "zh": "黄油",
+      "example": "Butter ist ein wertvolles Nahrungsmittel.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Messer",
+      "art": 2,
+      "zh": "刀",
+      "example": "Das Messer der Brotmaschine kann auch entnommen und geschliffen werden.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Reis",
+      "art": 0,
+      "zh": "米饭",
+      "example": "Die größten Produzenten von Reis sind asiatische Länder.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Tasse",
+      "art": 1,
+      "zh": "杯子",
+      "example": "Eine Tasse Tee bitte!",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Ei",
+      "art": 2,
+      "zh": "鸡蛋",
+      "example": "Die Suppe wird mit geschlagenem Ei gebunden.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Fisch",
+      "art": 0,
+      "zh": "鱼",
+      "example": "Ich hasse Fisch.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Kartoffel",
+      "art": 1,
+      "zh": "土豆",
+      "example": "Ich mag Kartoffeln.",
+      "exampleSource": "Tatoeba"
+    },
+    {
+      "noun": "Frühstück",
+      "art": 2,
+      "zh": "早餐",
+      "example": "Zum Frühstück isst Jutta täglich eine Schüssel Müsli.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Teller",
+      "art": 0,
+      "zh": "盘子",
+      "example": "Er füllte sich einen riesigen Berg auf den Teller.",
+      "exampleSource": "de.wiktionary.org"
+    },
+    {
+      "noun": "Hähnchen",
+      "art": 2,
+      "zh": "鸡肉",
+      "example": "Während der BSE-Krise haben die Leute mehr Hähnchen gegessen.",
+      "exampleSource": "de.wiktionary.org"
+    }
+  ],
+  "guests": 3,
+  "gaps": 2,
+  "mistakesAllowed": 10,
+  "pointsRight": 1,
+  "pointsRepaid": 2
+}

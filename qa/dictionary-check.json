@@ -1,0 +1,581 @@
+{
+  "source": "de.wiktionary.org MediaWiki API + DWDS Goethe lists",
+  "checked": 28,
+  "fetched": "2026-12-08",
+  "mismatches": [],
+  "dwds": {
+    "source": "DWDS Goethe A1/A2/B1 word lists (https://www.dwds.de/api)",
+    "checked": 27,
+    "matched": 27,
+    "missing": [
+      "Cola"
+    ],
+    "mismatches": []
+  },
+  "rows": [
+    {
+      "noun": "Kaffee",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Kaffee",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Kaffee",
+      "revid": 10823573,
+      "zh": "咖啡",
+      "zhSource": "seed-override",
+      "example": "Ich trinke eine Tasse Kaffee.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Suppe",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Suppe",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Suppe",
+      "revid": 10680015,
+      "zh": "汤",
+      "zhSource": "seed-override",
+      "example": "Morgens bekam die Patientin eine klare Suppe.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Brot",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Brot",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Brot",
+      "revid": 10846310,
+      "zh": "面包",
+      "zhSource": "seed-override",
+      "example": "Heute habe ich ein ungesäuertes Brot gebacken.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Saft",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Saft",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Saft",
+      "revid": 10655428,
+      "zh": "果汁",
+      "zhSource": "seed-override",
+      "example": "Ich trinke ein Glas frisch gepressten Saftes.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Pizza",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Pizza",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Pizza",
+      "revid": 10629498,
+      "zh": "披萨",
+      "zhSource": "seed-override",
+      "example": "Am liebsten esse ich mit Salami belegte Pizza.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Wasser",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Wasser",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Wasser",
+      "revid": 10846364,
+      "zh": "水",
+      "zhSource": "seed-override",
+      "example": "Trink Wasser.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/6766214",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Apfel",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Apfel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Apfel",
+      "revid": 10693133,
+      "zh": "苹果",
+      "zhSource": "seed-override",
+      "example": "Der Apfel ist eine Obstart.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Milch",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Milch",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Milch",
+      "revid": 10824673,
+      "zh": "牛奶",
+      "zhSource": "seed-override",
+      "example": "Trink Milch!",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/5984470",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Bier",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Bier",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Bier",
+      "revid": 10844388,
+      "zh": "啤酒",
+      "zhSource": "seed-override",
+      "example": "Wollen wir ein Glas, eine Flasche, einen Humpen, eine Maß, einen Krug oder eine Dose Bier trinken?",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Tee",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Tee",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Tee",
+      "revid": 10846460,
+      "zh": "茶",
+      "zhSource": "seed-override",
+      "example": "Trink Tee.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/12258498",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Cola",
+      "game_article": "die",
+      "accepted_genera": [
+        "f",
+        "n"
+      ],
+      "akkusativ_singular": "Cola",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Cola",
+      "revid": 10640546,
+      "zh": "可乐",
+      "zhSource": "seed-override",
+      "example": "Zwei Hamburger und eine Cola, bitte!",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/707548",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": null,
+      "dwdsArticle": "",
+      "dwdsMatch": null
+    },
+    {
+      "noun": "Eis",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Eis",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Eis",
+      "revid": 10740915,
+      "zh": "冰淇淋",
+      "zhSource": "seed-override",
+      "example": "Wir haben kein Eis.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/10062173",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Salat",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Salat",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Salat",
+      "revid": 10716111,
+      "zh": "沙拉",
+      "zhSource": "seed-override",
+      "example": "Ich mache den Salat mit Zitrone an.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Wurst",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Wurst",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Wurst",
+      "revid": 10719860,
+      "zh": "香肠",
+      "zhSource": "seed-override",
+      "example": "Wollen Sie Speck oder Wurst?",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/398608",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Käse",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Käse",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/K%C3%A4se",
+      "revid": 10791146,
+      "zh": "奶酪",
+      "zhSource": "seed-override",
+      "example": "Ich esse Käse.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/3813565",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Gabel",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Gabel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Gabel",
+      "revid": 10686913,
+      "zh": "叉子",
+      "zhSource": "seed-override",
+      "example": "Mit der Gabel spieße ich das Fleisch auf.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Glas",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Glas",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Glas",
+      "revid": 10775169,
+      "zh": "玻璃杯",
+      "zhSource": "seed-override",
+      "example": "Ein Glas Wein, bitte.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/8845569",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Kuchen",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Kuchen",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Kuchen",
+      "revid": 10805936,
+      "zh": "蛋糕",
+      "zhSource": "seed-override",
+      "example": "„Wir gingen dann in die Konditorei, und es gab dort sehr viele Kuchen und Torten in einer langen Vitrine.“",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Butter",
+      "game_article": "die",
+      "accepted_genera": [
+        "f",
+        "m",
+        "n"
+      ],
+      "akkusativ_singular": "Butter",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Butter",
+      "revid": 10847362,
+      "zh": "黄油",
+      "zhSource": "seed-override",
+      "example": "Butter ist ein wertvolles Nahrungsmittel.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Messer",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Messer",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Messer",
+      "revid": 10687405,
+      "zh": "刀",
+      "zhSource": "seed-override",
+      "example": "Das Messer der Brotmaschine kann auch entnommen und geschliffen werden.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Reis",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Reis",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Reis",
+      "revid": 10656571,
+      "zh": "米饭",
+      "zhSource": "seed-override",
+      "example": "Die größten Produzenten von Reis sind asiatische Länder.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Tasse",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Tasse",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Tasse",
+      "revid": 10629827,
+      "zh": "杯子",
+      "zhSource": "seed-override",
+      "example": "Eine Tasse Tee bitte!",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/10543616",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Ei",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Ei",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Ei",
+      "revid": 10716697,
+      "zh": "鸡蛋",
+      "zhSource": "seed-override",
+      "example": "Die Suppe wird mit geschlagenem Ei gebunden.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Fisch",
+      "game_article": "den",
+      "accepted_genera": [
+        "m"
+      ],
+      "akkusativ_singular": "Fisch",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Fisch",
+      "revid": 10772805,
+      "zh": "鱼",
+      "zhSource": "seed-override",
+      "example": "Ich hasse Fisch.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/10196310",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Kartoffel",
+      "game_article": "die",
+      "accepted_genera": [
+        "f"
+      ],
+      "akkusativ_singular": "Kartoffel",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Kartoffel",
+      "revid": 10787200,
+      "zh": "土豆",
+      "zhSource": "seed-override",
+      "example": "Ich mag Kartoffeln.",
+      "exampleSource": "Tatoeba",
+      "exampleUrl": "https://tatoeba.org/en/sentences/show/8100271",
+      "exampleLicense": "CC BY 2.0 FR",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "die",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Frühstück",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Frühstück",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Fr%C3%BChst%C3%BCck",
+      "revid": 10700344,
+      "zh": "早餐",
+      "zhSource": "seed-override",
+      "example": "Zum Frühstück isst Jutta täglich eine Schüssel Müsli.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Teller",
+      "game_article": "den",
+      "accepted_genera": [
+        "m",
+        "n"
+      ],
+      "akkusativ_singular": "Teller",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/Teller",
+      "revid": 10689479,
+      "zh": "盘子",
+      "zhSource": "seed-override",
+      "example": "Er füllte sich einen riesigen Berg auf den Teller.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A2",
+      "dwdsArticle": "den",
+      "dwdsMatch": true
+    },
+    {
+      "noun": "Hähnchen",
+      "game_article": "das",
+      "accepted_genera": [
+        "n"
+      ],
+      "akkusativ_singular": "Hähnchen",
+      "match": true,
+      "url": "https://de.wiktionary.org/wiki/H%C3%A4hnchen",
+      "revid": 10223202,
+      "zh": "鸡肉",
+      "zhSource": "seed-override",
+      "example": "Während der BSE-Krise haben die Leute mehr Hähnchen gegessen.",
+      "exampleSource": "de.wiktionary.org",
+      "exampleUrl": "",
+      "exampleLicense": "CC BY-SA 4.0",
+      "dwdsLevel": "A1",
+      "dwdsArticle": "das",
+      "dwdsMatch": true
+    }
+  ]
+}

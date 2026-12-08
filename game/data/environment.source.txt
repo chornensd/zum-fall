@@ -1,0 +1,22 @@
+# Environment source: how the headless agent environment maps to the game
+
+## Actions
+- station-0 = article card "den" (masculine accusative)
+- station-1 = article card "die" (feminine accusative, unchanged)
+- station-2 = article card "das" (neuter accusative, unchanged)
+- wait      = do nothing (idle action, costs 2 time units)
+
+## State
+- queue[guest][part] is the index of a word in game/data/rules.json#words.
+  The correct action is 'station-' + words[index].art; agents resolve it the same
+  way the browser does, so no hidden state is needed.
+- time, target, round, good, bad, guest and part are visible in observe().
+
+## Reward and ending
+- A correct card costs 1 time unit; a wrong card or wait costs 2 and does not
+  advance the order. A round ends when all three guests are served or time hits 0.
+- The episode ends after 20 rounds: won if good >= target, lost otherwise.
+
+## Fidelity
+- Browser and headless run the same rules.js; the kernel seeds reset, snapshot
+  and restore, so a seed replays the same queue in both.

@@ -1,0 +1,10 @@
+qa/shots/
+qa/subsets/
+qa/verification.json
+*.log
+__pycache__/
+*.pyc
+.ga-tmp/
+node_modules/
+.DS_Store
+Thumbs.db
