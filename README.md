@@ -6,9 +6,8 @@ A small browser game for practising the German accusative definite article
 
 **Play:** https://chornensd.github.io/zum-fall/game/
 
-The GitHub Pages site may need to be enabled once for this repository. Locally,
-serve the repository root over HTTP and open `/game/`; ES modules do not load
-from `file://`.
+The game is served from GitHub Pages. Locally, serve the repository root over
+HTTP and open `/game/`; ES modules do not load from `file://`.
 
 ```bash
 python -m http.server 8000
