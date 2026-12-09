@@ -1,173 +1,5455 @@
 {
-  "note": "Words to practise. German lexical facts (genus, accusative, example) are fetched from de.wiktionary.org. zh is the Chinese UI gloss and is kept in this seed because the dictionary translation is often traditional, missing, or names a different sense.",
+  "note": "Goethe-Institut Wortliste A1/A2/B1 nouns; level is the lowest official level. Genus, accusative, example and revision id are fetched from de.wiktionary.org; zh/sense/example are optional overrides.",
   "words": [
     {
-      "noun": "Kaffee",
-      "sense": "Getränk",
-      "zh": "咖啡",
-      "example": "trinken|Tasse|Kanne"
+      "noun": "Abbildung",
+      "level": "B1"
     },
     {
-      "noun": "Suppe",
-      "sense": "Gericht|Speise",
-      "zh": "汤",
-      "example": "essen|Teller|kochen|Löffel|Morgens|bekam"
+      "noun": "Abend",
+      "level": "A1"
     },
     {
-      "noun": "Brot",
-      "sense": "Lebensmittel|Nahrung|Gebäck",
-      "zh": "面包",
-      "example": "backen|essen|Scheibe|Butter"
+      "noun": "Abenteuer",
+      "level": "B1"
     },
     {
-      "noun": "Saft",
-      "sense": "Fruchtflüssigkeit|Obst|trinkbar",
-      "zh": "果汁",
-      "example": "trinken|Glas|Obst|Frucht"
+      "noun": "Abfahrt",
+      "level": "A1"
     },
     {
-      "noun": "Pizza",
-      "sense": "Gericht|Speise",
-      "zh": "披萨",
-      "example": "essen|Ofen|Salami|bestell"
+      "noun": "Abfall",
+      "level": "B1"
     },
     {
-      "noun": "Wasser",
-      "sense": "Getränk|Flüssigkeit",
-      "zh": "水",
-      "example": "trinken|Glas|Flasche|Durst|Mineral"
+      "noun": "Abfalleimer",
+      "level": "B1"
+    },
+    {
+      "noun": "Abflug",
+      "level": "A1"
+    },
+    {
+      "noun": "Abo",
+      "level": "B1"
+    },
+    {
+      "noun": "Absender",
+      "level": "A1"
+    },
+    {
+      "noun": "Absenderin",
+      "level": "B1"
+    },
+    {
+      "noun": "Adresse",
+      "level": "A1"
+    },
+    {
+      "noun": "Affe",
+      "level": "B1"
+    },
+    {
+      "noun": "Ahnung",
+      "level": "A2"
+    },
+    {
+      "noun": "Akku",
+      "level": "B1"
+    },
+    {
+      "noun": "Aktion",
+      "level": "B1"
+    },
+    {
+      "noun": "Aktivität",
+      "level": "B1"
+    },
+    {
+      "noun": "Alarm",
+      "level": "B1"
+    },
+    {
+      "noun": "Alkohol",
+      "level": "B1"
+    },
+    {
+      "noun": "Alltag",
+      "level": "B1"
+    },
+    {
+      "noun": "Alphabet",
+      "level": "B1"
+    },
+    {
+      "noun": "Alternative",
+      "level": "B1"
+    },
+    {
+      "noun": "Ampel",
+      "level": "A2"
+    },
+    {
+      "noun": "Amt",
+      "level": "B1"
+    },
+    {
+      "noun": "Anbieter",
+      "level": "B1"
+    },
+    {
+      "noun": "Anfang",
+      "level": "A1"
+    },
+    {
+      "noun": "Angabe",
+      "level": "B1"
+    },
+    {
+      "noun": "Angebot",
+      "level": "A1"
+    },
+    {
+      "noun": "Ankunft",
+      "level": "A1"
+    },
+    {
+      "noun": "Anlage",
+      "level": "B1"
+    },
+    {
+      "noun": "Anleitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Anmeldung",
+      "level": "A1"
+    },
+    {
+      "noun": "Annonce",
+      "level": "B1"
+    },
+    {
+      "noun": "Anrede",
+      "level": "A1"
+    },
+    {
+      "noun": "Anruf",
+      "level": "A1"
+    },
+    {
+      "noun": "Ansage",
+      "level": "A1"
+    },
+    {
+      "noun": "Anschluss",
+      "level": "A1"
+    },
+    {
+      "noun": "Anspruch",
+      "level": "B1"
+    },
+    {
+      "noun": "Antrag",
+      "level": "B1"
+    },
+    {
+      "noun": "Antwort",
+      "level": "A1"
+    },
+    {
+      "noun": "Anzeige",
+      "level": "A1"
+    },
+    {
+      "noun": "Anzug",
+      "level": "B1"
+    },
+    {
+      "noun": "Apartment",
+      "level": "A1"
     },
     {
       "noun": "Apfel",
-      "sense": "Frucht|Obst",
+      "level": "A1",
       "zh": "苹果",
+      "sense": "Frucht|Obst",
       "example": "essen|schmecken|Obst|Baum|Kuchen"
     },
     {
-      "noun": "Milch",
-      "sense": "Getränk|Nahrungsmittel",
-      "zh": "牛奶",
-      "example": "trinken|Kaffee|Kuh|Glas|Kakao"
+      "noun": "Apparat",
+      "level": "A2"
+    },
+    {
+      "noun": "Appetit",
+      "level": "A1"
+    },
+    {
+      "noun": "April",
+      "level": "A1"
+    },
+    {
+      "noun": "Arbeit",
+      "level": "A1"
+    },
+    {
+      "noun": "Arbeitserlaubnis",
+      "level": "B1"
+    },
+    {
+      "noun": "Arbeitslosigkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Arbeitsplatz",
+      "level": "A1"
+    },
+    {
+      "noun": "Architekt",
+      "level": "B1"
+    },
+    {
+      "noun": "Architektin",
+      "level": "B1"
+    },
+    {
+      "noun": "Arm",
+      "level": "A1"
+    },
+    {
+      "noun": "Art",
+      "level": "B1"
+    },
+    {
+      "noun": "Artikel",
+      "level": "A2"
+    },
+    {
+      "noun": "Arzt",
+      "level": "A1"
+    },
+    {
+      "noun": "Asyl",
+      "level": "B1"
+    },
+    {
+      "noun": "Atem",
+      "level": "B1"
+    },
+    {
+      "noun": "Aufgabe",
+      "level": "A1"
+    },
+    {
+      "noun": "Auftrag",
+      "level": "B1"
+    },
+    {
+      "noun": "Auftritt",
+      "level": "B1"
+    },
+    {
+      "noun": "Aufzug",
+      "level": "A1"
+    },
+    {
+      "noun": "Auge",
+      "level": "A1"
+    },
+    {
+      "noun": "Augenblick",
+      "level": "B1"
+    },
+    {
+      "noun": "August",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausflug",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausgang",
+      "level": "A1"
+    },
+    {
+      "noun": "Aushilfe",
+      "level": "B1"
+    },
+    {
+      "noun": "Auskunft",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausland",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausländer",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausländerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Ausnahme",
+      "level": "B1"
+    },
+    {
+      "noun": "Aussage",
+      "level": "A1"
+    },
+    {
+      "noun": "Ausstellung",
+      "level": "A2"
+    },
+    {
+      "noun": "Ausweis",
+      "level": "A1"
+    },
+    {
+      "noun": "Auto",
+      "level": "A1"
+    },
+    {
+      "noun": "Autobahn",
+      "level": "A1"
+    },
+    {
+      "noun": "Automat",
+      "level": "A1"
+    },
+    {
+      "noun": "Autor",
+      "level": "B1"
+    },
+    {
+      "noun": "Azubi",
+      "level": "B1"
+    },
+    {
+      "noun": "Baby",
+      "level": "A1"
+    },
+    {
+      "noun": "Babysitter",
+      "level": "A2"
+    },
+    {
+      "noun": "Bad",
+      "level": "A1"
+    },
+    {
+      "noun": "Badewanne",
+      "level": "B1"
+    },
+    {
+      "noun": "Bahn",
+      "level": "A1"
+    },
+    {
+      "noun": "Bahnhof",
+      "level": "A1"
+    },
+    {
+      "noun": "Bahnsteig",
+      "level": "A1"
+    },
+    {
+      "noun": "Balkon",
+      "level": "A1"
+    },
+    {
+      "noun": "Ball",
+      "level": "A2"
+    },
+    {
+      "noun": "Ballett",
+      "level": "B1"
+    },
+    {
+      "noun": "Banane",
+      "level": "A1",
+      "zh": "香蕉",
+      "sense": "Beerenfrucht",
+      "example": "esse|Obst"
+    },
+    {
+      "noun": "Bancomat",
+      "level": "B1"
+    },
+    {
+      "noun": "Band",
+      "level": "A2"
+    },
+    {
+      "noun": "Bank",
+      "level": "A1"
+    },
+    {
+      "noun": "Bankleitzahl",
+      "level": "B1"
+    },
+    {
+      "noun": "Bar",
+      "level": "B1"
+    },
+    {
+      "noun": "Bargeld",
+      "level": "B1"
+    },
+    {
+      "noun": "Basketball",
+      "level": "A2"
+    },
+    {
+      "noun": "Batterie",
+      "level": "B1"
+    },
+    {
+      "noun": "Bauch",
+      "level": "A1"
+    },
+    {
+      "noun": "Bauernhof",
+      "level": "B1"
+    },
+    {
+      "noun": "Baum",
+      "level": "A1"
+    },
+    {
+      "noun": "Baustelle",
+      "level": "A2"
+    },
+    {
+      "noun": "Beamtin",
+      "level": "B1"
+    },
+    {
+      "noun": "Bedienungsanleitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bedingung",
+      "level": "B1"
+    },
+    {
+      "noun": "Beginn",
+      "level": "B1"
+    },
+    {
+      "noun": "Begründung",
+      "level": "B1"
+    },
+    {
+      "noun": "Behörde",
+      "level": "B1"
+    },
+    {
+      "noun": "Bein",
+      "level": "A1"
+    },
+    {
+      "noun": "Beispiel",
+      "level": "A1"
+    },
+    {
+      "noun": "Beleg",
+      "level": "B1"
+    },
+    {
+      "noun": "Benzin",
+      "level": "B1"
+    },
+    {
+      "noun": "Beratung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bereich",
+      "level": "B1"
+    },
+    {
+      "noun": "Berg",
+      "level": "B1"
+    },
+    {
+      "noun": "Bericht",
+      "level": "B1"
+    },
+    {
+      "noun": "Beruf",
+      "level": "A1"
+    },
+    {
+      "noun": "Berufsschule",
+      "level": "B1"
+    },
+    {
+      "noun": "Bescheid",
+      "level": "A2"
+    },
+    {
+      "noun": "Beschreibung",
+      "level": "B1"
+    },
+    {
+      "noun": "Beschäftigung",
+      "level": "B1"
+    },
+    {
+      "noun": "Besprechung",
+      "level": "B1"
+    },
+    {
+      "noun": "Besserung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bestätigung",
+      "level": "B1"
+    },
+    {
+      "noun": "Besuch",
+      "level": "A2"
+    },
+    {
+      "noun": "Betrag",
+      "level": "B1"
+    },
+    {
+      "noun": "Betreuung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bett",
+      "level": "A1"
+    },
+    {
+      "noun": "Bevölkerung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bewegung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bewerbung",
+      "level": "A2"
+    },
+    {
+      "noun": "Bewohner",
+      "level": "B1"
+    },
+    {
+      "noun": "Bewohnerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Beziehung",
+      "level": "B1"
+    },
+    {
+      "noun": "Bibliothek",
+      "level": "A2"
+    },
+    {
+      "noun": "Biene",
+      "level": "B1"
     },
     {
       "noun": "Bier",
-      "sense": "Getränk",
+      "level": "A1",
       "zh": "啤酒",
+      "sense": "Getränk",
       "example": "trinken|Glas|Flasche|Brauerei"
     },
     {
-      "noun": "Tee",
-      "sense": "Getränk",
-      "zh": "茶",
-      "example": "trinken|Tasse|Kanne|kochen"
+      "noun": "Bikini",
+      "level": "B1"
     },
     {
-      "noun": "Cola",
-      "sense": "Getränk",
-      "zh": "可乐",
-      "example": "trinken|Glas|Flasche|Dose"
+      "noun": "Bild",
+      "level": "A1"
     },
     {
-      "noun": "Eis",
-      "sense": "Speise|Nahrung|Gefrorenes",
-      "zh": "冰淇淋",
-      "example": "essen|Kugel|Vanille|Schokolade|Speise"
+      "noun": "Bildschirm",
+      "level": "B1"
     },
     {
-      "noun": "Salat",
-      "sense": "Gericht|Speise|Lebensmittel",
-      "zh": "沙拉",
-      "example": "essen|frisch|Gemüse|Zitrone"
+      "noun": "Billett",
+      "level": "B1"
     },
     {
-      "noun": "Wurst",
-      "sense": "Nahrungsmittel|Speise",
-      "zh": "香肠",
-      "example": "essen|Brot|Scheibe|Grill|Pfanne"
+      "noun": "Biologie",
+      "level": "B1"
     },
     {
-      "noun": "Käse",
-      "sense": "Lebensmittel|Nahrungsmittel",
-      "zh": "奶酪",
-      "example": "essen|Brot|Scheibe|Milch|Reibe"
+      "noun": "Birne",
+      "level": "A1",
+      "zh": "梨",
+      "sense": "Frucht dieses Obstbaumes",
+      "example": "esse|Äpfel"
     },
     {
-      "noun": "Gabel",
-      "sense": "Küche|Essbesteck|Nahrungsmittel",
-      "zh": "叉子",
-      "example": "Fleisch|essen|Tisch|Besteck"
+      "noun": "Bitte",
+      "level": "A1"
     },
     {
-      "noun": "Glas",
-      "sense": "Gefäß für Flüssigkeiten|Trinkgefäß|Getränk",
-      "zh": "玻璃杯",
-      "example": "trinken|Wasser|Wein|Saft"
+      "noun": "Blatt",
+      "level": "A2"
     },
     {
-      "noun": "Kuchen",
-      "sense": "Gebäck|Speise",
-      "zh": "蛋糕",
-      "example": "backen|essen|Stück|Torte"
+      "noun": "Bleistift",
+      "level": "A1"
+    },
+    {
+      "noun": "Blick",
+      "level": "A1"
+    },
+    {
+      "noun": "Blog",
+      "level": "B1"
+    },
+    {
+      "noun": "Blume",
+      "level": "A1"
+    },
+    {
+      "noun": "Bluse",
+      "level": "B1"
+    },
+    {
+      "noun": "Blut",
+      "level": "B1"
+    },
+    {
+      "noun": "Boden",
+      "level": "B1"
+    },
+    {
+      "noun": "Bogen",
+      "level": "A1"
+    },
+    {
+      "noun": "Bohne",
+      "level": "B1"
+    },
+    {
+      "noun": "Boot",
+      "level": "B1"
+    },
+    {
+      "noun": "Botschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Braten",
+      "level": "B1",
+      "zh": "烤肉",
+      "sense": "gebratenes Stück",
+      "example": "Röhre|Tisch|Platte"
+    },
+    {
+      "noun": "Breite",
+      "level": "B1"
+    },
+    {
+      "noun": "Bremse",
+      "level": "B1"
+    },
+    {
+      "noun": "Brief",
+      "level": "A1"
+    },
+    {
+      "noun": "Briefkasten",
+      "level": "B1"
+    },
+    {
+      "noun": "Briefmarke",
+      "level": "A1"
+    },
+    {
+      "noun": "Brille",
+      "level": "A2"
+    },
+    {
+      "noun": "Brot",
+      "level": "A1",
+      "zh": "面包",
+      "sense": "Lebensmittel|Nahrung|Gebäck",
+      "example": "backen|essen|Scheibe|Butter"
+    },
+    {
+      "noun": "Bruder",
+      "level": "A1"
+    },
+    {
+      "noun": "Brötchen",
+      "level": "A1",
+      "zh": "小面包",
+      "sense": "Kleingebäck",
+      "example": "zwei Brötchen|Käse|Bäckerei"
+    },
+    {
+      "noun": "Brücke",
+      "level": "A2"
+    },
+    {
+      "noun": "Buch",
+      "level": "A1"
+    },
+    {
+      "noun": "Buchstabe",
+      "level": "A1"
+    },
+    {
+      "noun": "Buffet",
+      "level": "B1"
+    },
+    {
+      "noun": "Bund",
+      "level": "B1"
+    },
+    {
+      "noun": "Bundeskanzler",
+      "level": "B1"
+    },
+    {
+      "noun": "Bundeskanzlerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Bundespräsident",
+      "level": "B1"
+    },
+    {
+      "noun": "Bundespräsidentin",
+      "level": "B1"
+    },
+    {
+      "noun": "Burg",
+      "level": "B1"
+    },
+    {
+      "noun": "Bus",
+      "level": "A1"
     },
     {
       "noun": "Butter",
-      "sense": "Nahrungsmittel|Fett",
+      "level": "A1",
       "zh": "黄油",
+      "sense": "Nahrungsmittel|Fett",
       "example": "Brot|streichen|Nahrungsmittel"
     },
     {
-      "noun": "Messer",
-      "sense": "Besteck|Schneiden",
-      "zh": "刀",
-      "example": "schneiden|Brot|Klinge"
+      "noun": "Bäckerei",
+      "level": "A1"
     },
     {
-      "noun": "Reis",
-      "sense": "Lebensmittel|Getreide|Grundnahrungsmittel",
-      "zh": "米饭",
-      "example": "essen|Beilage|kochen|Produzent"
+      "noun": "Bär",
+      "level": "B1"
     },
     {
-      "noun": "Tasse",
-      "sense": "Trinkgefäß",
-      "zh": "杯子",
-      "example": "Kaffee|Tee|trinken"
+      "noun": "Büchse",
+      "level": "B1"
+    },
+    {
+      "noun": "Bühne",
+      "level": "B1"
+    },
+    {
+      "noun": "Bürger",
+      "level": "B1"
+    },
+    {
+      "noun": "Bürgerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Bürgermeister",
+      "level": "B1"
+    },
+    {
+      "noun": "Bürgermeisterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Büro",
+      "level": "A2"
+    },
+    {
+      "noun": "Bürste",
+      "level": "B1"
+    },
+    {
+      "noun": "CD-Player",
+      "level": "B1"
+    },
+    {
+      "noun": "Cafeteria",
+      "level": "A2"
+    },
+    {
+      "noun": "Camp",
+      "level": "B1"
+    },
+    {
+      "noun": "Castingshow",
+      "level": "B1"
+    },
+    {
+      "noun": "Chance",
+      "level": "B1"
+    },
+    {
+      "noun": "Chat",
+      "level": "B1"
+    },
+    {
+      "noun": "Chef",
+      "level": "A1"
+    },
+    {
+      "noun": "Chefin",
+      "level": "A2"
+    },
+    {
+      "noun": "Chip",
+      "level": "B1"
+    },
+    {
+      "noun": "Chipkarte",
+      "level": "B1"
+    },
+    {
+      "noun": "City",
+      "level": "B1"
+    },
+    {
+      "noun": "Club",
+      "level": "A2"
+    },
+    {
+      "noun": "Coiffeur",
+      "level": "B1"
+    },
+    {
+      "noun": "Computer",
+      "level": "A1"
+    },
+    {
+      "noun": "Cousin",
+      "level": "B1"
+    },
+    {
+      "noun": "Cousine",
+      "level": "B1"
+    },
+    {
+      "noun": "Creme",
+      "level": "A2"
+    },
+    {
+      "noun": "Dach",
+      "level": "B1"
+    },
+    {
+      "noun": "Dame",
+      "level": "A1"
+    },
+    {
+      "noun": "Dank",
+      "level": "A1"
+    },
+    {
+      "noun": "Darstellung",
+      "level": "B1"
+    },
+    {
+      "noun": "Datei",
+      "level": "A2"
+    },
+    {
+      "noun": "Datum",
+      "level": "A1"
+    },
+    {
+      "noun": "Demokratie",
+      "level": "B1"
+    },
+    {
+      "noun": "Detail",
+      "level": "B1"
+    },
+    {
+      "noun": "Dialekt",
+      "level": "B1"
+    },
+    {
+      "noun": "Dialog",
+      "level": "B1"
+    },
+    {
+      "noun": "Dieb",
+      "level": "B1"
+    },
+    {
+      "noun": "Dienst",
+      "level": "B1"
+    },
+    {
+      "noun": "Dienstag",
+      "level": "A1"
+    },
+    {
+      "noun": "Ding",
+      "level": "A2"
+    },
+    {
+      "noun": "Diplom",
+      "level": "B1"
+    },
+    {
+      "noun": "Direktor",
+      "level": "B1"
+    },
+    {
+      "noun": "Direktorin",
+      "level": "B1"
+    },
+    {
+      "noun": "Disco",
+      "level": "A1"
+    },
+    {
+      "noun": "Disko",
+      "level": "A2"
+    },
+    {
+      "noun": "Diskothek",
+      "level": "B1"
+    },
+    {
+      "noun": "Diskussion",
+      "level": "B1"
+    },
+    {
+      "noun": "Diät",
+      "level": "B1"
+    },
+    {
+      "noun": "Doktor",
+      "level": "A1"
+    },
+    {
+      "noun": "Doktorin",
+      "level": "B1"
+    },
+    {
+      "noun": "Dokument",
+      "level": "B1"
+    },
+    {
+      "noun": "Donner",
+      "level": "B1"
+    },
+    {
+      "noun": "Donnerstag",
+      "level": "A1"
+    },
+    {
+      "noun": "Doppelzimmer",
+      "level": "A1"
+    },
+    {
+      "noun": "Dorf",
+      "level": "A1"
+    },
+    {
+      "noun": "Dose",
+      "level": "B1",
+      "zh": "罐",
+      "sense": "Behälter",
+      "example": "Nahrungsmittel|konserviert"
+    },
+    {
+      "noun": "Droge",
+      "level": "B1"
+    },
+    {
+      "noun": "Drogerie",
+      "level": "B1"
+    },
+    {
+      "noun": "Druck",
+      "level": "B1"
+    },
+    {
+      "noun": "Drucker",
+      "level": "A1"
+    },
+    {
+      "noun": "Durchsage",
+      "level": "A1"
+    },
+    {
+      "noun": "Durchschnitt",
+      "level": "B1"
+    },
+    {
+      "noun": "Durst",
+      "level": "A1"
+    },
+    {
+      "noun": "Dusche",
+      "level": "A1"
+    },
+    {
+      "noun": "E-Bike",
+      "level": "B1"
+    },
+    {
+      "noun": "E-Book",
+      "level": "A2"
+    },
+    {
+      "noun": "E-Mail",
+      "level": "A1"
+    },
+    {
+      "noun": "Eck",
+      "level": "B1"
+    },
+    {
+      "noun": "Ecke",
+      "level": "A1"
+    },
+    {
+      "noun": "Ehe",
+      "level": "B1"
+    },
+    {
+      "noun": "Ehefrau",
+      "level": "A1"
+    },
+    {
+      "noun": "Ehemann",
+      "level": "A1"
+    },
+    {
+      "noun": "Ehepaar",
+      "level": "B1"
+    },
+    {
+      "noun": "Ehepartner",
+      "level": "A2"
     },
     {
       "noun": "Ei",
-      "sense": "Gastronomie|Nahrungsmittel",
+      "level": "A1",
       "zh": "鸡蛋",
+      "sense": "Gastronomie|Nahrungsmittel",
       "example": "essen|Suppe|kochen|Frühstück"
     },
     {
+      "noun": "Einbrecher",
+      "level": "B1"
+    },
+    {
+      "noun": "Einbrecherin",
+      "level": "B1"
+    },
+    {
+      "noun": "Eindruck",
+      "level": "B1"
+    },
+    {
+      "noun": "Einfahrt",
+      "level": "B1"
+    },
+    {
+      "noun": "Einführung",
+      "level": "B1"
+    },
+    {
+      "noun": "Eingang",
+      "level": "A1"
+    },
+    {
+      "noun": "Einkauf",
+      "level": "B1"
+    },
+    {
+      "noun": "Einkommen",
+      "level": "B1"
+    },
+    {
+      "noun": "Einladung",
+      "level": "A1"
+    },
+    {
+      "noun": "Einleitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Einrichtung",
+      "level": "B1"
+    },
+    {
+      "noun": "Eintritt",
+      "level": "A1"
+    },
+    {
+      "noun": "Einwohnerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Einzahlung",
+      "level": "B1"
+    },
+    {
+      "noun": "Einzelheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Einzelzimmer",
+      "level": "A1"
+    },
+    {
+      "noun": "Eis",
+      "level": "B1",
+      "zh": "冰淇淋",
+      "sense": "Speise|Nahrung|Gefrorenes",
+      "example": "essen|Kugel|Vanille|Schokolade|Speise"
+    },
+    {
+      "noun": "Eisenbahn",
+      "level": "B1"
+    },
+    {
+      "noun": "Elefant",
+      "level": "B1"
+    },
+    {
+      "noun": "Empfang",
+      "level": "B1"
+    },
+    {
+      "noun": "Empfehlung",
+      "level": "B1"
+    },
+    {
+      "noun": "Empfänger",
+      "level": "A1"
+    },
+    {
+      "noun": "Ende",
+      "level": "A1"
+    },
+    {
+      "noun": "Ente",
+      "level": "B1"
+    },
+    {
+      "noun": "Entlassung",
+      "level": "B1"
+    },
+    {
+      "noun": "Entscheidung",
+      "level": "B1"
+    },
+    {
+      "noun": "Entschuldigung",
+      "level": "A1"
+    },
+    {
+      "noun": "Enttäuschung",
+      "level": "B1"
+    },
+    {
+      "noun": "Entwicklung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erde",
+      "level": "B1"
+    },
+    {
+      "noun": "Erdgeschoss",
+      "level": "A2"
+    },
+    {
+      "noun": "Erdgeschoß",
+      "level": "B1"
+    },
+    {
+      "noun": "Erfahrung",
+      "level": "A2"
+    },
+    {
+      "noun": "Erfindung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erfolg",
+      "level": "B1"
+    },
+    {
+      "noun": "Ergebnis",
+      "level": "A1"
+    },
+    {
+      "noun": "Erholung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erhöhung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erinnerung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erklärung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erkältung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erlaubnis",
+      "level": "A2"
+    },
+    {
+      "noun": "Erlebnis",
+      "level": "B1"
+    },
+    {
+      "noun": "Ermäßigung",
+      "level": "A2"
+    },
+    {
+      "noun": "Ernte",
+      "level": "B1"
+    },
+    {
+      "noun": "Ersatz",
+      "level": "B1"
+    },
+    {
+      "noun": "Erziehung",
+      "level": "B1"
+    },
+    {
+      "noun": "Erzählung",
+      "level": "B1"
+    },
+    {
+      "noun": "Essen",
+      "level": "A1"
+    },
+    {
+      "noun": "Essig",
+      "level": "B1",
+      "zh": "醋",
+      "sense": "Würz",
+      "example": "Salat|sauer"
+    },
+    {
+      "noun": "Etage",
+      "level": "B1"
+    },
+    {
+      "noun": "Europäer",
+      "level": "B1"
+    },
+    {
+      "noun": "Europäerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Export",
+      "level": "B1"
+    },
+    {
+      "noun": "Fach",
+      "level": "A2"
+    },
+    {
+      "noun": "Fachfrau",
+      "level": "B1"
+    },
+    {
+      "noun": "Fahrbahn",
+      "level": "B1"
+    },
+    {
+      "noun": "Fahrer",
+      "level": "A1"
+    },
+    {
+      "noun": "Fahrkarte",
+      "level": "A1"
+    },
+    {
+      "noun": "Fahrplan",
+      "level": "A2"
+    },
+    {
+      "noun": "Fahrrad",
+      "level": "A1"
+    },
+    {
+      "noun": "Fahrzeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Faktor",
+      "level": "B1"
+    },
+    {
+      "noun": "Fall",
+      "level": "B1"
+    },
+    {
+      "noun": "Familie",
+      "level": "A1"
+    },
+    {
+      "noun": "Familienname",
+      "level": "A1"
+    },
+    {
+      "noun": "Familienstand",
+      "level": "A1"
+    },
+    {
+      "noun": "Fan",
+      "level": "B1"
+    },
+    {
+      "noun": "Fantasie",
+      "level": "B1"
+    },
+    {
+      "noun": "Farbe",
+      "level": "A1"
+    },
+    {
+      "noun": "Fasnacht",
+      "level": "B1"
+    },
+    {
+      "noun": "Fax",
+      "level": "A1"
+    },
+    {
+      "noun": "Februar",
+      "level": "A1"
+    },
+    {
+      "noun": "Fehler",
+      "level": "A1"
+    },
+    {
+      "noun": "Feier",
+      "level": "B1"
+    },
+    {
+      "noun": "Feld",
+      "level": "B1"
+    },
+    {
+      "noun": "Fenster",
+      "level": "A2"
+    },
+    {
+      "noun": "Fernbedienung",
+      "level": "B1"
+    },
+    {
+      "noun": "Fernsehen",
+      "level": "B1"
+    },
+    {
+      "noun": "Fernseher",
+      "level": "A2"
+    },
+    {
+      "noun": "Fest",
+      "level": "B1"
+    },
+    {
+      "noun": "Festival",
+      "level": "A2"
+    },
+    {
+      "noun": "Festplatte",
+      "level": "B1"
+    },
+    {
+      "noun": "Feuer",
+      "level": "A1"
+    },
+    {
+      "noun": "Feuerwehr",
+      "level": "B1"
+    },
+    {
+      "noun": "Feuerzeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Fieber",
+      "level": "A1"
+    },
+    {
+      "noun": "Figur",
+      "level": "B1"
+    },
+    {
+      "noun": "Film",
+      "level": "A1"
+    },
+    {
+      "noun": "Finger",
+      "level": "B1"
+    },
+    {
+      "noun": "Firma",
+      "level": "A1"
+    },
+    {
       "noun": "Fisch",
-      "sense": "Lebensmittel|Speise|Tier",
+      "level": "A1",
       "zh": "鱼",
+      "sense": "Lebensmittel|Speise|Tier",
       "example": "essen|Teller|kochen|Fang"
     },
     {
-      "noun": "Kartoffel",
-      "sense": "Lebensmittel|Speisezubereitung|Knolle",
-      "zh": "土豆",
-      "example": "essen|kochen|Salat|Pommes|Gericht"
+      "noun": "Flasche",
+      "level": "A1",
+      "zh": "瓶子",
+      "sense": "Gefäß zur Aufbewahrung",
+      "example": "Flasche Wein|Tisch|Wasser"
+    },
+    {
+      "noun": "Fleisch",
+      "level": "A1"
+    },
+    {
+      "noun": "Fliege",
+      "level": "B1"
+    },
+    {
+      "noun": "Flohmarkt",
+      "level": "A2"
+    },
+    {
+      "noun": "Flucht",
+      "level": "B1"
+    },
+    {
+      "noun": "Flug",
+      "level": "A2"
+    },
+    {
+      "noun": "Flughafen",
+      "level": "A1"
+    },
+    {
+      "noun": "Flugzeug",
+      "level": "A1"
+    },
+    {
+      "noun": "Flur",
+      "level": "B1"
+    },
+    {
+      "noun": "Fluss",
+      "level": "A2"
+    },
+    {
+      "noun": "Flöte",
+      "level": "B1"
+    },
+    {
+      "noun": "Flüssigkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Folge",
+      "level": "B1"
+    },
+    {
+      "noun": "Folie",
+      "level": "B1"
+    },
+    {
+      "noun": "Forderung",
+      "level": "B1"
+    },
+    {
+      "noun": "Form",
+      "level": "B1"
+    },
+    {
+      "noun": "Formular",
+      "level": "A1"
+    },
+    {
+      "noun": "Foto",
+      "level": "A1"
+    },
+    {
+      "noun": "Fotoapparat",
+      "level": "A2"
+    },
+    {
+      "noun": "Fotograf",
+      "level": "B1"
+    },
+    {
+      "noun": "Frage",
+      "level": "A1"
+    },
+    {
+      "noun": "Frau",
+      "level": "A1"
+    },
+    {
+      "noun": "Freitag",
+      "level": "A1"
+    },
+    {
+      "noun": "Freizeit",
+      "level": "A1"
+    },
+    {
+      "noun": "Fremdsprache",
+      "level": "B1"
+    },
+    {
+      "noun": "Freude",
+      "level": "B1"
+    },
+    {
+      "noun": "Freund",
+      "level": "A1"
+    },
+    {
+      "noun": "Freundin",
+      "level": "A2"
+    },
+    {
+      "noun": "Freundschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Friede",
+      "level": "B1"
+    },
+    {
+      "noun": "Friseur",
+      "level": "B1"
+    },
+    {
+      "noun": "Friseurin",
+      "level": "B1"
+    },
+    {
+      "noun": "Frist",
+      "level": "B1"
+    },
+    {
+      "noun": "Frisur",
+      "level": "B1"
+    },
+    {
+      "noun": "Frucht",
+      "level": "B1"
+    },
+    {
+      "noun": "Frühling",
+      "level": "A1"
     },
     {
       "noun": "Frühstück",
-      "sense": "Mahlzeit",
+      "level": "A1",
       "zh": "早餐",
+      "sense": "Mahlzeit",
       "example": "essen|Morgens|Brot|Müsli"
     },
     {
-      "noun": "Teller",
-      "sense": "Essen|Speise|Geschirr",
-      "zh": "盘子",
-      "example": "essen|Suppe|füll|abwasch"
+      "noun": "Fundbüro",
+      "level": "B1"
+    },
+    {
+      "noun": "Fuß",
+      "level": "A1"
+    },
+    {
+      "noun": "Fußball",
+      "level": "A1"
+    },
+    {
+      "noun": "Fußgänger",
+      "level": "B1"
+    },
+    {
+      "noun": "Fußgängerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Fußgängerzone",
+      "level": "B1"
+    },
+    {
+      "noun": "Fähigkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Förderung",
+      "level": "B1"
+    },
+    {
+      "noun": "Führerausweis",
+      "level": "B1"
+    },
+    {
+      "noun": "Führung",
+      "level": "A1"
+    },
+    {
+      "noun": "Gabel",
+      "level": "A2",
+      "zh": "叉子",
+      "sense": "Küche|Essbesteck|Nahrungsmittel",
+      "example": "Fleisch|essen|Tisch|Besteck"
+    },
+    {
+      "noun": "Galerie",
+      "level": "B1"
+    },
+    {
+      "noun": "Gang",
+      "level": "B1"
+    },
+    {
+      "noun": "Garage",
+      "level": "A2"
+    },
+    {
+      "noun": "Garantie",
+      "level": "B1"
+    },
+    {
+      "noun": "Garderobe",
+      "level": "B1"
+    },
+    {
+      "noun": "Garten",
+      "level": "A1"
+    },
+    {
+      "noun": "Gas",
+      "level": "B1"
+    },
+    {
+      "noun": "Gast",
+      "level": "A1"
+    },
+    {
+      "noun": "Gasthaus",
+      "level": "B1"
+    },
+    {
+      "noun": "Gaststätte",
+      "level": "B1"
+    },
+    {
+      "noun": "Gebiet",
+      "level": "B1"
+    },
+    {
+      "noun": "Geburt",
+      "level": "B1"
+    },
+    {
+      "noun": "Geburtsjahr",
+      "level": "A1"
+    },
+    {
+      "noun": "Geburtsort",
+      "level": "A1"
+    },
+    {
+      "noun": "Geburtstag",
+      "level": "A1"
+    },
+    {
+      "noun": "Gebäck",
+      "level": "B1"
+    },
+    {
+      "noun": "Gebäude",
+      "level": "B1"
+    },
+    {
+      "noun": "Gebühr",
+      "level": "B1"
+    },
+    {
+      "noun": "Gedicht",
+      "level": "B1"
+    },
+    {
+      "noun": "Geduld",
+      "level": "B1"
+    },
+    {
+      "noun": "Gefahr",
+      "level": "B1"
+    },
+    {
+      "noun": "Gefängnis",
+      "level": "B1"
+    },
+    {
+      "noun": "Gefühl",
+      "level": "B1"
+    },
+    {
+      "noun": "Gegend",
+      "level": "B1"
+    },
+    {
+      "noun": "Gegensatz",
+      "level": "B1"
+    },
+    {
+      "noun": "Gegenstand",
+      "level": "B1"
+    },
+    {
+      "noun": "Gegenteil",
+      "level": "B1"
+    },
+    {
+      "noun": "Gegner",
+      "level": "B1"
+    },
+    {
+      "noun": "Gehalt",
+      "level": "A2"
+    },
+    {
+      "noun": "Geld",
+      "level": "A1"
+    },
+    {
+      "noun": "Geldautomat",
+      "level": "B1"
+    },
+    {
+      "noun": "Geldbörse",
+      "level": "A2"
+    },
+    {
+      "noun": "Gemeinde",
+      "level": "B1"
+    },
+    {
+      "noun": "Gemüse",
+      "level": "A1"
+    },
+    {
+      "noun": "Generation",
+      "level": "B1"
+    },
+    {
+      "noun": "Gepäck",
+      "level": "A1"
+    },
+    {
+      "noun": "Gericht",
+      "level": "A2"
+    },
+    {
+      "noun": "Gerät",
+      "level": "A2"
+    },
+    {
+      "noun": "Geschenk",
+      "level": "A1"
+    },
+    {
+      "noun": "Geschichte",
+      "level": "A2"
+    },
+    {
+      "noun": "Geschirr",
+      "level": "A2"
+    },
+    {
+      "noun": "Geschäft",
+      "level": "A1"
+    },
+    {
+      "noun": "Gesellschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Gesetz",
+      "level": "B1"
+    },
+    {
+      "noun": "Gesicht",
+      "level": "A2"
+    },
+    {
+      "noun": "Gespräch",
+      "level": "A1"
+    },
+    {
+      "noun": "Gesundheit",
+      "level": "A2"
+    },
+    {
+      "noun": "Getränk",
+      "level": "A1"
+    },
+    {
+      "noun": "Gewalt",
+      "level": "B1"
+    },
+    {
+      "noun": "Gewerkschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Gewicht",
+      "level": "A1"
+    },
+    {
+      "noun": "Gewinn",
+      "level": "B1"
+    },
+    {
+      "noun": "Gewissen",
+      "level": "B1"
+    },
+    {
+      "noun": "Gewitter",
+      "level": "B1"
+    },
+    {
+      "noun": "Gewohnheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Gift",
+      "level": "B1"
+    },
+    {
+      "noun": "Giraffe",
+      "level": "B1"
+    },
+    {
+      "noun": "Gitarre",
+      "level": "B1"
+    },
+    {
+      "noun": "Glas",
+      "level": "A1",
+      "zh": "玻璃杯",
+      "sense": "Gefäß für Flüssigkeiten|Trinkgefäß|Getränk",
+      "example": "trinken|Wasser|Wein|Saft"
+    },
+    {
+      "noun": "Gleis",
+      "level": "A1"
+    },
+    {
+      "noun": "Glück",
+      "level": "A1"
+    },
+    {
+      "noun": "Glückwunsch",
+      "level": "A1"
+    },
+    {
+      "noun": "Gold",
+      "level": "B1"
+    },
+    {
+      "noun": "Gott",
+      "level": "B1"
+    },
+    {
+      "noun": "Grafik",
+      "level": "B1"
+    },
+    {
+      "noun": "Gras",
+      "level": "B1"
+    },
+    {
+      "noun": "Gratulation",
+      "level": "B1"
+    },
+    {
+      "noun": "Grenze",
+      "level": "B1"
+    },
+    {
+      "noun": "Grill",
+      "level": "B1"
+    },
+    {
+      "noun": "Grippe",
+      "level": "B1"
+    },
+    {
+      "noun": "Großmutter",
+      "level": "A1"
+    },
+    {
+      "noun": "Großvater",
+      "level": "A1"
+    },
+    {
+      "noun": "Grund",
+      "level": "B1"
+    },
+    {
+      "noun": "Grundstück",
+      "level": "B1"
+    },
+    {
+      "noun": "Gruppe",
+      "level": "A1"
+    },
+    {
+      "noun": "Gruß",
+      "level": "A1"
+    },
+    {
+      "noun": "Größe",
+      "level": "A1"
+    },
+    {
+      "noun": "Gymnasium",
+      "level": "B1"
+    },
+    {
+      "noun": "Haar",
+      "level": "A1"
+    },
+    {
+      "noun": "Hackfleisch",
+      "level": "B1",
+      "zh": "肉末",
+      "sense": "Fleischwolf",
+      "example": "Braten|Bulette"
+    },
+    {
+      "noun": "Hafen",
+      "level": "B1"
+    },
+    {
+      "noun": "Halbpension",
+      "level": "A1"
+    },
+    {
+      "noun": "Halle",
+      "level": "A1"
+    },
+    {
+      "noun": "Hallenbad",
+      "level": "B1"
+    },
+    {
+      "noun": "Hals",
+      "level": "A2"
+    },
+    {
+      "noun": "Halt",
+      "level": "B1"
+    },
+    {
+      "noun": "Haltestelle",
+      "level": "A1"
+    },
+    {
+      "noun": "Hamburger",
+      "level": "A2"
+    },
+    {
+      "noun": "Hand",
+      "level": "A1"
+    },
+    {
+      "noun": "Handtuch",
+      "level": "A2"
+    },
+    {
+      "noun": "Handwerkerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Handy",
+      "level": "A1"
+    },
+    {
+      "noun": "Hauptbahnhof",
+      "level": "B1"
+    },
+    {
+      "noun": "Hauptstadt",
+      "level": "A2"
+    },
+    {
+      "noun": "Haus",
+      "level": "A1"
+    },
+    {
+      "noun": "Hausaufgabe",
+      "level": "A1"
+    },
+    {
+      "noun": "Hausfrau",
+      "level": "A1"
+    },
+    {
+      "noun": "Haushalt",
+      "level": "A2"
+    },
+    {
+      "noun": "Hausmann",
+      "level": "A1"
+    },
+    {
+      "noun": "Hausmeister",
+      "level": "B1"
+    },
+    {
+      "noun": "Hausmeisterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Haustier",
+      "level": "B1"
+    },
+    {
+      "noun": "Haut",
+      "level": "B1"
+    },
+    {
+      "noun": "Heft",
+      "level": "A2"
+    },
+    {
+      "noun": "Heim",
+      "level": "B1"
+    },
+    {
+      "noun": "Heimat",
+      "level": "A1"
+    },
+    {
+      "noun": "Heimweh",
+      "level": "B1"
+    },
+    {
+      "noun": "Heizung",
+      "level": "A2"
+    },
+    {
+      "noun": "Hemd",
+      "level": "A2"
+    },
+    {
+      "noun": "Herd",
+      "level": "A1"
+    },
+    {
+      "noun": "Herkunft",
+      "level": "B1"
+    },
+    {
+      "noun": "Herr",
+      "level": "A1"
+    },
+    {
+      "noun": "Hersteller",
+      "level": "B1"
+    },
+    {
+      "noun": "Herz",
+      "level": "B1"
+    },
+    {
+      "noun": "Hilfe",
+      "level": "A1"
+    },
+    {
+      "noun": "Hilfsmittel",
+      "level": "B1"
+    },
+    {
+      "noun": "Himmel",
+      "level": "B1"
+    },
+    {
+      "noun": "Hitze",
+      "level": "B1"
+    },
+    {
+      "noun": "Hobby",
+      "level": "A1"
+    },
+    {
+      "noun": "Hochzeit",
+      "level": "A1"
+    },
+    {
+      "noun": "Hoffnung",
+      "level": "B1"
+    },
+    {
+      "noun": "Honig",
+      "level": "B1",
+      "zh": "蜂蜜",
+      "sense": "von Honigbienen",
+      "example": "Tee|süßen|Milch"
+    },
+    {
+      "noun": "Hose",
+      "level": "B1"
+    },
+    {
+      "noun": "Hotel",
+      "level": "A1"
+    },
+    {
+      "noun": "Humor",
+      "level": "B1"
+    },
+    {
+      "noun": "Hund",
+      "level": "A1"
+    },
+    {
+      "noun": "Hunger",
+      "level": "A1"
+    },
+    {
+      "noun": "Husten",
+      "level": "B1"
+    },
+    {
+      "noun": "Hut",
+      "level": "B1"
     },
     {
       "noun": "Hähnchen",
-      "sense": "Nahrung|Huhn|Speise",
+      "level": "A1",
       "zh": "鸡肉",
+      "sense": "Nahrung|Huhn|Speise",
       "example": "essen|gebraten|Ofen|Suppe|Pfanne|grill"
+    },
+    {
+      "noun": "Hälfte",
+      "level": "B1"
+    },
+    {
+      "noun": "Höhe",
+      "level": "B1"
+    },
+    {
+      "noun": "Hörer",
+      "level": "B1"
+    },
+    {
+      "noun": "Hörerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Hügel",
+      "level": "B1"
+    },
+    {
+      "noun": "Hütte",
+      "level": "B1"
+    },
+    {
+      "noun": "Idee",
+      "level": "A2"
+    },
+    {
+      "noun": "Imbiss",
+      "level": "B1"
+    },
+    {
+      "noun": "Import",
+      "level": "B1"
+    },
+    {
+      "noun": "Infektion",
+      "level": "B1"
+    },
+    {
+      "noun": "Information",
+      "level": "A1"
+    },
+    {
+      "noun": "Ingenieur",
+      "level": "B1"
+    },
+    {
+      "noun": "Inhalt",
+      "level": "B1"
+    },
+    {
+      "noun": "Insel",
+      "level": "A2"
+    },
+    {
+      "noun": "Inserat",
+      "level": "B1"
+    },
+    {
+      "noun": "Institut",
+      "level": "B1"
+    },
+    {
+      "noun": "Instrument",
+      "level": "A2"
+    },
+    {
+      "noun": "Integration",
+      "level": "B1"
+    },
+    {
+      "noun": "Intelligenz",
+      "level": "B1"
+    },
+    {
+      "noun": "Intensivkurs",
+      "level": "B1"
+    },
+    {
+      "noun": "Interesse",
+      "level": "A2"
+    },
+    {
+      "noun": "Internet",
+      "level": "A1"
+    },
+    {
+      "noun": "Interview",
+      "level": "A2"
+    },
+    {
+      "noun": "Jacke",
+      "level": "A1"
+    },
+    {
+      "noun": "Januar",
+      "level": "A1"
+    },
+    {
+      "noun": "Jause",
+      "level": "B1"
+    },
+    {
+      "noun": "Jeans",
+      "level": "A2"
+    },
+    {
+      "noun": "Job",
+      "level": "A1"
+    },
+    {
+      "noun": "Journalist",
+      "level": "B1"
+    },
+    {
+      "noun": "Journalistin",
+      "level": "B1"
+    },
+    {
+      "noun": "Jugend",
+      "level": "B1"
+    },
+    {
+      "noun": "Jugendherberge",
+      "level": "B1"
+    },
+    {
+      "noun": "Junge",
+      "level": "A1"
+    },
+    {
+      "noun": "Juni",
+      "level": "A1"
+    },
+    {
+      "noun": "Kabine",
+      "level": "B1"
+    },
+    {
+      "noun": "Kaffee",
+      "level": "A1",
+      "zh": "咖啡",
+      "sense": "Getränk",
+      "example": "trinken|Tasse|Kanne"
+    },
+    {
+      "noun": "Kantine",
+      "level": "B1"
+    },
+    {
+      "noun": "Kapitel",
+      "level": "B1"
+    },
+    {
+      "noun": "Karneval",
+      "level": "B1"
+    },
+    {
+      "noun": "Karotte",
+      "level": "B1",
+      "zh": "胡萝卜",
+      "sense": "Möhre|Möhrensorte",
+      "example": "Erbsen|geriebene"
+    },
+    {
+      "noun": "Karriere",
+      "level": "B1"
+    },
+    {
+      "noun": "Karte",
+      "level": "A1"
+    },
+    {
+      "noun": "Kartoffel",
+      "level": "A1",
+      "zh": "土豆",
+      "sense": "Lebensmittel|Speisezubereitung|Knolle",
+      "example": "essen|kochen|Salat|Pommes|Gericht"
+    },
+    {
+      "noun": "Kasse",
+      "level": "A1"
+    },
+    {
+      "noun": "Kassette",
+      "level": "B1"
+    },
+    {
+      "noun": "Kasten",
+      "level": "B1"
+    },
+    {
+      "noun": "Katalog",
+      "level": "B1"
+    },
+    {
+      "noun": "Katastrophe",
+      "level": "B1"
+    },
+    {
+      "noun": "Kauf",
+      "level": "B1"
+    },
+    {
+      "noun": "Kaufhaus",
+      "level": "A2"
+    },
+    {
+      "noun": "Kellner",
+      "level": "B1"
+    },
+    {
+      "noun": "Kellnerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Kerze",
+      "level": "B1"
+    },
+    {
+      "noun": "Kind",
+      "level": "A1"
+    },
+    {
+      "noun": "Kindergarten",
+      "level": "A1"
+    },
+    {
+      "noun": "Kindheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Kino",
+      "level": "A1"
+    },
+    {
+      "noun": "Kiosk",
+      "level": "A1"
+    },
+    {
+      "noun": "Kirche",
+      "level": "A2"
+    },
+    {
+      "noun": "Kissen",
+      "level": "B1"
+    },
+    {
+      "noun": "Kiste",
+      "level": "B1"
+    },
+    {
+      "noun": "Klasse",
+      "level": "A1"
+    },
+    {
+      "noun": "Klassenarbeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Klavier",
+      "level": "A2"
+    },
+    {
+      "noun": "Kleid",
+      "level": "A2"
+    },
+    {
+      "noun": "Kleidung",
+      "level": "A1"
+    },
+    {
+      "noun": "Klick",
+      "level": "B1"
+    },
+    {
+      "noun": "Klima",
+      "level": "B1"
+    },
+    {
+      "noun": "Klimaanlage",
+      "level": "B1"
+    },
+    {
+      "noun": "Knödel",
+      "level": "B1"
+    },
+    {
+      "noun": "Koffer",
+      "level": "A1"
+    },
+    {
+      "noun": "Kollege",
+      "level": "A1"
+    },
+    {
+      "noun": "Kollegin",
+      "level": "A2"
+    },
+    {
+      "noun": "Kommentar",
+      "level": "B1"
+    },
+    {
+      "noun": "Kommunikation",
+      "level": "B1"
+    },
+    {
+      "noun": "Kompromiss",
+      "level": "B1"
+    },
+    {
+      "noun": "Konferenz",
+      "level": "B1"
+    },
+    {
+      "noun": "Konfitüre",
+      "level": "B1"
+    },
+    {
+      "noun": "Konflikt",
+      "level": "B1"
+    },
+    {
+      "noun": "Konkurrenz",
+      "level": "B1"
+    },
+    {
+      "noun": "Kontakt",
+      "level": "A2"
+    },
+    {
+      "noun": "Konto",
+      "level": "A1"
+    },
+    {
+      "noun": "Kontrolle",
+      "level": "B1"
+    },
+    {
+      "noun": "Konzert",
+      "level": "A2"
+    },
+    {
+      "noun": "Kopf",
+      "level": "A1"
+    },
+    {
+      "noun": "Kopie",
+      "level": "B1"
+    },
+    {
+      "noun": "Kosmetik",
+      "level": "A2"
+    },
+    {
+      "noun": "Kostüm",
+      "level": "B1"
+    },
+    {
+      "noun": "Kraft",
+      "level": "B1"
+    },
+    {
+      "noun": "Kraftfahrzeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Kraftwerk",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankenhaus",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankenkasse",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankenpfleger",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankenschwester",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankenwagen",
+      "level": "B1"
+    },
+    {
+      "noun": "Krankheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Kreditkarte",
+      "level": "B1"
+    },
+    {
+      "noun": "Kreuz",
+      "level": "B1"
+    },
+    {
+      "noun": "Kreuzung",
+      "level": "B1"
+    },
+    {
+      "noun": "Krieg",
+      "level": "B1"
+    },
+    {
+      "noun": "Krise",
+      "level": "B1"
+    },
+    {
+      "noun": "Kuchen",
+      "level": "A1",
+      "zh": "蛋糕",
+      "sense": "Gebäck|Speise",
+      "example": "backen|essen|Stück|Torte"
+    },
+    {
+      "noun": "Kugelschreiber",
+      "level": "A1"
+    },
+    {
+      "noun": "Kuli",
+      "level": "B1"
+    },
+    {
+      "noun": "Kultur",
+      "level": "B1"
+    },
+    {
+      "noun": "Kultusminister",
+      "level": "A1"
+    },
+    {
+      "noun": "Kunde",
+      "level": "A1"
+    },
+    {
+      "noun": "Kundin",
+      "level": "B1"
+    },
+    {
+      "noun": "Kunst",
+      "level": "A2"
+    },
+    {
+      "noun": "Kunststoff",
+      "level": "B1"
+    },
+    {
+      "noun": "Kurs",
+      "level": "A1"
+    },
+    {
+      "noun": "Kursleiter",
+      "level": "B1"
+    },
+    {
+      "noun": "Kurve",
+      "level": "B1"
+    },
+    {
+      "noun": "Kuss",
+      "level": "B1"
+    },
+    {
+      "noun": "Käse",
+      "level": "A2",
+      "zh": "奶酪",
+      "sense": "Lebensmittel|Nahrungsmittel",
+      "example": "essen|Brot|Scheibe|Milch|Reibe"
+    },
+    {
+      "noun": "König",
+      "level": "B1"
+    },
+    {
+      "noun": "Körper",
+      "level": "A2"
+    },
+    {
+      "noun": "Küche",
+      "level": "A1"
+    },
+    {
+      "noun": "Kühlschrank",
+      "level": "A1"
+    },
+    {
+      "noun": "Kündigung",
+      "level": "B1"
+    },
+    {
+      "noun": "Künstler",
+      "level": "B1"
+    },
+    {
+      "noun": "Künstlerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Laden",
+      "level": "A1"
+    },
+    {
+      "noun": "Lage",
+      "level": "B1"
+    },
+    {
+      "noun": "Lampe",
+      "level": "B1"
+    },
+    {
+      "noun": "Land",
+      "level": "A1"
+    },
+    {
+      "noun": "Landschaft",
+      "level": "A2"
+    },
+    {
+      "noun": "Landung",
+      "level": "B1"
+    },
+    {
+      "noun": "Langeweile",
+      "level": "B1"
+    },
+    {
+      "noun": "Laster",
+      "level": "B1"
+    },
+    {
+      "noun": "Leben",
+      "level": "A1"
+    },
+    {
+      "noun": "Lebenslauf",
+      "level": "B1"
+    },
+    {
+      "noun": "Lehrer",
+      "level": "A1"
+    },
+    {
+      "noun": "Lehrerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Lehrling",
+      "level": "B1"
+    },
+    {
+      "noun": "Lehrstelle",
+      "level": "B1"
+    },
+    {
+      "noun": "Leistung",
+      "level": "B1"
+    },
+    {
+      "noun": "Leiter",
+      "level": "B1"
+    },
+    {
+      "noun": "Leiterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Leitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Leser",
+      "level": "B1"
+    },
+    {
+      "noun": "Lexikon",
+      "level": "B1"
+    },
+    {
+      "noun": "Licht",
+      "level": "A1"
+    },
+    {
+      "noun": "Lied",
+      "level": "A1"
+    },
+    {
+      "noun": "Lift",
+      "level": "B1"
+    },
+    {
+      "noun": "Limonade",
+      "level": "B1",
+      "zh": "柠檬汽水",
+      "sense": "Erfrischungsgetränk",
+      "example": "Saft|Grillparty"
+    },
+    {
+      "noun": "Linie",
+      "level": "B1"
+    },
+    {
+      "noun": "Lippe",
+      "level": "B1"
+    },
+    {
+      "noun": "Liste",
+      "level": "B1"
+    },
+    {
+      "noun": "Literatur",
+      "level": "B1"
+    },
+    {
+      "noun": "Lkw",
+      "level": "A1"
+    },
+    {
+      "noun": "Loch",
+      "level": "B1"
+    },
+    {
+      "noun": "Lohn",
+      "level": "B1"
+    },
+    {
+      "noun": "Lokal",
+      "level": "A1"
+    },
+    {
+      "noun": "Luft",
+      "level": "B1"
+    },
+    {
+      "noun": "Länge",
+      "level": "B1"
+    },
+    {
+      "noun": "Lärm",
+      "level": "B1"
+    },
+    {
+      "noun": "Löffel",
+      "level": "B1",
+      "zh": "勺子",
+      "sense": "Besteck",
+      "example": "Suppe"
+    },
+    {
+      "noun": "Lösung",
+      "level": "A1"
+    },
+    {
+      "noun": "Mai",
+      "level": "A1"
+    },
+    {
+      "noun": "Mal",
+      "level": "B1"
+    },
+    {
+      "noun": "Maler",
+      "level": "B1"
+    },
+    {
+      "noun": "Malerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Mangel",
+      "level": "B1"
+    },
+    {
+      "noun": "Mann",
+      "level": "A1"
+    },
+    {
+      "noun": "Mannschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Mantel",
+      "level": "B1"
+    },
+    {
+      "noun": "Mappe",
+      "level": "B1"
+    },
+    {
+      "noun": "Margarine",
+      "level": "B1"
+    },
+    {
+      "noun": "Marille",
+      "level": "B1"
+    },
+    {
+      "noun": "Marke",
+      "level": "B1"
+    },
+    {
+      "noun": "Markt",
+      "level": "A2"
+    },
+    {
+      "noun": "Maschine",
+      "level": "A1"
+    },
+    {
+      "noun": "Medikament",
+      "level": "A2"
+    },
+    {
+      "noun": "Medizin",
+      "level": "B1"
+    },
+    {
+      "noun": "Meer",
+      "level": "A1"
+    },
+    {
+      "noun": "Mehrheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Mehrwertsteuer",
+      "level": "B1"
+    },
+    {
+      "noun": "Meinung",
+      "level": "A2"
+    },
+    {
+      "noun": "Meister",
+      "level": "B1"
+    },
+    {
+      "noun": "Meldung",
+      "level": "B1"
+    },
+    {
+      "noun": "Menge",
+      "level": "A2"
+    },
+    {
+      "noun": "Mensa",
+      "level": "B1"
+    },
+    {
+      "noun": "Mensch",
+      "level": "A1"
+    },
+    {
+      "noun": "Menü",
+      "level": "B1"
+    },
+    {
+      "noun": "Messe",
+      "level": "A2"
+    },
+    {
+      "noun": "Messer",
+      "level": "A2",
+      "zh": "刀",
+      "sense": "Besteck|Schneiden",
+      "example": "schneiden|Brot|Klinge"
+    },
+    {
+      "noun": "Methode",
+      "level": "B1"
+    },
+    {
+      "noun": "Metropole",
+      "level": "B1"
+    },
+    {
+      "noun": "Metzger",
+      "level": "B1"
+    },
+    {
+      "noun": "Miete",
+      "level": "A1"
+    },
+    {
+      "noun": "Migration",
+      "level": "B1"
+    },
+    {
+      "noun": "Milch",
+      "level": "A1",
+      "zh": "牛奶",
+      "sense": "Getränk|Nahrungsmittel",
+      "example": "trinken|Kaffee|Kuh|Glas|Kakao"
+    },
+    {
+      "noun": "Minderheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Minister",
+      "level": "B1"
+    },
+    {
+      "noun": "Ministerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Minute",
+      "level": "A1"
+    },
+    {
+      "noun": "Mitarbeiter",
+      "level": "A2"
+    },
+    {
+      "noun": "Mitarbeiterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Mitglied",
+      "level": "B1"
+    },
+    {
+      "noun": "Mitschüler",
+      "level": "A2"
+    },
+    {
+      "noun": "Mittag",
+      "level": "A1"
+    },
+    {
+      "noun": "Mittagessen",
+      "level": "A2"
+    },
+    {
+      "noun": "Mitte",
+      "level": "A1"
+    },
+    {
+      "noun": "Mittel",
+      "level": "A2"
+    },
+    {
+      "noun": "Mitternacht",
+      "level": "B1"
+    },
+    {
+      "noun": "Mittwoch",
+      "level": "A1"
+    },
+    {
+      "noun": "Mobilität",
+      "level": "B1"
+    },
+    {
+      "noun": "Mode",
+      "level": "A2"
+    },
+    {
+      "noun": "Modul",
+      "level": "B1"
+    },
+    {
+      "noun": "Moment",
+      "level": "A1"
+    },
+    {
+      "noun": "Montag",
+      "level": "A1"
+    },
+    {
+      "noun": "Morgen",
+      "level": "A1"
+    },
+    {
+      "noun": "Motorroller",
+      "level": "A2"
+    },
+    {
+      "noun": "Mund",
+      "level": "A1"
+    },
+    {
+      "noun": "Museum",
+      "level": "B1"
+    },
+    {
+      "noun": "Musik",
+      "level": "A2"
+    },
+    {
+      "noun": "Musiker",
+      "level": "B1"
+    },
+    {
+      "noun": "Musikerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Muskel",
+      "level": "B1"
+    },
+    {
+      "noun": "Mut",
+      "level": "B1"
+    },
+    {
+      "noun": "Mutter",
+      "level": "A1"
+    },
+    {
+      "noun": "Muttersprache",
+      "level": "B1"
+    },
+    {
+      "noun": "Mädchen",
+      "level": "A1"
+    },
+    {
+      "noun": "Märchen",
+      "level": "B1"
+    },
+    {
+      "noun": "März",
+      "level": "A1"
+    },
+    {
+      "noun": "Möbel",
+      "level": "A1"
+    },
+    {
+      "noun": "Müesli",
+      "level": "B1"
+    },
+    {
+      "noun": "Müll",
+      "level": "B1"
+    },
+    {
+      "noun": "Müllabfuhr",
+      "level": "B1"
+    },
+    {
+      "noun": "Mülltonne",
+      "level": "B1"
+    },
+    {
+      "noun": "Münze",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachbar",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachbarin",
+      "level": "A2"
+    },
+    {
+      "noun": "Nachfrage",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachhilfe",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachmittag",
+      "level": "B1"
+    },
+    {
+      "noun": "Nacht",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachteil",
+      "level": "B1"
+    },
+    {
+      "noun": "Nachwuchs",
+      "level": "B1"
+    },
+    {
+      "noun": "Nagel",
+      "level": "B1"
+    },
+    {
+      "noun": "Nahrungsmittel",
+      "level": "B1"
+    },
+    {
+      "noun": "Name",
+      "level": "A1"
+    },
+    {
+      "noun": "Nase",
+      "level": "B1"
+    },
+    {
+      "noun": "Natur",
+      "level": "B1"
+    },
+    {
+      "noun": "Nebel",
+      "level": "B1"
+    },
+    {
+      "noun": "Neffe",
+      "level": "B1"
+    },
+    {
+      "noun": "Nerv",
+      "level": "B1"
+    },
+    {
+      "noun": "Netzwerk",
+      "level": "B1"
+    },
+    {
+      "noun": "Norden",
+      "level": "A1"
+    },
+    {
+      "noun": "Notaufnahme",
+      "level": "B1"
+    },
+    {
+      "noun": "Notausgang",
+      "level": "B1"
+    },
+    {
+      "noun": "Note",
+      "level": "A2"
+    },
+    {
+      "noun": "Notfall",
+      "level": "B1"
+    },
+    {
+      "noun": "Notiz",
+      "level": "A2"
+    },
+    {
+      "noun": "Nudel",
+      "level": "A2"
+    },
+    {
+      "noun": "Nummer",
+      "level": "A1"
+    },
+    {
+      "noun": "Ober",
+      "level": "B1"
+    },
+    {
+      "noun": "Obergeschoss",
+      "level": "B1"
+    },
+    {
+      "noun": "Obst",
+      "level": "A1"
+    },
+    {
+      "noun": "Ohr",
+      "level": "B1"
+    },
+    {
+      "noun": "Oma",
+      "level": "A1"
+    },
+    {
+      "noun": "Onkel",
+      "level": "B1"
+    },
+    {
+      "noun": "Opa",
+      "level": "A1"
+    },
+    {
+      "noun": "Oper",
+      "level": "B1"
+    },
+    {
+      "noun": "Orange",
+      "level": "B1",
+      "zh": "橙子",
+      "sense": "Zitrusfrucht",
+      "example": "aßen|Nachtisch|schälen"
+    },
+    {
+      "noun": "Ordination",
+      "level": "B1"
+    },
+    {
+      "noun": "Ordner",
+      "level": "B1"
+    },
+    {
+      "noun": "Ordnung",
+      "level": "A1"
+    },
+    {
+      "noun": "Organisation",
+      "level": "B1"
+    },
+    {
+      "noun": "Original",
+      "level": "B1"
+    },
+    {
+      "noun": "Ort",
+      "level": "A1"
+    },
+    {
+      "noun": "Osten",
+      "level": "B1"
+    },
+    {
+      "noun": "Ozean",
+      "level": "B1"
+    },
+    {
+      "noun": "Paar",
+      "level": "B1"
+    },
+    {
+      "noun": "Papier",
+      "level": "A1"
+    },
+    {
+      "noun": "Parlament",
+      "level": "B1"
+    },
+    {
+      "noun": "Partei",
+      "level": "B1"
+    },
+    {
+      "noun": "Partner",
+      "level": "A1"
+    },
+    {
+      "noun": "Partnerin",
+      "level": "A1"
+    },
+    {
+      "noun": "Party",
+      "level": "A1"
+    },
+    {
+      "noun": "Pass",
+      "level": "A1"
+    },
+    {
+      "noun": "Passagier",
+      "level": "B1"
+    },
+    {
+      "noun": "Passagierin",
+      "level": "B1"
+    },
+    {
+      "noun": "Passwort",
+      "level": "A2"
+    },
+    {
+      "noun": "Patient",
+      "level": "B1"
+    },
+    {
+      "noun": "Patientin",
+      "level": "B1"
+    },
+    {
+      "noun": "Pause",
+      "level": "A1"
+    },
+    {
+      "noun": "Pech",
+      "level": "B1"
+    },
+    {
+      "noun": "Pension",
+      "level": "B1"
+    },
+    {
+      "noun": "Pensionist",
+      "level": "B1"
+    },
+    {
+      "noun": "Perron",
+      "level": "B1"
+    },
+    {
+      "noun": "Person",
+      "level": "A2"
+    },
+    {
+      "noun": "Personal",
+      "level": "B1"
+    },
+    {
+      "noun": "Personenstand",
+      "level": "B1"
+    },
+    {
+      "noun": "Pfanne",
+      "level": "B1",
+      "zh": "平底锅",
+      "sense": "flaches Gefäß",
+      "example": "Eier|braten"
+    },
+    {
+      "noun": "Pferd",
+      "level": "A2"
+    },
+    {
+      "noun": "Pflanze",
+      "level": "A2"
+    },
+    {
+      "noun": "Pflaster",
+      "level": "B1"
+    },
+    {
+      "noun": "Pflaume",
+      "level": "B1",
+      "zh": "李子",
+      "sense": "Frucht des Pflaumenbaums",
+      "example": "esse|Geschmack|Farbe"
+    },
+    {
+      "noun": "Pflicht",
+      "level": "B1"
+    },
+    {
+      "noun": "Pilz",
+      "level": "B1",
+      "zh": "蘑菇",
+      "sense": "Fruchtkörper von Speisepilzen",
+      "example": "sammeln|fand"
+    },
+    {
+      "noun": "Pizza",
+      "level": "A2",
+      "zh": "披萨",
+      "sense": "Gericht|Speise",
+      "example": "essen|Ofen|Salami|bestell"
+    },
+    {
+      "noun": "Plakat",
+      "level": "A2"
+    },
+    {
+      "noun": "Plan",
+      "level": "A1"
+    },
+    {
+      "noun": "Plastik",
+      "level": "B1"
+    },
+    {
+      "noun": "Platz",
+      "level": "A1"
+    },
+    {
+      "noun": "Politik",
+      "level": "B1"
+    },
+    {
+      "noun": "Politiker",
+      "level": "B1"
+    },
+    {
+      "noun": "Politikerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Polizei",
+      "level": "A1"
+    },
+    {
+      "noun": "Polizist",
+      "level": "B1"
+    },
+    {
+      "noun": "Polizistin",
+      "level": "B1"
+    },
+    {
+      "noun": "Portemonnaie",
+      "level": "B1"
+    },
+    {
+      "noun": "Portion",
+      "level": "A2"
+    },
+    {
+      "noun": "Post",
+      "level": "A1"
+    },
+    {
+      "noun": "Poster",
+      "level": "A2"
+    },
+    {
+      "noun": "Postkarte",
+      "level": "A2"
+    },
+    {
+      "noun": "Postleitzahl",
+      "level": "A1"
+    },
+    {
+      "noun": "Praktikant",
+      "level": "B1"
+    },
+    {
+      "noun": "Praktikantin",
+      "level": "B1"
+    },
+    {
+      "noun": "Praktikum",
+      "level": "A1"
+    },
+    {
+      "noun": "Praxis",
+      "level": "A1"
+    },
+    {
+      "noun": "Preis",
+      "level": "A1"
+    },
+    {
+      "noun": "Presse",
+      "level": "B1"
+    },
+    {
+      "noun": "Problem",
+      "level": "A1"
+    },
+    {
+      "noun": "Produkt",
+      "level": "A2"
+    },
+    {
+      "noun": "Produktion",
+      "level": "B1"
+    },
+    {
+      "noun": "Professor",
+      "level": "B1"
+    },
+    {
+      "noun": "Profisportler",
+      "level": "B1"
+    },
+    {
+      "noun": "Profisportlerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Programm",
+      "level": "A2"
+    },
+    {
+      "noun": "Projekt",
+      "level": "B1"
+    },
+    {
+      "noun": "Prospekt",
+      "level": "A1"
+    },
+    {
+      "noun": "Protest",
+      "level": "B1"
+    },
+    {
+      "noun": "Prozess",
+      "level": "B1"
+    },
+    {
+      "noun": "Präsentation",
+      "level": "B1"
+    },
+    {
+      "noun": "Prüfung",
+      "level": "A1"
+    },
+    {
+      "noun": "Publikum",
+      "level": "B1"
+    },
+    {
+      "noun": "Pullover",
+      "level": "B1"
+    },
+    {
+      "noun": "Punkt",
+      "level": "B1"
+    },
+    {
+      "noun": "Puppe",
+      "level": "B1"
+    },
+    {
+      "noun": "Pöstler",
+      "level": "B1"
+    },
+    {
+      "noun": "Qualifikation",
+      "level": "B1"
+    },
+    {
+      "noun": "Qualität",
+      "level": "B1"
+    },
+    {
+      "noun": "Rabatt",
+      "level": "B1"
+    },
+    {
+      "noun": "Rasen",
+      "level": "B1"
+    },
+    {
+      "noun": "Raucher",
+      "level": "B1"
+    },
+    {
+      "noun": "Raucherin",
+      "level": "B1"
+    },
+    {
+      "noun": "Raum",
+      "level": "A1"
+    },
+    {
+      "noun": "Reaktion",
+      "level": "B1"
+    },
+    {
+      "noun": "Realität",
+      "level": "B1"
+    },
+    {
+      "noun": "Recherche",
+      "level": "B1"
+    },
+    {
+      "noun": "Rechner",
+      "level": "B1"
+    },
+    {
+      "noun": "Rechnung",
+      "level": "A1",
+      "zh": "账单",
+      "sense": "Bewirtung",
+      "example": "bitte|Restaurant|Kellner"
+    },
+    {
+      "noun": "Recht",
+      "level": "B1"
+    },
+    {
+      "noun": "Rechtslage",
+      "level": "A2"
+    },
+    {
+      "noun": "Referat",
+      "level": "B1"
+    },
+    {
+      "noun": "Reform",
+      "level": "B1"
+    },
+    {
+      "noun": "Regel",
+      "level": "B1"
+    },
+    {
+      "noun": "Regen",
+      "level": "A1"
+    },
+    {
+      "noun": "Regierung",
+      "level": "B1"
+    },
+    {
+      "noun": "Regierungsrat",
+      "level": "B1"
+    },
+    {
+      "noun": "Reifen",
+      "level": "B1"
+    },
+    {
+      "noun": "Reihe",
+      "level": "A2"
+    },
+    {
+      "noun": "Reihenfolge",
+      "level": "B1"
+    },
+    {
+      "noun": "Reinigung",
+      "level": "B1"
+    },
+    {
+      "noun": "Reis",
+      "level": "A1",
+      "zh": "米饭",
+      "sense": "Lebensmittel|Getreide|Grundnahrungsmittel",
+      "example": "essen|Beilage|kochen|Produzent"
+    },
+    {
+      "noun": "Reise",
+      "level": "A1"
+    },
+    {
+      "noun": "Reisebüro",
+      "level": "A1"
+    },
+    {
+      "noun": "Reiseführer",
+      "level": "A1"
+    },
+    {
+      "noun": "Reklame",
+      "level": "B1"
+    },
+    {
+      "noun": "Rekord",
+      "level": "B1"
+    },
+    {
+      "noun": "Religion",
+      "level": "B1"
+    },
+    {
+      "noun": "Rente",
+      "level": "B1"
+    },
+    {
+      "noun": "Rentner",
+      "level": "A2"
+    },
+    {
+      "noun": "Rentnerin",
+      "level": "A2"
+    },
+    {
+      "noun": "Reparatur",
+      "level": "A1"
+    },
+    {
+      "noun": "Reportage",
+      "level": "B1"
+    },
+    {
+      "noun": "Reporterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Respekt",
+      "level": "B1"
+    },
+    {
+      "noun": "Rest",
+      "level": "A2"
+    },
+    {
+      "noun": "Restaurant",
+      "level": "A1"
+    },
+    {
+      "noun": "Rezept",
+      "level": "A2"
+    },
+    {
+      "noun": "Rezeption",
+      "level": "A1"
+    },
+    {
+      "noun": "Rind",
+      "level": "A2"
+    },
+    {
+      "noun": "Ring",
+      "level": "A2"
+    },
+    {
+      "noun": "Risiko",
+      "level": "B1"
+    },
+    {
+      "noun": "Rock",
+      "level": "A2"
+    },
+    {
+      "noun": "Rolle",
+      "level": "B1"
+    },
+    {
+      "noun": "Roman",
+      "level": "B1"
+    },
+    {
+      "noun": "Rose",
+      "level": "A2"
+    },
+    {
+      "noun": "Rucksack",
+      "level": "A2"
+    },
+    {
+      "noun": "Rufnummer",
+      "level": "B1"
+    },
+    {
+      "noun": "Ruhe",
+      "level": "A2"
+    },
+    {
+      "noun": "Rundgang",
+      "level": "A2"
+    },
+    {
+      "noun": "Rücken",
+      "level": "A2"
+    },
+    {
+      "noun": "Rückfahrt",
+      "level": "B1"
+    },
+    {
+      "noun": "Rückkehr",
+      "level": "B1"
+    },
+    {
+      "noun": "Rückmeldung",
+      "level": "B1"
+    },
+    {
+      "noun": "Rücksicht",
+      "level": "B1"
+    },
+    {
+      "noun": "S-Bahn",
+      "level": "A1"
+    },
+    {
+      "noun": "Saal",
+      "level": "B1"
+    },
+    {
+      "noun": "Sack",
+      "level": "B1"
+    },
+    {
+      "noun": "Saft",
+      "level": "A1",
+      "zh": "果汁",
+      "sense": "Fruchtflüssigkeit|Obst|trinkbar",
+      "example": "trinken|Glas|Obst|Frucht"
+    },
+    {
+      "noun": "Salat",
+      "level": "A1",
+      "zh": "沙拉",
+      "sense": "Gericht|Speise|Lebensmittel",
+      "example": "essen|frisch|Gemüse|Zitrone"
+    },
+    {
+      "noun": "Salz",
+      "level": "A1",
+      "zh": "盐",
+      "sense": "Kochsalz",
+      "example": "Suppe|Prise"
+    },
+    {
+      "noun": "Samstag",
+      "level": "A1"
+    },
+    {
+      "noun": "Sand",
+      "level": "B1"
+    },
+    {
+      "noun": "Satz",
+      "level": "A2"
+    },
+    {
+      "noun": "Schachtel",
+      "level": "B1"
+    },
+    {
+      "noun": "Schaden",
+      "level": "B1"
+    },
+    {
+      "noun": "Schalter",
+      "level": "A1"
+    },
+    {
+      "noun": "Schatten",
+      "level": "B1"
+    },
+    {
+      "noun": "Schauspieler",
+      "level": "B1"
+    },
+    {
+      "noun": "Scheidung",
+      "level": "B1"
+    },
+    {
+      "noun": "Schild",
+      "level": "A1"
+    },
+    {
+      "noun": "Schinken",
+      "level": "A1",
+      "zh": "火腿",
+      "sense": "Fleisch der Schenkel",
+      "example": "Abendessen|Kartoffeln|Brötchen"
+    },
+    {
+      "noun": "Schirm",
+      "level": "B1"
+    },
+    {
+      "noun": "Schlaf",
+      "level": "B1"
+    },
+    {
+      "noun": "Schlafzimmer",
+      "level": "A2"
+    },
+    {
+      "noun": "Schlange",
+      "level": "B1"
+    },
+    {
+      "noun": "Schloss",
+      "level": "A2"
+    },
+    {
+      "noun": "Schluss",
+      "level": "A1"
+    },
+    {
+      "noun": "Schlüssel",
+      "level": "A1"
+    },
+    {
+      "noun": "Schmerz",
+      "level": "A2"
+    },
+    {
+      "noun": "Schmerzmittel",
+      "level": "B1"
+    },
+    {
+      "noun": "Schnee",
+      "level": "A2"
+    },
+    {
+      "noun": "Schnitzel",
+      "level": "B1",
+      "zh": "炸肉排",
+      "sense": "Fleischscheibe",
+      "example": "Klassiker|deutschen Küche"
+    },
+    {
+      "noun": "Schnupfen",
+      "level": "B1"
+    },
+    {
+      "noun": "Schokolade",
+      "level": "A2",
+      "zh": "巧克力",
+      "sense": "kakaohaltiges",
+      "example": "Glücklichmacher|Tafel"
+    },
+    {
+      "noun": "Schrank",
+      "level": "A1"
+    },
+    {
+      "noun": "Schreck",
+      "level": "B1"
+    },
+    {
+      "noun": "Schriftsteller",
+      "level": "B1"
+    },
+    {
+      "noun": "Schriftstellerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Schritt",
+      "level": "B1"
+    },
+    {
+      "noun": "Schuh",
+      "level": "A1"
+    },
+    {
+      "noun": "Schule",
+      "level": "A1"
+    },
+    {
+      "noun": "Schutz",
+      "level": "B1"
+    },
+    {
+      "noun": "Schwammerl",
+      "level": "B1"
+    },
+    {
+      "noun": "Schwangerschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Schweiz",
+      "level": "A2"
+    },
+    {
+      "noun": "Schwester",
+      "level": "A1"
+    },
+    {
+      "noun": "Schwierigkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Schwimmbad",
+      "level": "A1"
+    },
+    {
+      "noun": "Schüler",
+      "level": "A1"
+    },
+    {
+      "noun": "Schülerin",
+      "level": "A2"
+    },
+    {
+      "noun": "Schüssel",
+      "level": "B1",
+      "zh": "碗",
+      "sense": "Schale für Lebensmittel",
+      "example": "Salat|Schrank|Esstisch"
+    },
+    {
+      "noun": "See",
+      "level": "A1"
+    },
+    {
+      "noun": "Sehenswürdigkeit",
+      "level": "A1"
+    },
+    {
+      "noun": "Seife",
+      "level": "B1"
+    },
+    {
+      "noun": "Sekretärin",
+      "level": "B1"
+    },
+    {
+      "noun": "Sekunde",
+      "level": "A1"
+    },
+    {
+      "noun": "Semester",
+      "level": "B1"
+    },
+    {
+      "noun": "Seminar",
+      "level": "B1"
+    },
+    {
+      "noun": "Semmel",
+      "level": "B1"
+    },
+    {
+      "noun": "Sender",
+      "level": "B1"
+    },
+    {
+      "noun": "Sendung",
+      "level": "B1"
+    },
+    {
+      "noun": "Serie",
+      "level": "B1"
+    },
+    {
+      "noun": "Service",
+      "level": "B1"
+    },
+    {
+      "noun": "Sessel",
+      "level": "B1"
+    },
+    {
+      "noun": "Show",
+      "level": "B1"
+    },
+    {
+      "noun": "Sicherheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Sieg",
+      "level": "B1"
+    },
+    {
+      "noun": "Situation",
+      "level": "A2"
+    },
+    {
+      "noun": "Ski",
+      "level": "A2"
+    },
+    {
+      "noun": "Smartphone",
+      "level": "B1"
+    },
+    {
+      "noun": "Snack",
+      "level": "B1"
+    },
+    {
+      "noun": "Socke",
+      "level": "B1"
+    },
+    {
+      "noun": "Sofa",
+      "level": "A1"
+    },
+    {
+      "noun": "Software",
+      "level": "B1"
+    },
+    {
+      "noun": "Sohn",
+      "level": "A1"
+    },
+    {
+      "noun": "Sommer",
+      "level": "A1"
+    },
+    {
+      "noun": "Sonderangebot",
+      "level": "B1"
+    },
+    {
+      "noun": "Song",
+      "level": "B1"
+    },
+    {
+      "noun": "Sonne",
+      "level": "A1"
+    },
+    {
+      "noun": "Sonntag",
+      "level": "A1"
+    },
+    {
+      "noun": "Sorge",
+      "level": "B1"
+    },
+    {
+      "noun": "Sozialarbeiter",
+      "level": "B1"
+    },
+    {
+      "noun": "Sozialarbeiterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Soße",
+      "level": "B1",
+      "zh": "酱汁",
+      "sense": "flüssig bis sämig",
+      "example": "Restaurant|Schweinefilet|Soßen"
+    },
+    {
+      "noun": "Spaß",
+      "level": "A2"
+    },
+    {
+      "noun": "Speisekarte",
+      "level": "A1"
+    },
+    {
+      "noun": "Speisewagen",
+      "level": "B1"
+    },
+    {
+      "noun": "Spezialist",
+      "level": "B1"
+    },
+    {
+      "noun": "Spezialistin",
+      "level": "B1"
+    },
+    {
+      "noun": "Spiegel",
+      "level": "B1"
+    },
+    {
+      "noun": "Spiel",
+      "level": "A2"
+    },
+    {
+      "noun": "Spieler",
+      "level": "B1"
+    },
+    {
+      "noun": "Spielerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Spielplatz",
+      "level": "B1"
+    },
+    {
+      "noun": "Spielzeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Sport",
+      "level": "A1"
+    },
+    {
+      "noun": "Sportart",
+      "level": "B1"
+    },
+    {
+      "noun": "Sportler",
+      "level": "B1"
+    },
+    {
+      "noun": "Sportlerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Spot",
+      "level": "B1"
+    },
+    {
+      "noun": "Sprache",
+      "level": "A1"
+    },
+    {
+      "noun": "Spritze",
+      "level": "B1"
+    },
+    {
+      "noun": "Staat",
+      "level": "B1"
+    },
+    {
+      "noun": "Stadt",
+      "level": "A1"
+    },
+    {
+      "noun": "Stadtplan",
+      "level": "B1"
+    },
+    {
+      "noun": "Stadtpräsident",
+      "level": "B1"
+    },
+    {
+      "noun": "Standpunkt",
+      "level": "B1"
+    },
+    {
+      "noun": "Start",
+      "level": "B1"
+    },
+    {
+      "noun": "Station",
+      "level": "B1"
+    },
+    {
+      "noun": "Statistik",
+      "level": "B1"
+    },
+    {
+      "noun": "Stau",
+      "level": "B1"
+    },
+    {
+      "noun": "Staub",
+      "level": "B1"
+    },
+    {
+      "noun": "Steak",
+      "level": "B1",
+      "zh": "牛排",
+      "sense": "Fleischscheibe",
+      "example": "Appetit|Restaurant"
+    },
+    {
+      "noun": "Steckdose",
+      "level": "B1"
+    },
+    {
+      "noun": "Stecker",
+      "level": "B1"
+    },
+    {
+      "noun": "Stelle",
+      "level": "A1"
+    },
+    {
+      "noun": "Stiege",
+      "level": "B1"
+    },
+    {
+      "noun": "Stift",
+      "level": "B1"
+    },
+    {
+      "noun": "Stimme",
+      "level": "B1"
+    },
+    {
+      "noun": "Stimmung",
+      "level": "B1"
+    },
+    {
+      "noun": "Stock",
+      "level": "A1"
+    },
+    {
+      "noun": "Stockwerk",
+      "level": "B1"
+    },
+    {
+      "noun": "Stoff",
+      "level": "B1"
+    },
+    {
+      "noun": "Strafe",
+      "level": "B1"
+    },
+    {
+      "noun": "Strafzettel",
+      "level": "B1"
+    },
+    {
+      "noun": "Strand",
+      "level": "A2"
+    },
+    {
+      "noun": "Straße",
+      "level": "A1"
+    },
+    {
+      "noun": "Straßenbahn",
+      "level": "A1"
+    },
+    {
+      "noun": "Strecke",
+      "level": "B1"
+    },
+    {
+      "noun": "Stress",
+      "level": "A2"
+    },
+    {
+      "noun": "Strom",
+      "level": "B1"
+    },
+    {
+      "noun": "Struktur",
+      "level": "B1"
+    },
+    {
+      "noun": "Strumpf",
+      "level": "B1"
+    },
+    {
+      "noun": "Student",
+      "level": "A1"
+    },
+    {
+      "noun": "Studentin",
+      "level": "A2"
+    },
+    {
+      "noun": "Studio",
+      "level": "B1"
+    },
+    {
+      "noun": "Studium",
+      "level": "A1"
+    },
+    {
+      "noun": "Stuhl",
+      "level": "A2"
+    },
+    {
+      "noun": "Stunde",
+      "level": "A1"
+    },
+    {
+      "noun": "Sturm",
+      "level": "B1"
+    },
+    {
+      "noun": "Störung",
+      "level": "B1"
+    },
+    {
+      "noun": "Stück",
+      "level": "A2"
+    },
+    {
+      "noun": "Sucht",
+      "level": "B1"
+    },
+    {
+      "noun": "Suchtmittel",
+      "level": "B1"
+    },
+    {
+      "noun": "Summe",
+      "level": "B1"
+    },
+    {
+      "noun": "Supermarkt",
+      "level": "A2"
+    },
+    {
+      "noun": "Suppe",
+      "level": "A2",
+      "zh": "汤",
+      "sense": "Gericht|Speise",
+      "example": "essen|Teller|kochen|Löffel|Morgens|bekam"
+    },
+    {
+      "noun": "Swimmingpool",
+      "level": "B1"
+    },
+    {
+      "noun": "Symbol",
+      "level": "B1"
+    },
+    {
+      "noun": "System",
+      "level": "B1"
+    },
+    {
+      "noun": "Szene",
+      "level": "B1"
+    },
+    {
+      "noun": "Sänger",
+      "level": "B1"
+    },
+    {
+      "noun": "Sängerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Süden",
+      "level": "B1"
+    },
+    {
+      "noun": "T-Shirt",
+      "level": "A2"
+    },
+    {
+      "noun": "Tabelle",
+      "level": "B1"
+    },
+    {
+      "noun": "Tablet",
+      "level": "A2"
+    },
+    {
+      "noun": "Tablette",
+      "level": "A2"
+    },
+    {
+      "noun": "Tafel",
+      "level": "A2"
+    },
+    {
+      "noun": "Tag",
+      "level": "A1"
+    },
+    {
+      "noun": "Tanz",
+      "level": "B1"
+    },
+    {
+      "noun": "Tasche",
+      "level": "A1"
+    },
+    {
+      "noun": "Taschengeld",
+      "level": "A2"
+    },
+    {
+      "noun": "Tasse",
+      "level": "A2",
+      "zh": "杯子",
+      "sense": "Trinkgefäß",
+      "example": "Kaffee|Tee|trinken"
+    },
+    {
+      "noun": "Tat",
+      "level": "B1"
+    },
+    {
+      "noun": "Tatsache",
+      "level": "B1"
+    },
+    {
+      "noun": "Taxi",
+      "level": "A1"
+    },
+    {
+      "noun": "Technik",
+      "level": "B1"
+    },
+    {
+      "noun": "Technologie",
+      "level": "B1"
+    },
+    {
+      "noun": "Tee",
+      "level": "A1",
+      "zh": "茶",
+      "sense": "Getränk",
+      "example": "trinken|Tasse|Kanne|kochen"
+    },
+    {
+      "noun": "Teil",
+      "level": "A1"
+    },
+    {
+      "noun": "Teilnahme",
+      "level": "B1"
+    },
+    {
+      "noun": "Teilnehmer",
+      "level": "B1"
+    },
+    {
+      "noun": "Teilnehmerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Teilzeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Telefon",
+      "level": "A1"
+    },
+    {
+      "noun": "Teller",
+      "level": "B1",
+      "zh": "盘子",
+      "sense": "Essen|Speise|Geschirr",
+      "example": "essen|Suppe|füll|abwasch"
+    },
+    {
+      "noun": "Tempo",
+      "level": "B1"
+    },
+    {
+      "noun": "Tennis",
+      "level": "B1"
+    },
+    {
+      "noun": "Termin",
+      "level": "A1"
+    },
+    {
+      "noun": "Test",
+      "level": "A1"
+    },
+    {
+      "noun": "Text",
+      "level": "A1"
+    },
+    {
+      "noun": "Thema",
+      "level": "A1"
+    },
+    {
+      "noun": "Ticket",
+      "level": "A1"
+    },
+    {
+      "noun": "Tierpark",
+      "level": "B1"
+    },
+    {
+      "noun": "Tipp",
+      "level": "B1"
+    },
+    {
+      "noun": "Tisch",
+      "level": "A1"
+    },
+    {
+      "noun": "Titel",
+      "level": "B1"
+    },
+    {
+      "noun": "Tochter",
+      "level": "A1"
+    },
+    {
+      "noun": "Tod",
+      "level": "B1"
+    },
+    {
+      "noun": "Toilette",
+      "level": "A1"
+    },
+    {
+      "noun": "Tomate",
+      "level": "A1",
+      "zh": "西红柿",
+      "sense": "als Gemüse verwendete rote Frucht",
+      "example": "Basilikum|schmecken"
+    },
+    {
+      "noun": "Topf",
+      "level": "A2",
+      "zh": "锅",
+      "sense": "Kochtopf",
+      "example": "Spaghetti|kochen"
+    },
+    {
+      "noun": "Tor",
+      "level": "B1"
+    },
+    {
+      "noun": "Torte",
+      "level": "A2"
+    },
+    {
+      "noun": "Tourismus",
+      "level": "B1"
+    },
+    {
+      "noun": "Tourist",
+      "level": "A2"
+    },
+    {
+      "noun": "Touristin",
+      "level": "B1"
+    },
+    {
+      "noun": "Trainer",
+      "level": "B1"
+    },
+    {
+      "noun": "Trainerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Training",
+      "level": "A2"
+    },
+    {
+      "noun": "Transport",
+      "level": "B1"
+    },
+    {
+      "noun": "Traum",
+      "level": "A2"
+    },
+    {
+      "noun": "Treffpunkt",
+      "level": "B1"
+    },
+    {
+      "noun": "Treppe",
+      "level": "A1"
+    },
+    {
+      "noun": "Treppenhaus",
+      "level": "B1"
+    },
+    {
+      "noun": "Trinkgeld",
+      "level": "B1"
+    },
+    {
+      "noun": "Tropfen",
+      "level": "B1"
+    },
+    {
+      "noun": "Trottoir",
+      "level": "B1"
+    },
+    {
+      "noun": "Tuch",
+      "level": "B1"
+    },
+    {
+      "noun": "Turm",
+      "level": "B1"
+    },
+    {
+      "noun": "Typ",
+      "level": "B1"
+    },
+    {
+      "noun": "Täter",
+      "level": "B1"
+    },
+    {
+      "noun": "Tätigkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Tür",
+      "level": "A2"
+    },
+    {
+      "noun": "U-Bahn",
+      "level": "B1"
+    },
+    {
+      "noun": "Uhr",
+      "level": "A1"
+    },
+    {
+      "noun": "Umfrage",
+      "level": "B1"
+    },
+    {
+      "noun": "Umgebung",
+      "level": "B1"
+    },
+    {
+      "noun": "Umleitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Umtausch",
+      "level": "B1"
+    },
+    {
+      "noun": "Umwelt",
+      "level": "B1"
+    },
+    {
+      "noun": "Umweltschutz",
+      "level": "B1"
+    },
+    {
+      "noun": "Umzug",
+      "level": "A2"
+    },
+    {
+      "noun": "Unfall",
+      "level": "B1"
+    },
+    {
+      "noun": "Unglück",
+      "level": "B1"
+    },
+    {
+      "noun": "Untergeschoss",
+      "level": "B1"
+    },
+    {
+      "noun": "Untergeschoß",
+      "level": "B1"
+    },
+    {
+      "noun": "Unterhaltung",
+      "level": "B1"
+    },
+    {
+      "noun": "Unterkunft",
+      "level": "A2"
+    },
+    {
+      "noun": "Unternehmer",
+      "level": "B1"
+    },
+    {
+      "noun": "Unternehmerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Unterricht",
+      "level": "A1"
+    },
+    {
+      "noun": "Unterschrift",
+      "level": "A1"
+    },
+    {
+      "noun": "Unterstützung",
+      "level": "B1"
+    },
+    {
+      "noun": "Untersuchung",
+      "level": "B1"
+    },
+    {
+      "noun": "Urkunde",
+      "level": "B1"
+    },
+    {
+      "noun": "Urlaub",
+      "level": "A1"
+    },
+    {
+      "noun": "Ursache",
+      "level": "B1"
+    },
+    {
+      "noun": "Urteil",
+      "level": "B1"
+    },
+    {
+      "noun": "Vater",
+      "level": "A1"
+    },
+    {
+      "noun": "Verbindung",
+      "level": "B1"
+    },
+    {
+      "noun": "Verbot",
+      "level": "B1"
+    },
+    {
+      "noun": "Verbrecher",
+      "level": "B1"
+    },
+    {
+      "noun": "Verbrecherin",
+      "level": "B1"
+    },
+    {
+      "noun": "Verdacht",
+      "level": "B1"
+    },
+    {
+      "noun": "Verein",
+      "level": "A1"
+    },
+    {
+      "noun": "Vergangenheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Vergleich",
+      "level": "B1"
+    },
+    {
+      "noun": "Verhalten",
+      "level": "B1"
+    },
+    {
+      "noun": "Verhältnis",
+      "level": "B1"
+    },
+    {
+      "noun": "Verkehr",
+      "level": "A2"
+    },
+    {
+      "noun": "Verkehrszeichen",
+      "level": "B1"
+    },
+    {
+      "noun": "Verkäufer",
+      "level": "A1"
+    },
+    {
+      "noun": "Verletzung",
+      "level": "B1"
+    },
+    {
+      "noun": "Verlierer",
+      "level": "B1"
+    },
+    {
+      "noun": "Verliererin",
+      "level": "B1"
+    },
+    {
+      "noun": "Verlust",
+      "level": "B1"
+    },
+    {
+      "noun": "Vermieter",
+      "level": "A1"
+    },
+    {
+      "noun": "Vermieterin",
+      "level": "A2"
+    },
+    {
+      "noun": "Vermietung",
+      "level": "B1"
+    },
+    {
+      "noun": "Vermittlung",
+      "level": "B1"
+    },
+    {
+      "noun": "Verspätung",
+      "level": "A2"
+    },
+    {
+      "noun": "Verständnis",
+      "level": "B1"
+    },
+    {
+      "noun": "Versuch",
+      "level": "B1"
+    },
+    {
+      "noun": "Vertrag",
+      "level": "A2"
+    },
+    {
+      "noun": "Vertrauen",
+      "level": "B1"
+    },
+    {
+      "noun": "Vertreter",
+      "level": "B1"
+    },
+    {
+      "noun": "Vertreterin",
+      "level": "B1"
+    },
+    {
+      "noun": "Vertretung",
+      "level": "B1"
+    },
+    {
+      "noun": "Verwaltung",
+      "level": "B1"
+    },
+    {
+      "noun": "Viertel",
+      "level": "B1"
+    },
+    {
+      "noun": "Virus",
+      "level": "B1"
+    },
+    {
+      "noun": "Visitenkarte",
+      "level": "B1"
+    },
+    {
+      "noun": "Vitamin",
+      "level": "B1"
+    },
+    {
+      "noun": "Volkshochschule",
+      "level": "B1"
+    },
+    {
+      "noun": "Volksschule",
+      "level": "B1"
+    },
+    {
+      "noun": "Vollzeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Voraussetzung",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorbereitung",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorfahrt",
+      "level": "B1"
+    },
+    {
+      "noun": "Vormittag",
+      "level": "A1"
+    },
+    {
+      "noun": "Vorname",
+      "level": "A1"
+    },
+    {
+      "noun": "Vorort",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorschlag",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorschrift",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorsicht",
+      "level": "A1"
+    },
+    {
+      "noun": "Vorteil",
+      "level": "B1"
+    },
+    {
+      "noun": "Vortrag",
+      "level": "B1"
+    },
+    {
+      "noun": "Vorwahl",
+      "level": "A1"
+    },
+    {
+      "noun": "Vorwurf",
+      "level": "B1"
+    },
+    {
+      "noun": "Wagen",
+      "level": "B1"
+    },
+    {
+      "noun": "Wahl",
+      "level": "B1"
+    },
+    {
+      "noun": "Wahrheit",
+      "level": "B1"
+    },
+    {
+      "noun": "Wald",
+      "level": "B1"
+    },
+    {
+      "noun": "Wand",
+      "level": "B1"
+    },
+    {
+      "noun": "Wanderung",
+      "level": "B1"
+    },
+    {
+      "noun": "Waschmittel",
+      "level": "B1"
+    },
+    {
+      "noun": "Wasser",
+      "level": "A1",
+      "zh": "水",
+      "sense": "Getränk|Flüssigkeit",
+      "example": "trinken|Glas|Flasche|Durst|Mineral"
+    },
+    {
+      "noun": "Webseite",
+      "level": "A2"
+    },
+    {
+      "noun": "Wecker",
+      "level": "B1"
+    },
+    {
+      "noun": "Weg",
+      "level": "A2"
+    },
+    {
+      "noun": "Wein",
+      "level": "A1",
+      "zh": "葡萄酒",
+      "sense": "alkoholisches Getränk",
+      "example": "trinkst|Bier"
+    },
+    {
+      "noun": "Weiterbildung",
+      "level": "B1"
+    },
+    {
+      "noun": "Welt",
+      "level": "A1"
+    },
+    {
+      "noun": "Werbung",
+      "level": "B1"
+    },
+    {
+      "noun": "Werkzeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Wert",
+      "level": "B1"
+    },
+    {
+      "noun": "Westen",
+      "level": "B1"
+    },
+    {
+      "noun": "Wettbewerb",
+      "level": "B1"
+    },
+    {
+      "noun": "Wetter",
+      "level": "A1"
+    },
+    {
+      "noun": "Wetterbericht",
+      "level": "B1"
+    },
+    {
+      "noun": "Wettervorhersage",
+      "level": "B1"
+    },
+    {
+      "noun": "Wiederholung",
+      "level": "B1"
+    },
+    {
+      "noun": "Wiederhören",
+      "level": "A1"
+    },
+    {
+      "noun": "Wiedersehen",
+      "level": "A1"
+    },
+    {
+      "noun": "Wiese",
+      "level": "B1"
+    },
+    {
+      "noun": "Wind",
+      "level": "A1"
+    },
+    {
+      "noun": "Winter",
+      "level": "B1"
+    },
+    {
+      "noun": "Wirkung",
+      "level": "B1"
+    },
+    {
+      "noun": "Wirtin",
+      "level": "B1"
+    },
+    {
+      "noun": "Wissenschaft",
+      "level": "B1"
+    },
+    {
+      "noun": "Wissenschaftlerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Witz",
+      "level": "A2"
+    },
+    {
+      "noun": "Woche",
+      "level": "A1"
+    },
+    {
+      "noun": "Wochenende",
+      "level": "B1"
+    },
+    {
+      "noun": "Wochentag",
+      "level": "A1"
+    },
+    {
+      "noun": "Wohnort",
+      "level": "B1"
+    },
+    {
+      "noun": "Wohnsitz",
+      "level": "B1"
+    },
+    {
+      "noun": "Wohnung",
+      "level": "A1"
+    },
+    {
+      "noun": "Wohnzimmer",
+      "level": "A2"
+    },
+    {
+      "noun": "Wolke",
+      "level": "A2"
+    },
+    {
+      "noun": "Wolle",
+      "level": "B1"
+    },
+    {
+      "noun": "Workshop",
+      "level": "A2"
+    },
+    {
+      "noun": "Wort",
+      "level": "A1"
+    },
+    {
+      "noun": "Wunde",
+      "level": "B1"
+    },
+    {
+      "noun": "Wunder",
+      "level": "B1"
+    },
+    {
+      "noun": "Wunsch",
+      "level": "A2"
+    },
+    {
+      "noun": "Wurst",
+      "level": "A2",
+      "zh": "香肠",
+      "sense": "Nahrungsmittel|Speise",
+      "example": "essen|Brot|Scheibe|Grill|Pfanne"
+    },
+    {
+      "noun": "Wärme",
+      "level": "B1"
+    },
+    {
+      "noun": "Wäsche",
+      "level": "A2"
+    },
+    {
+      "noun": "Wörterbuch",
+      "level": "B1"
+    },
+    {
+      "noun": "Zahl",
+      "level": "A2"
+    },
+    {
+      "noun": "Zahlung",
+      "level": "B1"
+    },
+    {
+      "noun": "Zahn",
+      "level": "A2"
+    },
+    {
+      "noun": "Zahnbürste",
+      "level": "B1"
+    },
+    {
+      "noun": "Zahncreme",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeichen",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeichnung",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeile",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeit",
+      "level": "A1"
+    },
+    {
+      "noun": "Zeitpunkt",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeitschrift",
+      "level": "A2"
+    },
+    {
+      "noun": "Zeitung",
+      "level": "A1"
+    },
+    {
+      "noun": "Zelt",
+      "level": "A2"
+    },
+    {
+      "noun": "Zentrum",
+      "level": "A2"
+    },
+    {
+      "noun": "Zertifikat",
+      "level": "B1"
+    },
+    {
+      "noun": "Zettel",
+      "level": "A2"
+    },
+    {
+      "noun": "Zeug",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeuge",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeugin",
+      "level": "B1"
+    },
+    {
+      "noun": "Zeugnis",
+      "level": "A2"
+    },
+    {
+      "noun": "Zigarette",
+      "level": "A1"
+    },
+    {
+      "noun": "Zimmer",
+      "level": "A1"
+    },
+    {
+      "noun": "Zitrone",
+      "level": "A2",
+      "zh": "柠檬",
+      "sense": "gelbe Zitrusfrucht",
+      "example": "Tee|Milch|biss"
+    },
+    {
+      "noun": "Zoll",
+      "level": "A1"
+    },
+    {
+      "noun": "Zucker",
+      "level": "A2",
+      "zh": "糖",
+      "sense": "Nahrungsmittel",
+      "example": "Kaffee|Kellner"
+    },
+    {
+      "noun": "Zufall",
+      "level": "B1"
+    },
+    {
+      "noun": "Zug",
+      "level": "A1"
+    },
+    {
+      "noun": "Zugang",
+      "level": "B1"
+    },
+    {
+      "noun": "Zuhause",
+      "level": "B1"
+    },
+    {
+      "noun": "Zuhörer",
+      "level": "B1"
+    },
+    {
+      "noun": "Zuhörerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Zukunft",
+      "level": "B1"
+    },
+    {
+      "noun": "Zusammenhang",
+      "level": "B1"
+    },
+    {
+      "noun": "Zustand",
+      "level": "B1"
+    },
+    {
+      "noun": "Zustimmung",
+      "level": "B1"
+    },
+    {
+      "noun": "Zweifel",
+      "level": "B1"
+    },
+    {
+      "noun": "Zweitsprache",
+      "level": "B1"
+    },
+    {
+      "noun": "Zwiebel",
+      "level": "B1",
+      "zh": "洋葱",
+      "sense": "Tochterzwiebeln von",
+      "example": "Augen|Küche|schäle"
+    },
+    {
+      "noun": "Änderung",
+      "level": "B1"
+    },
+    {
+      "noun": "Ärger",
+      "level": "B1"
+    },
+    {
+      "noun": "Ärztin",
+      "level": "B1"
+    },
+    {
+      "noun": "Öffentlichkeit",
+      "level": "B1"
+    },
+    {
+      "noun": "Öl",
+      "level": "A1",
+      "zh": "油",
+      "sense": "fettige",
+      "example": "Salat|kochen|Oliven|essen"
+    },
+    {
+      "noun": "Österreicher",
+      "level": "B1"
+    },
+    {
+      "noun": "Österreicherin",
+      "level": "B1"
+    },
+    {
+      "noun": "Übernachtung",
+      "level": "A1"
+    },
+    {
+      "noun": "Überraschung",
+      "level": "B1"
+    },
+    {
+      "noun": "Überschrift",
+      "level": "B1"
+    },
+    {
+      "noun": "Übersetzer",
+      "level": "B1"
+    },
+    {
+      "noun": "Übersetzerin",
+      "level": "B1"
+    },
+    {
+      "noun": "Übersetzung",
+      "level": "B1"
+    },
+    {
+      "noun": "Überstunde",
+      "level": "B1"
+    },
+    {
+      "noun": "Überweisung",
+      "level": "B1"
     }
   ]
 }

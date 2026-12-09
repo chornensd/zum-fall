@@ -23,7 +23,7 @@ const sx = [-221, -24, 171];
 const sy = [30, 35, 51];
 
 export const opening = () => '';
-export function view({ S, config, layout, status, t, locale, tutorial, button, label, stat, legal, cues }) {
+export function view({ S, config, layout, status, t, locale, lang, tutorial, button, label, stat, legal, cues }) {
   const r = room(layout);
   if (status !== 'playing') { speak = null; return; }
   const neighbors = [
@@ -49,12 +49,14 @@ export function view({ S, config, layout, status, t, locale, tutorial, button, l
     : Math.min(166, r.scale * 190) * (layout.h < 520 ? .78 : 1);
   const [tx, ty] = r.P(35, -135, 68);
   const picked = (current?.chunks ?? []).slice(0, S.part);
-  const names = { noun: entry ? entry.noun : '', zh: entry ? entry.zh : '' };
+  const names = { noun: entry ? entry.noun : '', zh: entry ? entry.zh : '',
+    accusative: entry?.accusative || entry?.noun || '' };
   const line = current?.kind === 'assemble'
     ? (picked.length ? picked.concat(['…']).join(' ') : '___ ___ ___')
-    : t('askArticle', { item: '___ ' + names.noun });
+    : t('askArticle', { item: '___ ' + names.accusative });
   const gloss = current?.kind === 'assemble'
-    ? t('glossAssemble', names) : t('gloss', names);
+    ? (lang === 'zh-CN' && !names.zh ? '' : t('glossAssemble', names))
+    : (lang === 'zh-CN' && !names.zh ? '' : t('gloss', names));
   const ticket = gloss ? line + '\n' + gloss : line;
   label(ticket,
     { x: Math.max(126, Math.min(layout.w - 126, tx)), y: layout.phone ? layout.h * .31 : Math.max(96, ty - 135), w: layout.phone ? 232 : 340 }, { style: 'order-ticket' });
@@ -62,12 +64,12 @@ export function view({ S, config, layout, status, t, locale, tutorial, button, l
   const showBreakdown = S.lastDone && !layout.phone && (S.notice === 'ticketDone' || S.notice === 'ticketRepaid');
   if (showBreakdown) {
     const done = config.words[S.lastDone.word];
-    const object = locale.articles[done.art] + ' ' + done.noun;
+    const object = locale.articles[done.art] + ' ' + (done.accusative || done.noun);
     const stop = t('sentenceStop');
     const rows = [
       t('breakdownTitle'),
       t('roleSubject', { text: 'Ich' }),
-      t('roleVerb', { text: 'nehme' }),
+      t('roleVerb', { text: 'brauche' }),
       t('roleObject', { text: object, gender: locale.captions?.[done.art] ?? '' }),
     ].map((row) => row + stop);
     // A real corpus example is shown only when the sync script selected one for this sense.

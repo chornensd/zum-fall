@@ -139,13 +139,14 @@ function draw(now) {
     const status = G.status();
     text($('#mast h1'), t('title'));
     text($('#mast .subtitle'), t('subtitle') + (config.packLabel ? ' · ' + config.packLabel : ''));
-    text($('.goal'), t('goal', { total: config.words.length, n: config.mistakesAllowed }));
+    text($('.goal'), t('goal', { total: S.total, n: config.mistakesAllowed }));
     text(ui.pause, t('pause'));
     text(ui.locale, t('language'));
     text(ui.sound, t(sound ? 'mute' : 'sound'));
     ui.sound.setAttribute('aria-pressed', String(sound));
     text($('#menu h2'), t('paused'));
-    text(ui.level, t('level') + ' ' + (config.pack === 'b1' ? 'B1' : 'A1'));
+    const levelLabel = config.pack === 'b1' ? 'B1' : ({ easy: 'A1', normal: 'A1–A2', hard: 'A1–B1' }[config.difficulty || 'normal']);
+    text(ui.level, t('level') + ' ' + levelLabel);
     text(ui.difficulty, t('difficulty') + ' ' + t(config.difficulty || 'normal'));
     text(ui.resume, t('resume'));
     text(ui.reset, t('restart'));
@@ -155,12 +156,12 @@ function draw(now) {
     ui.stats.replaceChildren();
     const meterName = t(scene.quotaKey);
     const danger = status === 'playing' && S.chances <= 1;
-    stat(t('deadline', { cleared: S.cleared, total: config.words.length }), {
+    stat(t('deadline', { cleared: S.cleared, total: S.total }), {
       style: 'score', meter: { key: 'cleared', title: meterName, warn: danger && t('dueSoon'),
-        deadline: { due: config.words.length, target: config.words.length } },
+        deadline: { due: S.total, target: S.total } },
     });
     const tutorial = !config.pack && S.turn < 2 && guideStep < 2;
-    scene.view({ S, config, layout, status, t, locale, tutorial, button, label, stat, cues: presentation.cues, palette,
+    scene.view({ S, config, layout, status, t, locale, lang, tutorial, button, label, stat, cues: presentation.cues, palette,
       legal: new Set(G.legalActions().map(({ id }) => id)) });
     ui.objects.inert = paused || status !== 'playing';
     ui.end.hidden = status === 'playing';
@@ -173,10 +174,10 @@ function draw(now) {
     const reveal = S.notice === 'wrongStation' ? S.reveal : null;
     const answer = reveal
       ? (reveal.kind === 'article'
-        ? locale.articles[reveal.art] + ' ' + reveal.noun + ' · ' + (locale.captions?.[reveal.art] ?? '')
+        ? locale.articles[reveal.art] + ' ' + (reveal.accusative || reveal.noun) + ' · ' + (locale.captions?.[reveal.art] ?? '')
         : reveal.chunk)
       : !currentOrder ? '' : currentOrder.kind === 'article'
-        ? locale.articles[shown.art] + ' ' + shown.noun + ' · ' + (locale.captions?.[shown.art] ?? '')
+        ? locale.articles[shown.art] + ' ' + (shown.accusative || shown.noun) + ' · ' + (locale.captions?.[shown.art] ?? '')
         : currentOrder.chunks[S.part];
     const notice = S.notice === 'wrongStation' ? t('revealAnswer', { answer })
       : cue ? t(cue, { name, budget: S.budget, cost: S.lastGrade?.cost })
@@ -189,7 +190,7 @@ function draw(now) {
     const cause = $('#end [data-ga-cause]');
     cause.dataset.gaCause = won ? '' : 'chances';
     text(cause, won ? t(scene.winKey) : t('lossChances', {
-      used: config.mistakesAllowed, cleared: S.cleared, total: config.words.length,
+      used: config.mistakesAllowed, cleared: S.cleared, total: S.total,
     }));
     text($('#end .recap'), t(won ? 'goalMet' : 'goalMissed', S));
     if (status !== 'playing') {
@@ -333,7 +334,7 @@ function frame(now) {
 }
 
 function tutorialStrings() {
-  return { ...dictionary[lang], goal: t('goal', { total: config.words.length, n: config.mistakesAllowed }) };
+  return { ...dictionary[lang], goal: t('goal', { total: kernel.S.total, n: config.mistakesAllowed }) };
 }
 
 try {

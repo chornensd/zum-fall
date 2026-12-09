@@ -6,8 +6,8 @@
   "genre": "Room Management",
   "workflow": "management-sim",
   "entry": "game/index.html",
-  "domain": "German accusative definite articles (den, die, das); default A1 food pack plus a B1 restaurant pack, with dictionary examples at A2/B1 where available.",
-  "knowledgeGoal": "Choose the accusative definite article for a noun: masculine der becomes den, feminine die and neuter das keep their nominative form. Missed words come back until they are answered right.",
+  "domain": "German accusative definite articles (den, die, das); a 1,319-noun Goethe A1–B1 pool, with a 28-word B1 restaurant pack.",
+  "knowledgeGoal": "Choose the accusative definite article for a noun: masculine der becomes den, feminine die and neuter das keep their nominative form. Each shift deals 28 nouns from the chosen A1, A1–A2, or A1–B1 pool; weak nouns use their accusative form in the sentence. Missed words come back until they are answered right.",
   "minutes": 8,
   "viewport": {
     "width": 1280,
@@ -46,7 +46,7 @@
     "copy": {
       "zh-CN": {
         "title": "Zum Fall 小馆",
-        "description": "按客人说的句子补出第四格冠词：阳性用 den，阴性 die 和中性 das 不变。",
+        "description": "从 A1–B1 词库中每局抽 28 个名词，补出第四格冠词：阳性用 den，阴性 die 和中性 das 不变。",
         "success": "打烊前完成的订单",
         "policies": {
           "random": "随机点一个冠词，也可能等待。",
@@ -55,7 +55,7 @@
       },
       "en": {
         "title": "Zum Fall",
-        "description": "Fill in the accusative article the sentence needs: den for masculine, while die and das stay the same.",
+        "description": "Fill in the accusative article for 28 nouns drawn from an A1–B1 pool: den for masculine, while die and das stay the same.",
         "success": "Orders served before closing",
         "policies": {
           "random": "Picks a legal article at random, including waiting.",
@@ -64,7 +64,7 @@
       },
       "de": {
         "title": "Zum Fall",
-        "description": "Setz den Akkusativartikel ein: den für Maskulinum, die und das bleiben gleich.",
+        "description": "Setz für 28 Nomen aus einem A1–B1-Pool den Akkusativartikel ein: den für Maskulinum, die und das bleiben gleich.",
         "success": "Bestellungen vor Feierabend",
         "policies": {
           "random": "Wählt zufällig einen Artikel, auch Warten.",
@@ -80,7 +80,7 @@
         "德语第四格冠词"
       ],
       "goal": [
-        "关门前端出 40 份订单。"
+        "关门前端出 28 份订单。"
       ],
       "firstAction": [
         "den",
@@ -100,7 +100,7 @@
         "The German accusative article"
       ],
       "goal": [
-        "Serve 40 orders before closing."
+        "Serve 28 orders before closing."
       ],
       "firstAction": [
         "den",
@@ -120,7 +120,7 @@
         "Der Akkusativ im Deutschen"
       ],
       "goal": [
-        "Serviere 40 Bestellungen vor Feierabend."
+        "Serviere 28 Bestellungen vor Feierabend."
       ],
       "firstAction": [
         "den",
@@ -298,7 +298,7 @@
     "capabilities": [
       {
         "id": "deadline-service",
-        "description": "Pick the accusative article the sentence needs; a wrong card or a pass burns one of ten chances and sends that word back into the pile until it is answered right.",
+        "description": "Pick the accusative article the sentence needs; a wrong card or a pass burns a chance from the shift's mistake budget (12/10/6 by difficulty) and sends that word back into the pile until it is answered right.",
         "eval": {
           "split": "heldout",
           "scenario": "solo",

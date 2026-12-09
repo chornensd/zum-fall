@@ -24,6 +24,8 @@ import json
 import os
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -48,6 +50,51 @@ GENUS_TEXT = {"m": "m", "f": "f", "n": "n"}
 DWDS_GENUS = {"mask.": "m", "fem.": "f", "neutr.": "n"}
 PREFER_DICTIONARY_ZH = False
 
+# The official Goethe Wortliste is the article authority for the main pool.
+# Wiktionary keeps supplying the accusative form and example, but for these
+# homographs its first noun section belongs to another sense.  Keep the table
+# here so a later sync cannot silently undo the reviewed articles.
+OFFICIAL_ARTICLE_OVERRIDES = {
+    "Band": {"art": 1, "genus": "f", "clear_zh": True, "clear_example": True,
+             "official": "Goethe A2:546 die Band, -s"},
+    "Bar": {"art": 1, "genus": "f", "clear_zh": True, "clear_example": True,
+            "official": "Goethe B1:291 die Bar, -s"},
+    "Blog": {"art": 0, "genus": "m", "clear_zh": False, "clear_example": False,
+             "official": "Goethe B1:293 der Blog, -s"},
+    "Gehalt": {"art": 2, "genus": "n", "clear_zh": False, "clear_example": True,
+               "official": "Goethe A2:1029 das Gehalt, ¨-er"},
+    "Laster": {"art": 0, "genus": "m", "clear_zh": False, "clear_example": True,
+               "official": "Goethe B1:4727 der Laster, -"},
+    "Plastik": {"art": 2, "genus": "n", "clear_zh": False, "clear_example": True,
+                "official": "Goethe B1:5720 das Plastik"},
+    "Schild": {"art": 2, "genus": "n", "clear_zh": False, "clear_example": True,
+               "official": "Goethe A1:1094 das Schild, -er"},
+    "Schnupfen": {"art": 0, "genus": "m", "clear_zh": False, "clear_example": True,
+                  "official": "Goethe B1:6375 der Schnupfen"},
+    "Virus": {"art": 0, "genus": "m", "clear_zh": False, "clear_example": False,
+              "official": "Goethe B1:7831 der Virus, Viren"},
+}
+
+OFFICIAL_EXCLUSIONS = {
+    "Deutsche": "official list gives der/die (dual article)",
+    "Geschwister": "official list gives plural only (die Geschwister)",
+}
+
+# Kept deliberately: list notation is not a reason to drop a noun when the
+# standard singular has the same article, or when the PDF pair-line is an
+# artifact (Kursleiterin printed on the Kursleiter line).
+OFFICIAL_EXCEPTIONS = {
+    "Jeans": "official (Pl.), standard singular die Jeans",
+    "Tropfen": "official (Pl.), standard singular der Tropfen",
+    "Kursleiter": "PDF pair-line artifact; official masculine entry der Kursleiter",
+}
+
+# One Wiktionary example is grammatical but too long for the opening copy gate.
+# Keep the noun; the optional example stays empty under --no-tatoeba.
+OFFICIAL_EXAMPLE_CLEARS = {
+    "Halle": "opening dictionary line exceeds the plain-language limit",
+}
+
 NOUN_HEADING = re.compile(r"^===\s*\{\{Wortart\|Substantiv\|Deutsch\}\}[^\n]*===\s*$", re.M)
 ANY_HEADING = re.compile(r"^===[^\n]*===\s*$", re.M)
 BED_HEADING = re.compile(r"^\{\{Bedeutungen\}\}\s*$", re.M)
@@ -66,9 +113,12 @@ def opener_for(proxy: str | None):
     return urllib.request.build_opener()
 
 
-def fetch_pages(titles: list[str], opener) -> dict[str, dict]:
+def fetch_pages(titles: list[str], opener, delay: float = 1.2) -> dict[str, dict]:
     pages: dict[str, dict] = {}
+    backoff = (5, 10, 20, 40)
     for start in range(0, len(titles), 20):
+        if start:
+            time.sleep(delay)
         batch = titles[start:start + 20]
         params = {
             "action": "query",
@@ -84,8 +134,17 @@ def fetch_pages(titles: list[str], opener) -> dict[str, dict]:
         request = urllib.request.Request(url, headers={
             "User-Agent": "ZumFall-lexicon-sync/1.0 (German learning game; local build)",
         })
-        with opener.open(request, timeout=90) as response:
-            data = json.load(response)
+        for attempt in range(5):
+            try:
+                with opener.open(request, timeout=90) as response:
+                    data = json.load(response)
+                break
+            except urllib.error.HTTPError as error:
+                if error.code not in (429, 503) or attempt == 4:
+                    raise
+                wait = backoff[attempt]
+                print(f"HTTP {error.code} in batch {start // 20 + 1}; retrying in {wait}s", flush=True)
+                time.sleep(wait)
         for page in data.get("query", {}).get("pages", []):
             if page.get("missing"):
                 continue
@@ -387,6 +446,7 @@ def parse_page(page: dict, seed: dict) -> dict:
         "zhDictionary": zh_dictionary,
         "zhSource": zh_source,
         "zhCode": zh_code,
+        "level": seed.get("level", ""),
         "sense": seed.get("sense", ""),
         "senseText": senses.get(example_sense, "") if example_sense else "",
         "example": example,
@@ -400,6 +460,33 @@ def parse_page(page: dict, seed: dict) -> dict:
     }
 
 
+def clear_example(entry: dict) -> None:
+    entry["example"] = ""
+    entry["exampleTranslation"] = ""
+    entry["exampleSource"] = ""
+    entry["exampleUrl"] = ""
+    entry["exampleLicense"] = ""
+    entry["senseText"] = ""
+
+
+def apply_official_article(entry: dict) -> None:
+    rule = OFFICIAL_ARTICLE_OVERRIDES.get(entry["noun"])
+    if rule:
+        entry["art"] = rule["art"]
+        entry["article"] = ARTICLES[rule["art"]]
+        entry["genus"] = rule["genus"]
+        entry["genera"] = [rule["genus"]]
+        if rule["clear_zh"]:
+            entry["zh"] = ""
+            entry["zhDictionary"] = ""
+            entry["zhCode"] = ""
+            entry["zhSource"] = "official-sense-empty"
+        if rule["clear_example"]:
+            clear_example(entry)
+    if entry["noun"] in OFFICIAL_EXAMPLE_CLEARS:
+        clear_example(entry)
+
+
 def js_string(value: str) -> str:
     return "'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'"
 
@@ -407,7 +494,10 @@ def js_string(value: str) -> str:
 def generated_block(entries: list[dict]) -> str:
     lines = ["    words: ["]
     for entry in entries:
-        fields = f"noun: {js_string(entry['noun'])}, zh: {js_string(entry['zh'])}, art: {entry['art']}"
+        if entry["art"] is None or not entry["accusative"]:
+            continue
+        fields = (f"noun: {js_string(entry['noun'])}, zh: {js_string(entry['zh'])}, art: {entry['art']}, "
+                  f"accusative: {js_string(entry['accusative'])}, level: {js_string(entry['level'])}")
         if entry["example"]:
             fields += f", example: {js_string(entry['example'])}, exampleSource: {js_string(entry['exampleSource'])}"
         lines.append(f"      {{ {fields} }},")
@@ -427,9 +517,11 @@ def update_rules(entries: list[dict]) -> None:
 def update_rules_json(entries: list[dict]) -> None:
     data = json.loads(RULES_JSON.read_text(encoding="utf-8"))
     data["words"] = [
-        {"noun": entry["noun"], "art": entry["art"], "zh": entry["zh"], "example": entry["example"],
-         "exampleSource": entry["exampleSource"]}
+        {"noun": entry["noun"], "art": entry["art"], "zh": entry["zh"],
+         "accusative": entry["accusative"], "level": entry["level"],
+         "example": entry["example"], "exampleSource": entry["exampleSource"]}
         for entry in entries
+        if entry["art"] is not None and entry["accusative"]
     ]
     RULES_JSON.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -444,15 +536,15 @@ def update_domain(entries: list[dict], fetched: str) -> None:
                      f"({'match' if dwds.get('match') else 'missing' if dwds.get('match') is None else 'MISMATCH'})"
                      if dwds.get("level") else "DWDS not listed")
         rows.append(
-            f"- {entry['article']} {entry['noun']}: genus {genera}; Akkusativ Singular {entry['accusative'] or '?'}; "
+            f"- [{entry['level']}] {entry['article']} {entry['noun']}: genus {genera}; Akkusativ Singular {entry['accusative'] or '?'}; "
             f"{dwds_text}; example: {entry['example'] or '(none selected)'} [{entry['exampleSource'] or 'none'}] — "
             f"{entry['url']} (revid {entry['revid']})"
         )
-    text = f"""# Domain source: German accusative definite article, A1 food and table nouns
+    text = f"""# Domain source: German accusative definite article, Goethe A1-B1 nouns
 
 ## Rule (K1)
 Akkusativ Singular, bestimmter Artikel: Maskulinum der -> den; Femininum die -> die;
-Neutrum das -> das. Beispiel: Ich nehme den Kaffee / die Suppe / das Brot.
+Neutrum das -> das. Beispiel: Ich brauche den Kaffee / die Suppe / das Brot.
 
 ## Word list, fetched from de.wiktionary.org (Genus + Akkusativ Singular + example)
 
@@ -462,6 +554,7 @@ Neutrum das -> das. Beispiel: Ich nehme den Kaffee / die Suppe / das Brot.
 
 ## Boundary
 Dual-gender nouns in this list: {', '.join(dual) or '(none)'}. For those the game uses the first listed standard article and the other variant is not asked, so a correct answer never depends on a regional reading.
+Weak nouns use the accusative form in the sentence (for example Student -> Studenten).
 
 ## Provenance
 Paradigm as taught at CEFR A1 and as described in Duden's guidance on article declension.
@@ -485,6 +578,7 @@ def write_pack_b1(entries: list[dict], fetched: str) -> None:
                 "noun": entry["noun"],
                 "zh": entry["zh"],
                 "art": entry["art"],
+                "accusative": entry["accusative"],
                 "example": entry["example"],
                 "exampleSource": entry["exampleSource"],
                 "level": entry["dwds"].get("level") or "",
@@ -500,10 +594,12 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="fetch and report, write nothing")
     parser.add_argument("--proxy", help="HTTP(S) proxy, for example http://127.0.0.1:1080")
-    parser.add_argument("--pack", choices=("main", "b1"), default="main", help="main A1 food pack or the B1 restaurant pack")
+    parser.add_argument("--pack", choices=("main", "b1"), default="main", help="main Goethe A1-B1 pool or the B1 restaurant pack")
     parser.add_argument("--add", metavar="NOUN", help="append a noun to the seed file before syncing")
     parser.add_argument("--no-tatoeba", action="store_true", help="keep Wiktionary examples only; leave gaps empty")
     parser.add_argument("--zh-dictionary", action="store_true", help="prefer de.wiktionary Chinese translations over the UI glosses")
+    parser.add_argument("--delay", type=float, default=1.2, help="seconds between Wiktionary batches (default: 1.2)")
+    parser.add_argument("--min-words", type=int, default=0, help="minimum number of valid nouns required (default: 0)")
     args = parser.parse_args()
     global PREFER_DICTIONARY_ZH
     PREFER_DICTIONARY_ZH = args.zh_dictionary
@@ -518,57 +614,73 @@ def main() -> int:
     words = seeds_data["words"]
     proxy = args.proxy or os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
     opener = opener_for(proxy)
-    pages = fetch_pages([row["noun"] for row in words], opener)
+    pages = fetch_pages([row["noun"] for row in words], opener, args.delay)
     dwds_index = fetch_dwds_index(opener)
 
     entries = []
-    problems = []
+    dropped = []
     for seed in words:
+        if args.pack == "main" and seed["noun"] in OFFICIAL_EXCLUSIONS:
+            dropped.append(f"{seed['noun']}: {OFFICIAL_EXCLUSIONS[seed['noun']]}")
+            continue
         page = pages.get(seed["noun"])
         if not page:
-            problems.append(f"{seed['noun']}: page not found")
+            dropped.append(f"{seed['noun']}: page missing")
             continue
         entry = parse_page(page, seed)
         if entry["art"] is None:
-            problems.append(f"{seed['noun']}: no noun genus found")
+            dropped.append(f"{seed['noun']}: no genus")
+            continue
         if not entry["accusative"]:
-            problems.append(f"{seed['noun']}: no accusative singular found")
+            dropped.append(f"{seed['noun']}: no accusative singular")
+            continue
         entries.append(entry)
 
-    # Wiktionary examples are first choice; fill gaps from Tatoeba and keep both licences in the evidence.
+    # Wiktionary examples are first choice; Tatoeba is optional and disabled for the full pool.
     for entry in entries:
         if not entry["example"] and not args.no_tatoeba:
             hit = fetch_tatoeba(entry["noun"], opener)
             if hit:
                 entry.update(hit)
-        if not entry["zh"]:
-            problems.append(f"{entry['noun']}: no Chinese translation (add a seed override)")
-        if not entry["example"]:
-            problems.append(f"{entry['noun']}: no suitable example selected")
+
+    if args.pack == "main":
+        for entry in entries:
+            apply_official_article(entry)
 
     dwds_summary = attach_dwds(entries, dwds_index)
-    problems.extend(dwds_summary["mismatches"])
     fetched = dt.date.today().isoformat()
-    print(f"{len(entries)}/{len(words)} nouns parsed from de.wiktionary.org [{args.pack} pack]")
+    print(f"{len(entries) + len(dropped)}/{len(words)} nouns requested from de.wiktionary.org [{args.pack} pack]")
+    print(f"valid={len(entries)} dropped={len(dropped)}")
+    if args.pack == "main":
+        print("official article overrides: " + ", ".join(sorted(OFFICIAL_ARTICLE_OVERRIDES)))
+        print("official exclusions: " + ", ".join(sorted(OFFICIAL_EXCLUSIONS)))
+        print("official exceptions kept: " + ", ".join(sorted(OFFICIAL_EXCEPTIONS)))
+        print("official example clears: " + ", ".join(sorted(OFFICIAL_EXAMPLE_CLEARS)))
     for entry in entries:
         dwds = entry["dwds"]
         dwds_text = f"DWDS {dwds['level']} {dwds['accusative']}" if dwds.get("level") else "DWDS —"
         print(
-            f"  {entry['noun']:14} {entry['article']:4} genus={','.join(entry['genera']) or '?':3} "
+            f"  {entry['noun']:14} [{entry['level']}] {entry['article']:4} genus={','.join(entry['genera']) or '?':3} "
             f"{dwds_text:12} zh={entry['zh'] or '—':6} example={entry['example'][:42]!r} [{entry['exampleSource'] or 'none'}]"
         )
+    if dropped:
+        print("\ndropped:")
+        for row in dropped:
+            print("  - " + row)
     print(f"DWDS cross-check: {dwds_summary['matched']}/{dwds_summary['checked']} matched, "
-          f"{len(dwds_summary['missing'])} not in Goethe lists")
-    if problems:
-        print("\nproblems:")
-        for problem in problems:
-            print("  - " + problem)
+          f"{len(dwds_summary['missing'])} not in Goethe lists, "
+          f"{len(dwds_summary['mismatches'])} mismatches")
+    for row in dwds_summary["mismatches"]:
+        print("  - " + row)
+    missing_zh = sum(1 for entry in entries if not entry["zh"])
+    missing_example = sum(1 for entry in entries if not entry["example"])
+    print(f"optional gaps: zh={missing_zh}, example={missing_example}")
 
     if args.check:
-        return 1 if problems else 0
+        return 0 if len(entries) >= args.min_words else 1
 
-    if any(entry["art"] is None for entry in entries):
-        raise SystemExit("refusing to write: at least one noun has no genus")
+    if len(entries) < args.min_words:
+        raise SystemExit(f"refusing to write: valid={len(entries)} < min-words={args.min_words}")
     if not entries:
         raise SystemExit("nothing to write")
 
@@ -586,7 +698,7 @@ def main() -> int:
             "game_article": entry["article"],
             "accepted_genera": entry["genera"],
             "akkusativ_singular": entry["accusative"],
-            "match": entry["art"] is not None and entry["accusative"] == entry["noun"],
+            "match": entry["art"] is not None and bool(entry["accusative"]),
             "url": entry["url"],
             "revid": entry["revid"],
             "zh": entry["zh"],
@@ -608,7 +720,7 @@ def main() -> int:
             "checked": len(entries),
             "fetched": fetched,
             "mismatches": [entry["noun"] for entry in entries
-                           if entry["art"] is None or entry["accusative"] != entry["noun"]],
+                           if entry["art"] is None or not entry["accusative"]],
             "dwds": dwds_summary,
             "rows": check_rows,
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -616,6 +728,7 @@ def main() -> int:
         update_rules_json(entries)
         update_domain(entries, fetched)
         print(f"\nwrote {LEXICON.relative_to(ROOT)}, {CHECK.relative_to(ROOT)}, rules.js, rules.json, domain.source.txt")
+        print(f"rules.js size: {RULES.stat().st_size} bytes")
     else:
         B1_LEXICON.write_text(json.dumps(lexicon_payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         B1_CHECK.write_text(json.dumps({
@@ -623,7 +736,7 @@ def main() -> int:
             "checked": len(entries),
             "fetched": fetched,
             "mismatches": [entry["noun"] for entry in entries
-                           if entry["art"] is None or entry["accusative"] != entry["noun"]],
+                           if entry["art"] is None or not entry["accusative"]],
             "dwds": dwds_summary,
             "rows": check_rows,
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
