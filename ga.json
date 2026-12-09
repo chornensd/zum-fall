@@ -87,7 +87,7 @@
         "阳性冠词"
       ],
       "confirmed": [
-        "den Kaffee，对了。"
+        "阳性名词用 den，对了。"
       ],
       "nextAction": [
         "die",
@@ -107,7 +107,7 @@
         "the masculine article"
       ],
       "confirmed": [
-        "Den Kaffee, right."
+        "Masculine takes den. Right."
       ],
       "nextAction": [
         "die",
@@ -127,7 +127,7 @@
         "der maskuline Artikel"
       ],
       "confirmed": [
-        "Den Kaffee, richtig."
+        "Maskulin: den. Richtig."
       ],
       "nextAction": [
         "die",

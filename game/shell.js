@@ -12,7 +12,10 @@ const kernel = window.GAKernel(window.GAME_RULES);
 const G = kernel.api;
 const { config } = kernel.def;
 const query = new URLSearchParams(location.search);
-const seed = (Number(query.get('seed')) >>> 0) || 1;
+const hasSeed = query.has('seed');
+const requestedSeed = hasSeed ? ((Number(query.get('seed')) >>> 0) || 1) : null;
+const freshSeed = () => 1 + Math.floor(Math.random() * 0x7fffffff);
+let seed = requestedSeed ?? freshSeed();
 const dictionary = {};
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const fast = query.has('fast');
@@ -196,7 +199,7 @@ function draw(now) {
       item(tally, 'span', t('failedCount', S), { class: 'measure' });
     }
     if (config.pack) {
-      // The scripted opening teaches the default Kaffee/Suppe pair; a pack gets no stale prompts.
+      // The tutorial opening draws its own masculine/feminine pair; a pack gets no stale prompts.
       guidance?.skip();
       guideStep = presentation.tutorial.steps.length;
       guidePending = null;
@@ -285,6 +288,7 @@ function restart() {
   paused = false;
   acted = false;
   document.documentElement.dataset.gaTurn = 'turn';
+  if (requestedSeed === null) seed = freshSeed();
   G.reset(seed);
   draw(lastTime);
   ui.objects.querySelector('[data-primary]')?.focus();

@@ -23,7 +23,7 @@
         "kind": "state",
         "seed": 1,
         "script": ["station-1"],
-        "expect": "st === \"playing\" && s.penalties === 1 && s.score === 0 && s.cleared === 0 && s.missed.includes(0) && s.pending.includes(0) && s.reveal && s.reveal.art === 0"
+        "expect": "st === \"playing\" && s.penalties === 1 && s.score === 0 && s.cleared === 0 && s.reveal && s.missed.length === 1 && s.missed[0] === s.reveal.word && s.pending.includes(s.reveal.word) && s.reveal.art === 0"
       }
     },
     {
@@ -46,8 +46,8 @@
       "check": {
         "kind": "state",
         "seed": 1,
-        "script": ["station-1", "station-2", "station-1", "station-0", "station-1", "station-1", "station-0", "station-2", "station-0", "station-1", "station-0", "station-2", "station-0", "station-2", "station-0", "station-1"],
-        "expect": "st === \"playing\" && s.penalties === 1 && s.points === 8 && s.cleared === 7 && !s.missed.includes(0) && s.lastDone && s.lastDone.word === 0 && s.notice === \"ticketRepaid\""
+        "script": ["station-1", "station-1", "station-0", "station-2", "station-1", "station-2", "station-1", "station-0", "station-2", "station-2", "station-0", "station-2", "station-1", "station-0"],
+        "expect": "st === \"playing\" && s.penalties === 1 && s.points === 8 && s.cleared === 7 && !s.missed.length && s.lastDone && s.lastDone.word === 6 && s.notice === \"ticketRepaid\""
       }
     },
     {
@@ -59,7 +59,7 @@
         "kind": "state",
         "seed": 1,
         "script": ["station-1"],
-        "expect": "s.reveal && s.reveal.kind === \"article\" && s.reveal.noun === \"Kaffee\" && s.reveal.art === 0 && s.reveal.station === 0"
+        "expect": "s.reveal && s.reveal.kind === \"article\" && typeof s.reveal.noun === \"string\" && s.reveal.noun.length > 0 && s.reveal.art === 0 && s.reveal.station === 0"
       }
     },
     {
@@ -70,8 +70,8 @@
       "check": {
         "kind": "state",
         "seed": 1,
-        "script": ["station-0", "station-2", "station-1", "station-0"],
-        "expect": "st === \"playing\" && s.cleared === 2 && s.lastDone && s.lastDone.kind === \"assemble\" && s.lastDone.chunks.length === 3 && s.part === 0"
+        "script": ["station-0", "station-1", "station-2", "station-0", "station-1"],
+        "expect": "st === \"playing\" && s.cleared === 3 && s.lastDone && s.lastDone.kind === \"assemble\" && s.lastDone.chunks.length === 3 && s.part === 0"
       }
     }
   ]

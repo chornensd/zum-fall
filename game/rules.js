@@ -73,7 +73,7 @@
     S.last = id; S.notice = notice; S.events = [notice]; S.ok = passed;
   };
   const tags = (correct) => [correct ? 'K1:follow' : 'K1:violate'];
-  const mix = (S) => { S._mix = (Math.imul(S._mix || 7, 1664525) + 1013904223) >>> 0; return S._mix / 4294967296; };
+  const mix = (S) => { S._mix = (Math.imul(S._mix || ((S.seed >>> 0) || 7), 1664525) + 1013904223) >>> 0; return S._mix / 4294967296; };
   const task = (S) => S.queue[S.guest];
   const word = (S, index) => config.words[index];
 
@@ -150,15 +150,27 @@
         const j = Math.floor(random() * (i + 1));
         [pending[i], pending[j]] = [pending[j], pending[i]];
       }
-      // The opening order is fixed so both tutorial steps (den, then die) are true.
-      for (const index of [1, 0]) {
-        const at = pending.indexOf(index);
-        if (at > 0) [pending[0], pending[at]] = [pending[at], pending[0]];
+      // Tutorial contract: the first ticket is a masculine noun (den at station-0) and the
+      // next one is a feminine noun (die at station-1). Which nouns teach it is drawn at random,
+      // so no two shifts open with the same pair.
+      const withArticle = (article) => config.words
+        .map((_, index) => index)
+        .filter((index) => config.words[index].art === article);
+      const masculine = withArticle(0);
+      const feminine = withArticle(1);
+      let opening = null;
+      if (masculine.length && feminine.length) {
+        const first = masculine[Math.floor(random() * masculine.length)];
+        const second = feminine[Math.floor(random() * feminine.length)];
+        pending.splice(pending.indexOf(first), 1);
+        pending.splice(pending.indexOf(second), 1);
+        pending.unshift(second);
+        opening = first;
       }
       const state = { ...S, pending, missed: [], total, score: 0, points: 0, penalties: 0, cleared: 0,
         chances: config.mistakesAllowed, pressure: 0, dealt: 0, guest: 0, part: 0, queue: [], lastDone: null };
-      state.queue = [makeTask(state, state.pending.shift(), 'article', random)];
-      state.dealt = 1;
+      state.queue = [makeTask(state, opening === null ? state.pending.shift() : opening, 'article', random)];
+      state.dealt = opening === null ? 1 : 0;
       return state;
     },
     alternate(pending) {

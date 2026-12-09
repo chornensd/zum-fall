@@ -120,7 +120,7 @@
   ],
   "goal": "Get all {total} words right; {n} mistakes end the shift.",
   "first": "masculine",
-  "confirm": "Den Kaffee, right.",
+  "confirm": "Masculine takes den. Right.",
   "next": "feminine",
   "castNell": "Nell",
   "castMia": "Mia",

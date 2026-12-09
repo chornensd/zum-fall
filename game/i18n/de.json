@@ -120,7 +120,7 @@
   ],
   "goal": "Bring alle {total} Wörter richtig; bei {n} Fehlern ist Schluss.",
   "first": "maskulin",
-  "confirm": "Den Kaffee, richtig.",
+  "confirm": "Maskulin: den. Richtig.",
   "next": "feminin",
   "castNell": "Nell",
   "castMia": "Mia",
